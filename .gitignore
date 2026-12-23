@@ -1,0 +1,45 @@
+# Generated datasets, local checkpoints and team distributions
+/Experiment/
+/data/
+/models/
+/exports/
+/Video/
+/tmp/
+*.npz
+*.pt
+*.pth
+*.dat
+*.mp4
+*.zip
+*.7z
+*.part
+*.zip.[0-9][0-9][0-9]
+/AdaptiveHAR_Slides_4pages.pptx
+
+# TeX build files (main.pdf and the figure PDFs are tracked)
+*.aux
+*.bbl
+*.blg
+*.fls
+*.log
+*.fdb_latexmk
+*.synctex.gz
+*.out
+
+# Interpreter, editor and machine-local settings
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+.secrets/
+.private/
+.codex/
+.vscode/
+.idea/
+~$*
+.DS_Store
+Thumbs.db

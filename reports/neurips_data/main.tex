@@ -1,0 +1,45 @@
+\documentclass{article}
+% Official NeurIPS template in preprint mode for a course project.
+\usepackage[preprint,nonatbib]{neurips_2026}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx,booktabs,amsmath,amssymb,url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={AdaptiveHAR - Robust motion features and realistic sensor dropout},
+            pdfauthor={AdaptiveHAR Project Team, DSA5020}}
+\newcommand{\Fone}{\ensuremath{\mathrm{F}_1}}
+\newcommand{\qmax}{\ensuremath{Q_{\mathrm{max}}}}
+\newcommand{\qall}{\ensuremath{Q_{\mathrm{all}}}}
+\newcommand{\pp}{\ensuremath{\mathrm{pp}}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi\kern.12em\texttt{#1}}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern.12em\texttt{#1}}}
+% Set to false when merging longer contributions to let the text flow automatically.
+\newif\ifdraftpages
+\draftpagestrue
+\newcommand{\draftbreak}{\ifdraftpages\clearpage\fi}
+\title{AdaptiveHAR\\Robust Motion Features under Sensor Dropout}
+\author{AdaptiveHAR Project Team\\DSA5020 \quad $\cdot$ \quad Data and Feature Engineering}
+\begin{document}
+\maketitle
+\input{sections/introduction}
+\input{sections/related_work}
+\draftbreak
+\input{sections/method_data}
+\draftbreak
+\input{sections/method_features}
+\input{sections/team_model_method}
+\input{sections/team_controller_method}
+\draftbreak
+\input{sections/experiment_protocol}
+\draftbreak
+\input{sections/experiment_features}
+\draftbreak
+\input{sections/experiment_quality}
+\draftbreak
+\input{sections/experiment_augmentation}
+\input{sections/team_model_experiment}
+\input{sections/team_controller_experiment}
+\input{sections/limitations}
+\draftbreak
+\input{references}
+\end{document}

@@ -1,0 +1,99 @@
+# AdaptiveHAR Data Engineering Configuration (v1_official)
+raw_data_dir: 'Experiment/Dataset/pamap2+physical+activity+monitoring/PAMAP2_Dataset/PAMAP2_Dataset'
+output_dir: "data/processed/v1_official"
+figures_dir: "reports/figures"
+checkpoint_dir: "models"
+
+seed: 42
+acc_scale: "16g" # Configurable: "16g" or "6g"
+
+subjects: [101, 102, 103, 104, 105, 106, 107, 108, 109]
+protocol_activities: [1, 2, 3, 4, 5, 6, 7, 12, 13, 16, 17, 24]
+
+activity_names:
+  1: "Lying"
+  2: "Sitting"
+  3: "Standing"
+  4: "Walking"
+  5: "Running"
+  6: "Cycling"
+  7: "Nordic walking"
+  12: "Ascending stairs"
+  13: "Descending stairs"
+  16: "Vacuum cleaning"
+  17: "Ironing"
+  24: "Rope jumping"
+
+raw_fs_hz: 100
+target_fs_hz: 50
+downsample_factor: 2
+max_timestamp_gap_sec: 0.05
+
+window_size: 128
+window_stride: 64
+
+corruptions:
+  gaussian_noise:
+    mild:
+      sigma: 0.20
+    mid:
+      sigma: 0.50
+    severe:
+      sigma: 1.00
+  missing_burst:
+    fill_mode: "interpolate" # "interpolate" or "zero"
+    mild:
+      channel_prob: 0.15
+      len_min: 10
+      len_max: 20
+    mid:
+      channel_prob: 0.35
+      len_min: 25
+      len_max: 45
+    severe:
+      channel_prob: 0.60
+      len_min: 50
+      len_max: 80
+  sensor_failure:
+    failure_mode: "zero" # "zero" or "flatline"
+    mild:
+      window_prob: 0.30
+    mid:
+      window_prob: 0.65
+    severe:
+      window_prob: 1.00
+
+physics_aug:
+  clones_per_subject: 4
+  virtual_subject_id_start: 201
+  rotation_deg_range: [-15.0, 15.0]
+  speed_scale_range: [0.85, 1.15]
+  amp_scale_range: [0.85, 1.15]
+  gravity_lowpass_hz: 0.3
+  acc_bias_range: [-0.15, 0.15]
+  gyro_bias_range: [-0.02, 0.02]
+  acc_noise_std: 0.05
+  gyro_noise_std: 0.01
+
+diffusion_aug:
+  timesteps: 500
+  schedule: "cosine"
+  base_channels: 64
+  channel_mults: [1, 2, 4]
+  dropout: 0.1
+  cfg_drop_prob: 0.15
+  cfg_scale: 2.0
+  epochs: 200
+  batch_size: 128
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  ema_decay: 0.995
+  use_amp: true
+  sampling_mode: "sdedit" # Configurable: "sdedit" or "pure_ddim"
+  ddim_steps: 50
+  ddim_eta: 0.0
+  sdedit_t_range: [150, 250]
+  target_multiplier: 4
+  class_balance_power: 0.85
+  synthetic_subject_id_start: 301
+  checkpoint_name: "diffusion_1d_unet.pt"

@@ -1,0 +1,147 @@
+{
+  "tag": "v1.0.0",
+  "archive": {
+    "name": "AdaptiveHAR_Team.zip",
+    "size": 2693155991,
+    "sha256": "45645827799b931cc44b2e4bf865d21c5c58e4070d3a4f021e19e74d39bbb88a"
+  },
+  "parts": [
+    {
+      "name": "AdaptiveHAR_Team.zip.001",
+      "size": 112214833,
+      "sha256": "20365a7f38a6be655adc2b92b616188a7219a934a256ac6a550db0225cd8b067"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.002",
+      "size": 112214833,
+      "sha256": "5b75983b2c18ed7cd9eb44e1e1a200c52461420dca81abf8d7fa11f399d21c0e"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.003",
+      "size": 112214833,
+      "sha256": "95cb64ef374fd815e680d31b0b6a171aae9604b7ea3865ca4f94e4b06603d1f6"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.004",
+      "size": 112214833,
+      "sha256": "f0add7c688cb12adbde8b5ec8f9a077920436b25d4de8cff2905a25d55ecf8c2"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.005",
+      "size": 112214833,
+      "sha256": "d73448b164a165a1b437691e485d4d4b07d7da85ca410af9cf142c425820cd5e"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.006",
+      "size": 112214833,
+      "sha256": "6a83efa04a9990261d95b92b4ae1c0612e2d304f5b0b0684b5ba8596e16f4da4"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.007",
+      "size": 112214833,
+      "sha256": "a7afa998e5b5088b81957645d56d53294ad8c27695aea6d5c75610f5407674dd"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.008",
+      "size": 112214833,
+      "sha256": "8e8f9354949796b6be38d520a2b00639a1a368ab51087460dc51bce2d04f4b30"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.009",
+      "size": 112214833,
+      "sha256": "09a26711706b8839f86cdf18035d2533a6f72a75f4d4b82f6ea19aba1a1a2fc0"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.010",
+      "size": 112214833,
+      "sha256": "ec758eecf59cd662949af450098d28a2e3714e75ae677858245b0c2c0e1cb8be"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.011",
+      "size": 112214833,
+      "sha256": "efff6b1258ade47f7daa122c16b0a71a552f7c81766cc7b9a4d386e26dc32957"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.012",
+      "size": 112214833,
+      "sha256": "c14094ed733e4440469ae8a62a3b9bea183f533e97d3c9c35d65981f6d6961d3"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.013",
+      "size": 112214833,
+      "sha256": "da5a0205406f79b200a97a77cff5d7b2e64d31d3018eb1caf2996575d31875d7"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.014",
+      "size": 112214833,
+      "sha256": "4113fc1a41073e59f19ed40e02001b4be3ed15fd4446a662db0b9c051a74fa3c"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.015",
+      "size": 112214833,
+      "sha256": "72944cbb32835b75e18369e825ef053ad43d8898b3af10fac1ebd8dee4d44306"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.016",
+      "size": 112214833,
+      "sha256": "0131743681f20c78b82d6955557a00fe26d025263f58feeb0f3d6109dc87db0d"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.017",
+      "size": 112214833,
+      "sha256": "1498f81fbc68d07aca3ec50f04c09ab5fee374e4aeb5f368c3ca8e993ae4253a"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.018",
+      "size": 112214833,
+      "sha256": "ff7b0ed448f0470c5f6a972b1b281ccd4e5c0e6868d0e8576689244347381db1"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.019",
+      "size": 112214833,
+      "sha256": "d16bc76f8b253727450d31bab86a8eef03fd52cdefb12049be3e14764c48e77d"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.020",
+      "size": 112214833,
+      "sha256": "62fd885df8f3534d7c0d71f1fcbd0efe81b12d495179f3005068d1187bdb90b5"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.021",
+      "size": 112214833,
+      "sha256": "c50634792ed5c3c7d2d66e81bddff8a67c7f585c0ae75ae9db4d7a02f677b11d"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.022",
+      "size": 112214833,
+      "sha256": "ab73f3d6efd48f3639f1f69d04917c6a931d1a5c5cceaf0deb53474982c42414"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.023",
+      "size": 112214833,
+      "sha256": "b6a8be27d547047da0cb2545c3f04b570e13a51a7e84a326f302c4897cdf2a60"
+    },
+    {
+      "name": "AdaptiveHAR_Team.zip.024",
+      "size": 112214832,
+      "sha256": "b6a6713a1ff5848ba161f4672498ab1f982c8915e6af783d4b43f022b00c9e22"
+    }
+  ],
+  "extras": [
+    {
+      "name": "diffusion_1d_unet.pt",
+      "size": 42239019,
+      "sha256": "246691d266a3b502c8d288a7d9412c3a645dbe7897c295d3d582d42dd05b2e2f"
+    },
+    {
+      "name": "AdaptiveHAR_Report.pdf",
+      "size": 321480,
+      "sha256": "e56dbf32da61a38bff6755a655579aaaa2108f9bf77cb557d9ffecc981aa1a34"
+    },
+    {
+      "name": "AdaptiveHAR_NeurIPS_2026_LaTeX.zip",
+      "size": 87500,
+      "sha256": "d01e1a437c893f01faea242987ccbf4ce69d382597baeb294e552d950444523d"
+    }
+  ]
+}

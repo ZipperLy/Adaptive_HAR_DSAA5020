@@ -1,0 +1,37 @@
+\section{Method}
+\subsection{Signals, segmentation and participant isolation}
+We use the 12 protocol activities with IDs 1--7, 12, 13, 16, 17 and 24 from PAMAP2 \cite{pamap}. For each hand, chest and ankle unit we retain three acceleration axes ($\pm16g$, in $\mathrm{m/s^2}$) and three angular velocity axes (rad/s). We call the hand unit the wrist throughout. We omit heart rate, magnetometer, temperature, orientation and the second accelerometer. The resulting 18 channels have a common sampling grid.
+
+The frozen project pipeline splits at activity transitions, reversed or invalid timestamps and gaps over 50\,ms. Within each segment it retains every second sample of the 100\,Hz stream. We save the missingness mask at 50\,Hz before interpolation. All six channels of each unit share exactly the same missing instants in these development records. We represent a gap by $M_{tg}=1$ for time $t$ and site $g$. We use linear interpolation inside a segment and the nearest observation at its ends. The resulting reference retains evidence of natural gaps in its mask. We call it \emph{clean} throughout.
+
+A window spans 128 samples (2.56\,s). Recognition uses stride 64 and incidence audits use stride 128. We reproduce the saved training and validation tensors, masks and labels exactly. Channel means $\mu_c$ and standard deviations $\sigma_c$ come from the training windows of each fold. The recognizer receives $Z_{tc}=(X_{tc}-\mu_c)/\sigma_c$. We compute vector lengths in physical units before this transformation.
+
+\begin{table}[ht]
+\caption{Development split. Class counts refer to activities with at least one complete-length window. The final test participants S102 and S108 remain outside this study.}
+\label{tab:split}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Participant & S103 & S104 & S105 & S106 & S107 & S109 & S101\\
+\midrule
+Role & Train & Train & Train & Train & Train & Train & Validation\\
+Windows & 1,346 & 1,792 & 2,107 & 1,934 & 1,800 & 48 & 1,932\\
+Classes & 8 & 10 & 12 & 12 & 11 & 1 & 12\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Four models of missingness}
+We generate masks on a continuous segment before windowing so that shared samples agree across adjacent windows. Donors and fitted probabilities always come from the training side of the fold. No generator reads the activity label as an input. All methods share the pipeline's annotated segment boundaries.
+
+\paragraph{Independent and Markov sampling.}
+The independent model draws a Bernoulli variable at each time and site with that site's empirical missing fraction. A two-state chain instead estimates $p_g=P(M_{t+1,g}=1\mid M_{tg}=0)$ and $q_g=P(M_{t+1,g}=0\mid M_{tg}=1)$ by counting transitions within segments. Its initial probability of loss is $p_g/(p_g+q_g)$. Both models draw sites independently and apply one mask to all six axes of a unit.
+
+\paragraph{Uniform and motion-matched replay.}
+Uniform replay copies all three mask columns together. Each block contains up to 1,024 samples (20.48\,s), with a shorter final block. Every legal training start for that length is equally likely. To model activity differences without supplying activity labels, we calculate a scalar motion intensity for a block $B$ with $L$ samples and acceleration vectors $a_{tg}$,
+\begin{equation}
+ r(B)=\left[\frac{1}{3L}\sum_{t\in B}\sum_{g=1}^3
+     \left(\lVert a_{tg}\rVert_2-9.81\right)^2\right]^{1/2}.
+ \label{eq:intensity}
+\end{equation}
+We draw 64 candidate blocks with replacement and copy the mask of the closest candidate in absolute intensity difference. The simulator sees the reference signal before injecting loss. This is an offline procedure. It can use future motion within the block and inherits any smoothing of native gaps.

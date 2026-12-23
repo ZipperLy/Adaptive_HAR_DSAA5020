@@ -1,0 +1,37 @@
+\subsection{Paired corruption and signal reconstruction}
+We compare simulated masks $A$ to recorded masks $M$ directly. For recognition we hide $M\lor A$ and discard every previous fill there. For recovery we score $H=A\land\neg M$, the newly hidden observations. Stress tests insert a 10-, 35- or 65-frame gap at a random site and interior position per eligible 384-frame interval.
+
+We compare training-mean fill, forward fill, linear interpolation and shape-preserving piecewise cubic interpolation (PCHIP) \cite{pchip}. The interpolants use future observations and extend the nearest endpoint. Leading gaps under forward fill and fully masked channels use the training mean. We compute
+\begin{equation}
+ \mathrm{nRMSE}=\sqrt{\frac{1}{|H_s|}\sum_{i\in H_s}
+       \left(\frac{\widehat X_i-X_i}{\sigma_{c(i)}}\right)^2},\qquad
+ D_{\mathrm{TV}}=\tfrac12\sum_{k=1}^{64}|\widehat P_k-P_k|,
+\end{equation}
+where $H_s$ expands $H$ over the six site channels and $c(i)$ identifies the channel of reading $i$. For each affected site window we average distances over acceleration and gyroscope magnitudes. Each power spectrum $P$ uses mean removal, a Hann taper, DC exclusion and unit-sum normalization. We drop flat references, assign unit distance to a newly flat prediction and repeat the analysis on intact references.
+
+\subsection{Motion features and quality measurements}
+\begin{table}[ht]
+\caption{Feature sets for the six triads (three accelerometers and three gyroscopes).}
+\label{tab:blocks}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llp{3.85in}@{}}
+\toprule
+Name & Size & Definition\\
+\midrule
+Axis90 & 90 & Mean, SD, minimum, maximum and mean square of each normalized axis.\\
+Mag30 & 30 & The same five statistics on each physical triad magnitude.\\
+Freq30 & 30 & Peak, centroid and power shares in $(0,3)$, $[3,8)$ and $[8,25]$ Hz.\\
+Robust30 & 30 & Magnitude P10, P50, P90, IQR and median absolute deviation.\\
+Mag39 & 39 & Mag30 with three site-specific acceleration directions.\\
+Hybrid39 & 39 & Robust30 with the same nine direction coordinates.\\
+Axis+H & 129 & Axis90 concatenated with Hybrid39.\\
+Full150 & 150 & Axis90, Mag30 and Freq30 concatenated.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The unit vector of component-wise median acceleration approximates posture. Feature drift is the RMS of paired differences divided component-wise by the training SD. Both denominators use a $10^{-8}$ floor.
+
+A pilot isolated the effect of axis synchrony on the 639 of 970 disjoint S101 windows with no gaps. We shifted training masks through six matched placements, preserving each axis's event lengths and aggregate positions. Aligning the axes gave mean Freq30 drift of 0.0623 versus 0.0679 when staggered. Only two of 50 rope-jumping windows qualified. We therefore keep all windows in the main study.
+
+Let $u_c=\operatorname{median}_t|\Delta^2 Z_{tc}|$. We compare the lower quartile over all 18 scores (\qall) with the largest of the three within-site lower quartiles (\qmax). Baselines use the RMS of all second differences, the fraction of missing entries and the number of channels with temporal SD below $10^{-4}$.

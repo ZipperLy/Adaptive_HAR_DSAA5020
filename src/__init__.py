@@ -1,0 +1,1 @@
+"""AdaptiveHAR source package."""

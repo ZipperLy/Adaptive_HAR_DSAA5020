@@ -1,0 +1,24 @@
+\subsection{Equal-budget comparison of existing augmentation sources}
+The existing physics augmentation creates four virtual profiles per training participant. It estimates a low-frequency acceleration component at 0.3\,Hz, scales the dynamic component, rotates both triads of a site together and resamples the segment before windowing. Per-axis Euler angles lie within $\pm15^\circ$. Amplitude and speed multipliers range from 0.85 to 1.15. Bias and small Gaussian perturbations complete the transformation. This pool adds 35,739 windows.
+
+The second pool adds 36,108 windows from the project's class-conditional 1D diffusion model \cite{ddpm}. The 5.26-million-parameter network was trained for 200 epochs on a 500-step cosine schedule. Generation perturbs real class-matched examples at steps 150--250 and denoises them using a truncated 50-step DDIM grid \cite{ddim} with guidance scale 2. This adapts the SDEdit idea \cite{sdedit} to sensor sequences. The synthetic identifiers index generated rows and do not represent new participants.
+
+Both pools were constructed from all six training participants. We therefore evaluate them only on S101. Each Axis90 forest uses the original 9,027 windows and 9,027 additional draws with replacement at exactly the original label counts. The control resamples real data. The mixture chooses physics or diffusion with probability one half per additional row. All arms see the same 18,054-row budget and three seeds.
+
+\begin{table}[ht]
+\caption{S101 macro-\Fone{} (\%) using the original v1 window-level benchmark. Severe noise has unit SD after scaling. Severe gaps select each channel with probability 0.60 for a 50--80 frame burst. Severe failure disables one site per window. All nine severity combinations are in the study tables.}
+\label{tab:augmentation}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Additional draws & Clean & Severe noise & Severe gaps & Severe failure\\
+\midrule
+Real resampling & 85.60 & 34.73 & 81.54 & 54.91\\
+Physics & 85.89 & 27.47 & \textbf{82.99} & 48.75\\
+Diffusion & \textbf{86.54} & \textbf{36.76} & 82.04 & \textbf{55.92}\\
+Mixture & 85.77 & 30.65 & 82.76 & 50.31\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Diffusion improved the clean control by 0.94\,pp. Physics gave the best severe-gap score but lost 7.26\,pp under severe noise. This single validation participant cannot establish whether these differences generalize. Table~\ref{tab:recognition} uses a smaller training set in each internal fold and independent evaluation participants.

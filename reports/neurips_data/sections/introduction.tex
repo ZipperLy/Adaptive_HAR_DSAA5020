@@ -1,0 +1,10 @@
+\begin{abstract}
+A wearable sensor can lose the same fraction of readings in isolated bursts or throughout an activity. On PAMAP2, independent dropout affected 34.0\% of single-site windows despite matching the average loss rate closely. The recorded incidence was 15.4\%. Matching training masks by acceleration intensity reduced the error in activity-specific incidence from 28.3 to 20.1 percentage points compared with uniform replay. We also tested four imputation rules and eight feature sets using fixed random forests for recognition. Adding robust magnitude and direction features improved macro-\Fone{} by 4.55 points under isolated impulses and reduced it by 10.99 points under global white noise. Both effects held for all five multi-activity participants in our internal evaluation.
+\end{abstract}
+
+\section{Introduction}
+A wrist sensor can lose a handful of samples during a long walk. The consequences for a window-based classifier depend on their timing. Twenty missing readings in one short interval may affect two overlapping windows. The same number spread over a recording can affect twenty or more. A benchmark calibrated only to the fraction of missing samples leaves this distinction unresolved.
+
+AdaptiveHAR studies the use of signal quality to allocate computation in wearable human activity recognition (HAR). Its data pipeline must preserve the information used to recognize a posture as well as the evidence of a sensor fault. For example, a steady wrist can indicate sitting or a frozen reading. A large second difference can indicate running or electronic noise. Each ambiguity changes the interpretation of a quality score at inference time.
+
+We examine whether simulated gaps preserve the timing and activity distribution of recorded gaps, how interpolation changes motion spectra and which features retain activity information under each disturbance. Using paired windows and participant-level evaluation, we connect signal distortion to classification errors. We also compare two augmentation sources with equal training budgets.

@@ -1,0 +1,36 @@
+\subsection{Resistance to isolated spikes and sustained noise}
+At equal dimensionality, replacing the ordinary magnitude statistics in Mag39 with quantile summaries in Hybrid39 reduced mean impulse drift from 0.457 to 0.011. Hybrid39 retained nearly all of its clean macro-\Fone{} under impulses. A single spike can set the maximum of an entire window while moving the median very little. Persistent noise affects a much larger fraction of samples and can shift even the central quantiles.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.98\linewidth]{figures/feature_tradeoff.pdf}
+\caption{Effect of adding Hybrid39 to Axis90. Circles show paired changes for individual participants after averaging seeds. Bars and values show the five-person mean. Blue indicates a gain and orange a loss.}
+\label{fig:trade}
+\end{figure}
+
+Adding Hybrid39 to Axis90 gained 2.50--6.75\,pp under impulses and lost 5.91--15.28\,pp under global white noise (Figure~\ref{fig:trade}). S101 showed the same pattern. Its impulse scores rose from 78.57 to 82.37, while white-noise scores fell from 82.18 to 67.50. On S109's 48 rope-jumping windows, clean recall averaged 87.50\% for Axis90 and 84.72\% for Axis+H. 
+
+\subsection{Can simple quality scores identify a fault?}
+For local perturbations we draw a site every 512 frames (10.24\,s). White and AR(1) noise have marginal SD $0.5\sigma_c$, with AR coefficient 0.8 for the latter. Drift grows linearly from zero to a signed $\sigma_c$. A frozen site repeats its first reading. Its mask receives no new flag. A failed site carries an explicit flag. Each AUROC compares the affected windows to their own clean counterparts, with larger scores treated as alarms.
+
+\begin{table}[ht]
+\caption{Quality detection by fault type. RMS uses second differences. Flat counts constant channels. A mask can directly reveal a flagged failure. A near-zero AUROC means the score decreased under corruption, as expected when a site freezes.}
+\label{tab:quality}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Injected condition & RMS & \qall & \qmax & Flat & Missing fraction\\
+\midrule
+Global white & 0.697 & \textbf{0.981} & 0.941 & 0.500 & 0.500\\
+Local white & 0.768 & 0.612 & \textbf{0.978} & 0.500 & 0.500\\
+Local AR(1) & 0.631 & 0.610 & \textbf{0.905} & 0.500 & 0.500\\
+Impulse & \textbf{0.751} & 0.506 & 0.507 & 0.500 & 0.500\\
+Drift & 0.506 & 0.500 & 0.500 & 0.500 & 0.500\\
+Frozen site & 0.417 & 0.000 & 0.443 & \textbf{0.940} & 0.500\\
+Flagged failure & 0.422 & 0.000 & 0.444 & 0.960 & \textbf{1.000}\\
+Motion-matched gaps & 0.496 & 0.490 & 0.490 & 0.500 & \textbf{0.810}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+A fixed threshold at the training 95th percentile of \qmax{} detected 93.56\% of local white noise and only 11.22\% of local AR(1) noise. The clean alarm rate was 4.66\% overall and 62.73\% for running (three participants). On windows with one noisy site, the largest site quartile located 99.87\% of white and 96.73\% of colored noise sources.
