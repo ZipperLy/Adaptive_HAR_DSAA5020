@@ -43,3 +43,9 @@ __pycache__/
 ~$*
 .DS_Store
 Thumbs.db
+
+# Part 2 local model runs and regenerated figures
+*.keras
+/part2/outputs/
+/part2/outputs_v2/
+/part2/figures_v2/

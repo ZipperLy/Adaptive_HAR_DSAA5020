@@ -1,0 +1,115 @@
+{
+  "mode": "formal",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.18",
+  "backend": "torch",
+  "packages": {
+    "keras": "3.15.1",
+    "torch": "2.12.1+cu130",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.8.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "cuda": "13.0",
+  "data_version": "v1_official",
+  "train_split": "physics",
+  "train_dataset": "train_physics_30subj",
+  "n_train_windows": 44766,
+  "train_subjects_observed": [
+    103,
+    104,
+    105,
+    106,
+    107,
+    109,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+  ],
+  "subjects": {
+    "train_subjects": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      109
+    ],
+    "val_subjects": [
+      101
+    ],
+    "test_subjects": [
+      102,
+      108
+    ]
+  },
+  "imu_groups": {
+    "wrist": [
+      0,
+      6
+    ],
+    "chest": [
+      6,
+      12
+    ],
+    "ankle": [
+      12,
+      18
+    ]
+  },
+  "label_names": {
+    "0": "Lying",
+    "1": "Sitting",
+    "2": "Standing",
+    "3": "Walking",
+    "4": "Running",
+    "5": "Cycling",
+    "6": "Nordic walking",
+    "7": "Ascending stairs",
+    "8": "Descending stairs",
+    "9": "Vacuum cleaning",
+    "10": "Ironing",
+    "11": "Rope jumping"
+  },
+  "input_layout": "NTC",
+  "epochs": 30,
+  "batch_size": 64,
+  "mixup_alpha": 0.2,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dropout_candidates": [
+    0.65
+  ],
+  "fixed_dropout": 0.65,
+  "noise_jitter_std": 0.3,
+  "dropout_fill_normalized": 0.0,
+  "checkpoint_monitor": "val_loss",
+  "start_from_epoch": 5,
+  "skip_baseline_cnn": true,
+  "skip_rf": true,
+  "upstream_revision": "7f1e0738b7f143608634b9b612196d7aab4d282a"
+}
