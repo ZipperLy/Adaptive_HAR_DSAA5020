@@ -22,6 +22,27 @@ pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 ```
 
+## 下载项目与数据
+
+使用 Git 和 Python 3.10 或更高版本。下载脚本只依赖 Python 标准库。以下命令从公开的 [v1.0.0 发布页](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases/tag/v1.0.0) 获取项目共享包并安装数据。
+
+```sh
+git clone https://github.com/ZipperLy/Adaptive_HAR_DSAA5020.git
+cd Adaptive_HAR_DSAA5020
+python scripts/get_team.py --install
+python -m pip install numpy
+python -B check_dev.py
+```
+
+完整共享包压缩后约 2.69 GB，分为 24 个文件。脚本按[发布清单](release/team-manifest.json)逐卷校验 SHA-256，合并为 `exports/github/AdaptiveHAR_Team.zip`，再将数据装入对应目录。建议预留约 8 GB 空间。中断后重跑同一命令即可复用已验证分卷。遇到同名但内容不同的数据，脚本会停止并列出冲突路径。
+
+- **只取共享包**　运行 `python scripts/get_team.py`。已有 24 个分卷可追加 `--parts-dir 文件夹路径` 离线合并。
+- **只做论文合稿**　直接下载 [Overleaf 源码包](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases/download/v1.0.0/AdaptiveHAR_NeurIPS_2026_LaTeX.zip) 或 [PDF](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases/download/v1.0.0/AdaptiveHAR_Report.pdf)。
+- **重新运行数据实验**　安装 `reports/har_study/requirements.txt` 中的分析依赖，参考[中文复现说明](reports/har_study/README.md)。处理好的增强数据已包含在共享包中。需要单独采样时可下载[生成器权重](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases/download/v1.0.0/diffusion_1d_unet.pt) 至 `models/diffusion_1d_unet.pt`。
+- **原始记录范围**　共享包仅附开发用七人的 Protocol 记录。完整 v1 评测数据已预处理。若要从零重建 v1，请先从 [PAMAP2](https://doi.org/10.24432/C5NW2H) 获取全部九人的 Protocol 文件，核对 `configs/data_config.yaml` 中的路径。
+
+项目中的早期手册和阶段报告记录了数据开发过程。上面的下载方式和当前实验说明适用于此仓库。会议视频、临时文件和本机设置未放入仓库。
+
 ## 数据与验证
 
 统一输入为 50 Hz、18 通道、128 帧的窗口，步长为 64 帧。六位真实训练参与者共有 9,027 个窗口。S101 的 1,932 个窗口供开发验证。S102、S108 的测试文件保留给模型和阈值确定后的最终评测。
