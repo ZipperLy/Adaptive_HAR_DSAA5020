@@ -1,0 +1,77 @@
+{
+  "status": "E1_E9_completed_and_audited_stopped",
+  "tests_passed": 149,
+  "test_suites": [
+    {
+      "file": "final_unit_tests_v2.xml",
+      "tests": 105,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "final_framework_tests_v2.xml",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "final_handoff_tests.xml",
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "final_data_freeze_tests.xml",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "final_execution_audit_tests.xml",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "full_predictions": 1097280,
+  "timing_invocations": 86400,
+  "performance_batch_size": 128,
+  "timing_batch_size": 1,
+  "timing_subset_per_condition": 64,
+  "preserved_calibration_files": 135,
+  "source_frozen_plan_sha256": "126fa53c0bc242fe5ed9a9063cf1190798d6d219f409ce4492056c0d1ac9c178",
+  "calibration_unchanged": true,
+  "threshold_model_or_condition_changes": false,
+  "only_authorization_flag_changed": true,
+  "new_framework_initial_count_assertion_failure_preserved": "final_framework_tests.xml",
+  "primary_pooled_f1_drop_over_001": {
+    "confidence_only": 15,
+    "quality_aware": 17
+  },
+  "timing_instability_retained": "Baseline seed42 Full 22.9837 ms vs other Full models approx 5.6 ms; uninvestigated nonstationarity, no exclusion/rerun",
+  "cpu_brand_read_after_run": "Intel Core i9-14900HX",
+  "protected_repositories": {
+    "upstream": {
+      "commit": "7f1e0738b7f143608634b9b612196d7aab4d282a",
+      "tracked_changes": ""
+    },
+    "team": {
+      "commit": "3d4f064962116ac07bfa5d0be607912dc0e20803",
+      "tracked_changes": ""
+    }
+  },
+  "files": {
+    "part3\\outputs\\final_main_v1\\COMPLETE.json": "6967263ed516fbe19cd5b53ed636f4dd7bb265968aa3ae1a95f857b65a5fc825",
+    "part3\\outputs\\final_main_v1_analysis\\COMPLETE.json": "52fe9857aea1efce1c256300cebab81ffd0e5f27bb8a08efaf5b8287776c6810",
+    "part3\\provenance\\final_execution_audit.json": "a4aa3f4d0a66b158e2cc87e7c12445569366d00e00a1b907d5c0f01cf80a3ce0",
+    "part3\\docs\\FINAL_MAIN_RESULTS_REVIEW.md": "8c1b605fa039a68e9af6d29a402ef5dc8d8993aa476336b66b7e8e294c619fe3",
+    "part3\\docs\\FINAL_MAIN_PROTOCOL.md": "ebb99b1f9554cbfcb7369721ccab44bb96a8f3e2fc764ec82668c3c113972946",
+    "part3\\README.md": "dad25d05d490b2222d7e256b97f609abeacba796ad80da8d5c02a96f3bdaba86"
+  },
+  "no_extra_training_tuning_group_dropout_or_push": true
+}

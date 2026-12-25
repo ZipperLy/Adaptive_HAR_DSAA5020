@@ -1,0 +1,1047 @@
+{
+  "purpose": "data_acceptance_not_har_performance",
+  "meta_sha256": "fd8e1db8ad6b37ff83180dd39413e4499f815fea2431a00073e1a7ce609595a1",
+  "files": {
+    "test_clean.npz": {
+      "sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.004709799458661418,
+      "normalization_max_abs_error": 0.0,
+      "split": "test",
+      "condition": "clean",
+      "severity": 0,
+      "condition_id": "clean",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_gaussian_noise_mid.npz": {
+      "sha256": "db6443f17f37ff9566e282ca731165d50d32a9e86ec8b082900b5356a8c629eb",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.004709799458661418,
+      "normalization_max_abs_error": 3.814697265625e-06,
+      "split": "test",
+      "condition": "gaussian_noise",
+      "severity": "mid",
+      "condition_id": "gaussian_noise_mid",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_gaussian_noise_mild.npz": {
+      "sha256": "b7cb06ce24764a8793375553125fdf6f4634ee6a801613993dba309180261ca4",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.004709799458661418,
+      "normalization_max_abs_error": 3.814697265625e-06,
+      "split": "test",
+      "condition": "gaussian_noise",
+      "severity": "mild",
+      "condition_id": "gaussian_noise_mild",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_gaussian_noise_severe.npz": {
+      "sha256": "a4a1d009e23f65dd3866c9b1904e8619a87bbb3dc6ad849d9b573f2d4388b718",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.004709799458661418,
+      "normalization_max_abs_error": 3.814697265625e-06,
+      "split": "test",
+      "condition": "gaussian_noise",
+      "severity": "severe",
+      "condition_id": "gaussian_noise_severe",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_missing_burst_mid.npz": {
+      "sha256": "80d4cd8dc2f9973e43502b7f0ad9e3e6c92ea72f5d377a5a916d9e3b8407acd5",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.09889532241087051,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "missing_burst",
+      "severity": "mid",
+      "condition_id": "missing_burst_mid",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_missing_burst_mild.npz": {
+      "sha256": "f72560b12d1299e8d7b070fbc84eb0de6d0573d8aae8c9ca42c0a88153428e47",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.02207721166201881,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "missing_burst",
+      "severity": "mild",
+      "condition_id": "missing_burst_mild",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_missing_burst_severe.npz": {
+      "sha256": "3ce53950dcbb488f31f856345e0f00689370536497339d4ef829aeca3d9c7389",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.30791675637713256,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "missing_burst",
+      "severity": "severe",
+      "condition_id": "missing_burst_severe",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_sensor_failure_mid.npz": {
+      "sha256": "c4ed5a1ee9c327d98a8b88e9151bac6aac5ed2e5f367d5e3911ad0d980d233a3",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.2234110994914698,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "sensor_failure",
+      "severity": "mid",
+      "condition_id": "sensor_failure_mid",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_sensor_failure_mild.npz": {
+      "sha256": "8a7104ee9a09b1ec4dcc9f6a61f0902e3581931f13047e62fe22df5173f48059",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.10113188976377953,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "sensor_failure",
+      "severity": "mild",
+      "condition_id": "sensor_failure_mild",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "test_sensor_failure_severe.npz": {
+      "sha256": "3d51bbbf22f23a2ce9492b607229e70589ff164d4f23117fc47abaf2e484c8e8",
+      "samples": 4064,
+      "shape": [
+        4064,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        102,
+        108
+      ],
+      "class_counts": [
+        369,
+        351,
+        393,
+        498,
+        199,
+        393,
+        455,
+        222,
+        187,
+        348,
+        480,
+        169
+      ],
+      "missing_fraction": 0.33641040231299213,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "test",
+      "condition": "sensor_failure",
+      "severity": "severe",
+      "condition_id": "sensor_failure_severe",
+      "source_anchor_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "train_baseline_6subj.npz": {
+      "sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b",
+      "samples": 9027,
+      "shape": [
+        9027,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        109
+      ],
+      "class_counts": [
+        914,
+        902,
+        911,
+        1183,
+        395,
+        702,
+        848,
+        549,
+        494,
+        831,
+        1190,
+        108
+      ],
+      "missing_fraction": 0.0034549130386617925,
+      "normalization_max_abs_error": 0.0,
+      "split": "train",
+      "condition": "training",
+      "severity": null,
+      "condition_id": "train_baseline_6subj",
+      "source_anchor_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "train_diffusion_aug.npz": {
+      "sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd",
+      "samples": 45135,
+      "shape": [
+        45135,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324
+      ],
+      "class_counts": [
+        4512,
+        4459,
+        4499,
+        5663,
+        2158,
+        3577,
+        4224,
+        2882,
+        2626,
+        4149,
+        5692,
+        694
+      ],
+      "missing_fraction": 0.0006909826077323585,
+      "normalization_max_abs_error": 3.814697265625e-06,
+      "split": "train",
+      "condition": "training",
+      "severity": null,
+      "condition_id": "train_diffusion_aug",
+      "source_anchor_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "train_physics_30subj.npz": {
+      "sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284",
+      "samples": 44766,
+      "shape": [
+        44766,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "class_counts": [
+        4541,
+        4476,
+        4532,
+        5893,
+        1912,
+        3460,
+        4192,
+        2738,
+        2455,
+        4135,
+        5904,
+        528
+      ],
+      "missing_fraction": 0.0034501747047610536,
+      "normalization_max_abs_error": 0.0,
+      "split": "train",
+      "condition": "training",
+      "severity": null,
+      "condition_id": "train_physics_30subj",
+      "source_anchor_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_clean.npz": {
+      "sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.003659582039337474,
+      "normalization_max_abs_error": 0.0,
+      "split": "validation",
+      "condition": "clean",
+      "severity": 0,
+      "condition_id": "clean",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_gaussian_noise_mid.npz": {
+      "sha256": "a3573494eadaa3bae88a84ee8c0bdd31b6ccc9eb8464d68830b561dabc85cf38",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.003659582039337474,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "gaussian_noise",
+      "severity": "mid",
+      "condition_id": "gaussian_noise_mid",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_gaussian_noise_mild.npz": {
+      "sha256": "4d65d1e077dca6a29fa0fd538db084899c5de3cf7f7c969e3266a30c14c9299a",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.003659582039337474,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "gaussian_noise",
+      "severity": "mild",
+      "condition_id": "gaussian_noise_mild",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_gaussian_noise_severe.npz": {
+      "sha256": "c26b442167e1a81c1888cc228f7d3e0a3819499290adfb1879ab19c88ac9f5f9",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.003659582039337474,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "gaussian_noise",
+      "severity": "severe",
+      "condition_id": "gaussian_noise_severe",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_missing_burst_mid.npz": {
+      "sha256": "548b7a0e934ad0cc57dcd139de67cf7b4b09cfee928d3441c0fe1fbe211cd3be",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.09907245657925005,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "missing_burst",
+      "severity": "mid",
+      "condition_id": "missing_burst_mid",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_missing_burst_mild.npz": {
+      "sha256": "28c6b76e5f488f68747bbd1adb2c181f7e02bf6caf702dc8ff4590df054a6ab4",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.02119322593167702,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "missing_burst",
+      "severity": "mild",
+      "condition_id": "missing_burst_mild",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_missing_burst_severe.npz": {
+      "sha256": "f0b9684f57be6e725b5e66b2b16293079d65d6a2d35e504a01a54de990b89c79",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.30761246980676327,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "missing_burst",
+      "severity": "severe",
+      "condition_id": "missing_burst_severe",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_sensor_failure_mid.npz": {
+      "sha256": "486cac98b74693007f90e1253c5f2b15a6cefd9a366e8fb891aba6657f9dbf00",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.22116411102484473,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "sensor_failure",
+      "severity": "mid",
+      "condition_id": "sensor_failure_mid",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_sensor_failure_mild.npz": {
+      "sha256": "b55d4c4878cf0592ab088280c40c2b5a6942e0b768638a1b1cba48bbe3e716e2",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.09917399930986888,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "sensor_failure",
+      "severity": "mild",
+      "condition_id": "sensor_failure_mild",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    },
+    "val_sensor_failure_severe.npz": {
+      "sha256": "a92a8c3ee28bb85443d23b6ea22449b971e3834edb72c4eeb351e17eb70d155d",
+      "samples": 1932,
+      "shape": [
+        1932,
+        18,
+        128
+      ],
+      "dtypes": {
+        "X": "float32",
+        "X_raw": "float32",
+        "y": "int64",
+        "subject_id": "int64",
+        "missing_mask": "bool"
+      },
+      "subjects": [
+        101
+      ],
+      "class_counts": [
+        211,
+        182,
+        168,
+        172,
+        165,
+        183,
+        157,
+        121,
+        113,
+        178,
+        183,
+        99
+      ],
+      "missing_fraction": 0.33580136085231194,
+      "normalization_max_abs_error": 1.9073486328125e-06,
+      "split": "validation",
+      "condition": "sensor_failure",
+      "severity": "severe",
+      "condition_id": "sensor_failure_severe",
+      "source_anchor_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "pairing_verified": true,
+      "pairing_scope": "fixed_generation_row_order+y/subject+unchanged_coordinates; no original timestamps in v1"
+    }
+  },
+  "test_scope": "schema/normalization/source/pairing_only_no_predictions_or_policy_selection",
+  "baseline_scaler_recomputed_from_training_only": true
+}

@@ -1,0 +1,55 @@
+{
+  "started_at_utc": "2026-12-23T13:39:17.869329+00:00",
+  "declared_plan_sha256": "aeaa72c4af023060a5e80c68ee3f53fc1b51aaf3ee5e6af6b5b4f3a5b3686094",
+  "code": {
+    "part3_source_files_sha256": {
+      "scripts/accept_team_data.py": "be364c6568b2afedd8969a7efc4cd3ba39bf79a22cb92a958d847ab7773a07c4",
+      "scripts/calibrate_s101.py": "e93628adaa6e212243af0f3791d852bcc21c107a7981ddac230a4df918c43bff",
+      "scripts/demo.py": "578edd23e2f34bb58c246f839e269ed9084279c1e6b39264c480a4f613ce97ad",
+      "scripts/experiment.py": "b59b4d37bef8f8f2129b2ee1d44075c4e2b16072f90c3c86be2424cb70a5a8ed",
+      "src/adaptivehar_part3/__init__.py": "0e13d93417682451fcddaafa797b16d3978b137e7bdd9a50951d10e3e03b310d",
+      "src/adaptivehar_part3/adapters.py": "648a21eb1293e390dd332ba6eaf958bb487aab63112da7be76576e353eb9d581",
+      "src/adaptivehar_part3/budget.py": "352f452a2e923a5f94d495c2677260a4e5dff25d84fd8d65d678d7b59fb9f239",
+      "src/adaptivehar_part3/calibration.py": "fe214a3b30ea7fed389a40f0d599fb86326c4035850612aefbb67b00f8dccb57",
+      "src/adaptivehar_part3/calibration_fast.py": "c8fdc761f5d457f7ce772f288b58708236285d3777b58263ae2f2afa6ea5c6b8",
+      "src/adaptivehar_part3/contracts.py": "230753461eb2553fe6756a2b29eb90691cfa87c4102d2802b16b4980c784b8da",
+      "src/adaptivehar_part3/data_io.py": "f0a4e04c3c9025ae259e87c29f1135d1fa5a93c7a031fa1965f374e86b85e494",
+      "src/adaptivehar_part3/engine.py": "da21f99f4e236464bc56bc8a2fc5a14d52565c346216ba3142662efb9d7752dc",
+      "src/adaptivehar_part3/experiments.py": "2b0412afa4456468a9220a582979ffc67dbbd6c19c49072c41b34a8f820ff5df",
+      "src/adaptivehar_part3/logging.py": "f5a187e47fb75bdf78d015308cb875cba726807594dea9011d430d9be2820725",
+      "src/adaptivehar_part3/metrics.py": "ccb2ec1a9309085a6a89c76f99f140c57fe06a83860a9c3856186c923b60ef74",
+      "src/adaptivehar_part3/mock.py": "db2df24a8402c5757b88411e1018ecf61e899be5ae128b79b1d9a71b7585a6bb",
+      "src/adaptivehar_part3/model_io.py": "15780041a7b35d312b54bcd127384c90acdbf1331ac5760b7838ea8977ce1b3a",
+      "src/adaptivehar_part3/policies.py": "274e918f65aa1da97cee2c27033b1b0f2073d65fbea8fe676adeb8ba980d105d",
+      "src/adaptivehar_part3/quality.py": "e7f0bf3d83bf876fcdb06dff46f8d618f50b87df2f110d62176f85d08bbf25a1",
+      "src/adaptivehar_part3/reporting.py": "84b54841c4f4f841dd7e88fd9a5322fed39035a850ad97df34aeedc0ddca5dce",
+      "src/adaptivehar_part3/team_data.py": "b7eb665012d3a750a3cbaebd77b2b09caf0d765aa65c475484c925982e3cf3ff",
+      "src/adaptivehar_part3/validation_protocol.py": "dfa7fc8b60ea9d1a7b58b390bab284e0895ec2bbfa174a656d008f15b72938e8"
+    },
+    "part3_source_tree_sha256": "b4d61667032a98815016e30aaf6cefcdc5869788abe80b59ea15cde781bf1750",
+    "repositories": {
+      "upstream": {
+        "commit": "7f1e0738b7f143608634b9b612196d7aab4d282a",
+        "tracked_changes": ""
+      },
+      "team": {
+        "commit": "3d4f064962116ac07bfa5d0be607912dc0e20803",
+        "tracked_changes": ""
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "keras": "3.15.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "1.26.4",
+    "device": "cpu",
+    "backend": "torch",
+    "threads": 1,
+    "batch_size": 128,
+    "seed": 20261223
+  },
+  "test_npz_loaded": false,
+  "test_metrics_used": false,
+  "runtime_latency_reported": false
+}

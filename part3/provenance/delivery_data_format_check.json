@@ -1,0 +1,10 @@
+{
+  "scope": "S101 data-format/hash only; no recognition inference",
+  "shape": [
+    1932,
+    128,
+    18
+  ],
+  "ntc_export_sha256": "6c0f43b5a5c80ea0937e2a68f3932d21ecea19472c4144ffecff791627cb4fa0",
+  "original_npz_unchanged": true
+}

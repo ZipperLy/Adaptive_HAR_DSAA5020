@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-25T14:21:42.558684+00:00",
+  "branch": "part3-final",
+  "base_commit": "5167d19e0c5fa2b9b736df2f6157e64f7ceb20ce",
+  "local_main_unchanged": true,
+  "commit_created": false,
+  "push_performed": false,
+  "merge_performed": false,
+  "github_login": "yufeisun-ai",
+  "repository_permission": "write",
+  "author_name": "Yufei Sun",
+  "author_email": "90733708+yufeisun-ai@users.noreply.github.com",
+  "all_preexisting_team_file_hashes_unchanged": true,
+  "preexisting_files_checked": 215,
+  "new_files_only_under_part3": true,
+  "expected_staged_file_count": 212,
+  "largest_file": "part3/records/calibration_search/diffusion_seed43_p000.json.gz",
+  "largest_file_bytes": 4631938,
+  "fresh_software_tests": {
+    "passed": 115,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "111 preserved delivery functional/portability tests + 4 repository storage/integrity tests"
+  },
+  "saved_result_replay": {
+    "non_complete_files": 15,
+    "all_byte_identical": true,
+    "model_inference_performed": false
+  },
+  "artifact_checks": {
+    "registered_hashes": 70,
+    "models": 21,
+    "official_data_cases": 20,
+    "accepted_ntc_exports": 20,
+    "frozen_policies": 9,
+    "model_inference_performed": false
+  },
+  "secret_scan": {
+    "rules": 4,
+    "findings": [],
+    "compressed_search_records_scanned": true,
+    "manually_reviewed_non_secret": "Original upstream deployment/benchmark.py line 18 contains a literal example password placeholder, not an actual credential."
+  },
+  "historical_locator_metadata_files": [
+    "part3/configs/final_measurement.json",
+    "part3/configs/final_test_authorized.json",
+    "part3/configs/ready_plan.json",
+    "part3/configs/s101_calibration_plan.json",
+    "part3/outputs/final_main_v1/authorized_plan.json",
+    "part3/outputs/final_main_v1/measurement_protocol.json",
+    "part3/outputs/s101_calibration_v2/baseline_seed42_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/baseline_seed43_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/baseline_seed44_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/calibration_index.json",
+    "part3/outputs/s101_calibration_v2/declared_protocol.json",
+    "part3/outputs/s101_calibration_v2/diffusion_seed42_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/diffusion_seed43_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/diffusion_seed44_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/frozen_plan.json",
+    "part3/outputs/s101_calibration_v2/physics_seed42_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/physics_seed43_p000/frozen_policy.json",
+    "part3/outputs/s101_calibration_v2/physics_seed44_p000/frozen_policy.json",
+    "part3/provenance/part2_model_inventory.json"
+  ],
+  "historical_locators_are_not_runtime_file_roots": true,
+  "new_experiments": false,
+  "delivery_source_files_changed_for_repository_layout": [
+    "framework_tests/support.py",
+    "scripts/portable.py",
+    "scripts/summarize_final.py"
+  ],
+  "raw_result_files_excluded_from_git": 306,
+  "offline_validation_cache_files_excluded": 99,
+  "line_endings": "Part3 -text attributes preserve frozen bytes; imported immutable evidence is exempt from reformatting."
+}

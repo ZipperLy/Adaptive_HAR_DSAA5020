@@ -1,0 +1,18 @@
+{
+  "src/adaptivehar_part3/data_io.py": {
+    "original_sha256": "f0a4e04c3c9025ae259e87c29f1135d1fa5a93c7a031fa1965f374e86b85e494",
+    "delivery_sha256": "45645a5e5f3295f328dd2f6b34a3515ffbf2687b5c0844b2a45620f5ea8c5341"
+  },
+  "scripts/final_main.py": {
+    "original_sha256": "b9707399faf2b7fa57070d2bb383420b370ab61df0f9bd04d8d63bde77983ccb",
+    "delivery_sha256": "961508efce3d41f1c58ac4d7d7b95ad8c5130da0852abe503d442191c02d93b2"
+  },
+  "scripts/summarize_final.py": {
+    "original_sha256": "ecbcbdbd666e6fd9b92a344934b73c971b90c54cd4f570d875b336f3ed293363",
+    "delivery_sha256": "9097126a019d5466f3d17d886ac8f0e24759b2216ef12bb9391eba937e856ce2"
+  },
+  "handoff_tests/test_21_checkpoints.py": {
+    "original_sha256": "f2d4fcbacefb8e933a8fa61e45ebf5e66c241042cfb5818ac76297ff400d0b9c",
+    "delivery_sha256": "41b925c35950adec5e7a242a61d9d9cce39c8a7e5111a4856c8d4b77858061b8"
+  }
+}

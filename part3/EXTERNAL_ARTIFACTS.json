@@ -1,0 +1,259 @@
+{
+  "part1_meta_sha256": "fd8e1db8ad6b37ff83180dd39413e4499f815fea2431a00073e1a7ce609595a1",
+  "part1_cases": [
+    {
+      "name": "val_clean.npz",
+      "split": "validation",
+      "source_sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+      "derived_ntc_sha256": "6c0f43b5a5c80ea0937e2a68f3932d21ecea19472c4144ffecff791627cb4fa0"
+    },
+    {
+      "name": "val_gaussian_noise_mid.npz",
+      "split": "validation",
+      "source_sha256": "a3573494eadaa3bae88a84ee8c0bdd31b6ccc9eb8464d68830b561dabc85cf38",
+      "derived_ntc_sha256": "0d788af21fe5c5ba8c3d6d6aad5858f8aaed8367a9a03bd6771fe2395f029d97"
+    },
+    {
+      "name": "val_gaussian_noise_mild.npz",
+      "split": "validation",
+      "source_sha256": "4d65d1e077dca6a29fa0fd538db084899c5de3cf7f7c969e3266a30c14c9299a",
+      "derived_ntc_sha256": "d1de0a946bc7c87e22f6dd11e0dfa21f5f413131d7e95812e398c2593b9e4b71"
+    },
+    {
+      "name": "val_gaussian_noise_severe.npz",
+      "split": "validation",
+      "source_sha256": "c26b442167e1a81c1888cc228f7d3e0a3819499290adfb1879ab19c88ac9f5f9",
+      "derived_ntc_sha256": "615aa2231845cb8a7778f24089d2e8764a4847f8378bb9553a99adc38469ef29"
+    },
+    {
+      "name": "val_missing_burst_mid.npz",
+      "split": "validation",
+      "source_sha256": "548b7a0e934ad0cc57dcd139de67cf7b4b09cfee928d3441c0fe1fbe211cd3be",
+      "derived_ntc_sha256": "afec04db0d23ce0e72b792ecfccb364c216a1806518101d4de03cf287d110bfa"
+    },
+    {
+      "name": "val_missing_burst_mild.npz",
+      "split": "validation",
+      "source_sha256": "28c6b76e5f488f68747bbd1adb2c181f7e02bf6caf702dc8ff4590df054a6ab4",
+      "derived_ntc_sha256": "16095ba1b63fdd1bdbfe153ad4b1efe70db00a26a36fe67bcff451051411772b"
+    },
+    {
+      "name": "val_missing_burst_severe.npz",
+      "split": "validation",
+      "source_sha256": "f0b9684f57be6e725b5e66b2b16293079d65d6a2d35e504a01a54de990b89c79",
+      "derived_ntc_sha256": "1255349f68279b1674e40e6a68483eaadcb52f600bef2f31ffdc23cea96d4028"
+    },
+    {
+      "name": "val_sensor_failure_mid.npz",
+      "split": "validation",
+      "source_sha256": "486cac98b74693007f90e1253c5f2b15a6cefd9a366e8fb891aba6657f9dbf00",
+      "derived_ntc_sha256": "68911041c346c879dd487ce5172f52fea10089e33be26abbbc713e0ecb49f13f"
+    },
+    {
+      "name": "val_sensor_failure_mild.npz",
+      "split": "validation",
+      "source_sha256": "b55d4c4878cf0592ab088280c40c2b5a6942e0b768638a1b1cba48bbe3e716e2",
+      "derived_ntc_sha256": "7a85e0c75715cba6242e88c204a5953c41eaf1b7b5537b22805efeba7ba57535"
+    },
+    {
+      "name": "val_sensor_failure_severe.npz",
+      "split": "validation",
+      "source_sha256": "a92a8c3ee28bb85443d23b6ea22449b971e3834edb72c4eeb351e17eb70d155d",
+      "derived_ntc_sha256": "2f6d66d8a925a2c73e2019a4d1f882f6d804d30a99ff39281a88b86e96409a69"
+    },
+    {
+      "name": "test_clean.npz",
+      "split": "test",
+      "source_sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+      "derived_ntc_sha256": "62066f2857f2c4e3984fa72cd3dc56a9d6fae6aff46c492c45e9b172bf84172e"
+    },
+    {
+      "name": "test_gaussian_noise_mid.npz",
+      "split": "test",
+      "source_sha256": "db6443f17f37ff9566e282ca731165d50d32a9e86ec8b082900b5356a8c629eb",
+      "derived_ntc_sha256": "99aed72778fc9024e155a924f07bb4c42b7609347a0cc8cc217004504b2bc1b0"
+    },
+    {
+      "name": "test_gaussian_noise_mild.npz",
+      "split": "test",
+      "source_sha256": "b7cb06ce24764a8793375553125fdf6f4634ee6a801613993dba309180261ca4",
+      "derived_ntc_sha256": "f5f94e67cb7dfc22ec10fca5e4749efd4e159027978bc0ea9deaa55f022c7db9"
+    },
+    {
+      "name": "test_gaussian_noise_severe.npz",
+      "split": "test",
+      "source_sha256": "a4a1d009e23f65dd3866c9b1904e8619a87bbb3dc6ad849d9b573f2d4388b718",
+      "derived_ntc_sha256": "af8b380a6135967769ff844225f851c815a8fba9db082f5ecbce7530516d85b5"
+    },
+    {
+      "name": "test_missing_burst_mid.npz",
+      "split": "test",
+      "source_sha256": "80d4cd8dc2f9973e43502b7f0ad9e3e6c92ea72f5d377a5a916d9e3b8407acd5",
+      "derived_ntc_sha256": "4b0016000f228d1a8cfa2dadfbbe0c7fdcb114c34f675a02ef6cf4f861ec14e6"
+    },
+    {
+      "name": "test_missing_burst_mild.npz",
+      "split": "test",
+      "source_sha256": "f72560b12d1299e8d7b070fbc84eb0de6d0573d8aae8c9ca42c0a88153428e47",
+      "derived_ntc_sha256": "4de27ea342169977213e1cc722b7aabbf45637e0fe197795885238a969627794"
+    },
+    {
+      "name": "test_missing_burst_severe.npz",
+      "split": "test",
+      "source_sha256": "3ce53950dcbb488f31f856345e0f00689370536497339d4ef829aeca3d9c7389",
+      "derived_ntc_sha256": "747769ceefce472232e42a32284829939bc86a5768bdcbc3d8475ce230b3ffcf"
+    },
+    {
+      "name": "test_sensor_failure_mid.npz",
+      "split": "test",
+      "source_sha256": "c4ed5a1ee9c327d98a8b88e9151bac6aac5ed2e5f367d5e3911ad0d980d233a3",
+      "derived_ntc_sha256": "014cdd5d303dc601cf4c0fe72a95f94e1b6fd3be80f0c64f511e59d51b8c9069"
+    },
+    {
+      "name": "test_sensor_failure_mild.npz",
+      "split": "test",
+      "source_sha256": "8a7104ee9a09b1ec4dcc9f6a61f0902e3581931f13047e62fe22df5173f48059",
+      "derived_ntc_sha256": "dd4e03669b97a6ded5e69235941c9abfc162f4518a1b84ca35b3a1c66eb1004e"
+    },
+    {
+      "name": "test_sensor_failure_severe.npz",
+      "split": "test",
+      "source_sha256": "3d51bbbf22f23a2ce9492b607229e70589ff164d4f23117fc47abaf2e484c8e8",
+      "derived_ntc_sha256": "99e0d0297bfd0bebb021c29b8a4c5a4665a5dd13cff082f83e8598c345392154"
+    }
+  ],
+  "part2_models": [
+    {
+      "id": "baseline_seed42_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed42_p000.keras",
+      "sha256": "d8dcd7891ead0de5606a4fc639b66324bb33e91aa3176255d8ca94be573ce617"
+    },
+    {
+      "id": "baseline_seed43_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed43_p000.keras",
+      "sha256": "7cfbd88c377b6309528427c860041adf530644aa9631715053f5d9b35904763a"
+    },
+    {
+      "id": "baseline_seed44_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed44_p000.keras",
+      "sha256": "842aebbd6c25a3b1b5be467a2676e1f08cde40ecb2c2c0166880d0a599e8f9e6"
+    },
+    {
+      "id": "baseline_seed42_p030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed42_p030.keras",
+      "sha256": "cfab3bebb49253e6704cdc89ccde5534ec47700fa1f97df4aca096a0773aea98"
+    },
+    {
+      "id": "baseline_seed43_p030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed43_p030.keras",
+      "sha256": "472642aee6e185eb80160afb9464b30b28878cdf48c072b1661838db30831b63"
+    },
+    {
+      "id": "baseline_seed44_p030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/baseline/models/seed44_p030.keras",
+      "sha256": "aec09e0d13ca0e76935e9c4e17389504e9d2c801d2ac20533dc1e64091bbfe34"
+    },
+    {
+      "id": "physics_seed42_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/physics/models/seed42_p000.keras",
+      "sha256": "70348592547df64b61dedc7525a56fdd91800086ded66cf49b2b9110528f09d6"
+    },
+    {
+      "id": "physics_seed43_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/physics/models/seed43_p000.keras",
+      "sha256": "9582d6caa1e2e3bbf4ace821f64181de0d16444c20039fd1045873780581b776"
+    },
+    {
+      "id": "physics_seed44_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/physics/models/seed44_p000.keras",
+      "sha256": "d4e91d63c79d68d013b34c002d44bb798e2d650be187027151a38481e42cacc3"
+    },
+    {
+      "id": "physics_seed42_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics/models/seed42_p065.keras",
+      "sha256": "4715853c9de6a2b9a6673e2e22f3b9da1b954873b4da8d885a3ae68fbfe70f69"
+    },
+    {
+      "id": "physics_seed43_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics/models/seed43_p065.keras",
+      "sha256": "bfdb22293eeb690b16a63b4ff0cfc3027b2e8a42e801679335d1ff00c51a3e85"
+    },
+    {
+      "id": "physics_seed44_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics/models/seed44_p065.keras",
+      "sha256": "7decb654b7ef063a4102e83b0323d492043fc4922f3d19548b35d9c7a6f62429"
+    },
+    {
+      "id": "diffusion_seed42_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed42_p000.keras",
+      "sha256": "e162c87b06c6546f0e77d4b9e9ee0ada8917b2cbb3e68eabb59fa0873b02357f"
+    },
+    {
+      "id": "diffusion_seed43_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed43_p000.keras",
+      "sha256": "b5a1f676e231d67edd340ce85180505d9f13643c5c90287207b7a44c4979a168"
+    },
+    {
+      "id": "diffusion_seed44_p000",
+      "required_for_E1_E9": true,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed44_p000.keras",
+      "sha256": "05371ea461bc563f200e95e4682ff08aa1cbb6218d73d635d362e5e4b31de854"
+    },
+    {
+      "id": "diffusion_seed42_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed42_p065.keras",
+      "sha256": "a2a58ee8673c3b93f86a80b3e4909048f653a303c80af61c486f5895f99c5309"
+    },
+    {
+      "id": "diffusion_seed43_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed43_p065.keras",
+      "sha256": "1f78e5f59e4269650114f4dbdb9c4f7915ba4b363f4e2e8526bed1cf0980fcb8"
+    },
+    {
+      "id": "diffusion_seed44_p065",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/diffusion/models/seed44_p065.keras",
+      "sha256": "a11233c16d1b05ec3d239feb81fffa6262961575d6aa89b198cabb067c852fc3"
+    },
+    {
+      "id": "physics_compound_seed42_p065_j030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics_compound/models/seed42_p065_j030.keras",
+      "sha256": "4ec1580fcfa35bec8d636c644aad3fab47391cbd29047ed30f5fdaa2773cc1ba"
+    },
+    {
+      "id": "physics_compound_seed43_p065_j030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics_compound/models/seed43_p065_j030.keras",
+      "sha256": "11d84bc32d5c6b753a76f522781f3f29f83579a5001c7f634f92da2e7a58024a"
+    },
+    {
+      "id": "physics_compound_seed44_p065_j030",
+      "required_for_E1_E9": false,
+      "handoff_relative_path": "outputs_v2/physics_compound/models/seed44_p065_j030.keras",
+      "sha256": "ba35481fa67fe4091fc3dd021b73bd6bcdc4182370b3fad7a3becfb5bd696009"
+    }
+  ],
+  "not_needed_for_existing_weight_inference": [
+    "train_baseline_6subj.npz",
+    "train_physics_30subj.npz",
+    "train_diffusion_aug.npz"
+  ],
+  "notes": "Original data and weights are external, not bundled. Hidden masks are never online inputs."
+}

@@ -1,0 +1,920 @@
+{
+  "purpose": "real_S101_validation_freeze_audit_not_final_test",
+  "models": 9,
+  "total_search_rows": 12672,
+  "test_npz_opened": false,
+  "model_inference_executed": false,
+  "frozen_plan_sha256": "126fa53c0bc242fe5ed9a9063cf1190798d6d219f409ce4492056c0d1ac9c178",
+  "audit_source_sha256": "40ce3a6f4873412383b460dc4dfda1a408ad97d5b92abd6097e8978a0afe5aad",
+  "results": [
+    {
+      "model_id": "baseline_seed42_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.005841870277030425,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    },
+    {
+      "model_id": "baseline_seed43_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.009512499528520513,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    },
+    {
+      "model_id": "baseline_seed44_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.005038430744338185,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    },
+    {
+      "model_id": "physics_seed42_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.009492087840991648,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    },
+    {
+      "model_id": "physics_seed43_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 384,
+          "q_vs_c_changed_predictions": 1,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 3.266931517431626e-05
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 427,
+          "q_vs_c_changed_predictions": 2,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0007429842555568555
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 430,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 366,
+          "q_vs_c_changed_predictions": 19,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0017644318391112357
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 488,
+          "q_vs_c_changed_predictions": 2,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0006110952494317035
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 406,
+          "q_vs_c_changed_predictions": 2,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0005780952745089163
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 406,
+          "q_vs_c_changed_predictions": 22,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0023923155651335293
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 749,
+          "q_vs_c_changed_predictions": 8,
+          "q_vs_same_thresholds_ungated_changed_exits": 801,
+          "q_vs_same_thresholds_ungated_changed_predictions": 43,
+          "q_minus_c_macro_f1": 0.003742516161807652
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 564,
+          "q_vs_c_changed_predictions": 6,
+          "q_vs_same_thresholds_ungated_changed_exits": 354,
+          "q_vs_same_thresholds_ungated_changed_predictions": 8,
+          "q_minus_c_macro_f1": 0.0024131217621081724
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 947,
+          "q_vs_c_changed_predictions": 14,
+          "q_vs_same_thresholds_ungated_changed_exits": 1235,
+          "q_vs_same_thresholds_ungated_changed_predictions": 70,
+          "q_minus_c_macro_f1": 0.007890819788146208
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": false,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.033648246764405365,
+      "q_vs_c_changed_exits": 5167,
+      "q_vs_c_changed_predictions": 76,
+      "q_vs_same_thresholds_ungated_changed_exits": 2390,
+      "q_vs_same_thresholds_ungated_changed_predictions": 121
+    },
+    {
+      "model_id": "physics_seed44_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.004507929887433648,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    },
+    {
+      "model_id": "diffusion_seed42_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 699,
+          "q_vs_c_changed_predictions": 3,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.00038179924848369406
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 678,
+          "q_vs_c_changed_predictions": 4,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0016137807379856817
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 643,
+          "q_vs_c_changed_predictions": 2,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.00012169245668758322
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 450,
+          "q_vs_c_changed_predictions": 20,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0004104353944565098
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 548,
+          "q_vs_c_changed_predictions": 4,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0007680666075641218
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 681,
+          "q_vs_c_changed_predictions": 4,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0010401494739233907
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 409,
+          "q_vs_c_changed_predictions": 17,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": -0.0023190808289381692
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 909,
+          "q_vs_c_changed_predictions": 23,
+          "q_vs_same_thresholds_ungated_changed_exits": 744,
+          "q_vs_same_thresholds_ungated_changed_predictions": 75,
+          "q_minus_c_macro_f1": -0.0012392618493329843
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 787,
+          "q_vs_c_changed_predictions": 12,
+          "q_vs_same_thresholds_ungated_changed_exits": 308,
+          "q_vs_same_thresholds_ungated_changed_predictions": 29,
+          "q_minus_c_macro_f1": 0.0008945600257583841
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 1022,
+          "q_vs_c_changed_predictions": 21,
+          "q_vs_same_thresholds_ungated_changed_exits": 1113,
+          "q_vs_same_thresholds_ungated_changed_predictions": 106,
+          "q_minus_c_macro_f1": -0.0016048863298149252
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": false,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.040313296663367026,
+      "q_vs_c_changed_exits": 6826,
+      "q_vs_c_changed_predictions": 110,
+      "q_vs_same_thresholds_ungated_changed_exits": 2165,
+      "q_vs_same_thresholds_ungated_changed_predictions": 210
+    },
+    {
+      "model_id": "diffusion_seed43_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 41,
+          "q_vs_c_changed_predictions": 10,
+          "q_vs_same_thresholds_ungated_changed_exits": 138,
+          "q_vs_same_thresholds_ungated_changed_predictions": 21,
+          "q_minus_c_macro_f1": -0.0003479310423863957
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 46,
+          "q_vs_c_changed_predictions": 11,
+          "q_vs_same_thresholds_ungated_changed_exits": 165,
+          "q_vs_same_thresholds_ungated_changed_predictions": 26,
+          "q_minus_c_macro_f1": 0.0015331124753397152
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 66,
+          "q_vs_c_changed_predictions": 34,
+          "q_vs_same_thresholds_ungated_changed_exits": 136,
+          "q_vs_same_thresholds_ungated_changed_predictions": 24,
+          "q_minus_c_macro_f1": 0.0035633362750838726
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 81,
+          "q_vs_c_changed_predictions": 13,
+          "q_vs_same_thresholds_ungated_changed_exits": 182,
+          "q_vs_same_thresholds_ungated_changed_predictions": 64,
+          "q_minus_c_macro_f1": 0.0008103633667170262
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 61,
+          "q_vs_c_changed_predictions": 10,
+          "q_vs_same_thresholds_ungated_changed_exits": 178,
+          "q_vs_same_thresholds_ungated_changed_predictions": 21,
+          "q_minus_c_macro_f1": -0.0015372355803330295
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 50,
+          "q_vs_c_changed_predictions": 8,
+          "q_vs_same_thresholds_ungated_changed_exits": 153,
+          "q_vs_same_thresholds_ungated_changed_predictions": 24,
+          "q_minus_c_macro_f1": 0.00022515107433329629
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 64,
+          "q_vs_c_changed_predictions": 17,
+          "q_vs_same_thresholds_ungated_changed_exits": 168,
+          "q_vs_same_thresholds_ungated_changed_predictions": 30,
+          "q_minus_c_macro_f1": 0.00198335019034257
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 94,
+          "q_vs_c_changed_predictions": 29,
+          "q_vs_same_thresholds_ungated_changed_exits": 188,
+          "q_vs_same_thresholds_ungated_changed_predictions": 28,
+          "q_minus_c_macro_f1": -0.0023192481825605737
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 56,
+          "q_vs_c_changed_predictions": 13,
+          "q_vs_same_thresholds_ungated_changed_exits": 172,
+          "q_vs_same_thresholds_ungated_changed_predictions": 31,
+          "q_minus_c_macro_f1": 0.00020718567160238344
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 99,
+          "q_vs_c_changed_predictions": 35,
+          "q_vs_same_thresholds_ungated_changed_exits": 232,
+          "q_vs_same_thresholds_ungated_changed_predictions": 44,
+          "q_minus_c_macro_f1": -0.001449925106704164
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": false,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.010437059986041386,
+      "q_vs_c_changed_exits": 658,
+      "q_vs_c_changed_predictions": 180,
+      "q_vs_same_thresholds_ungated_changed_exits": 1712,
+      "q_vs_same_thresholds_ungated_changed_predictions": 313
+    },
+    {
+      "model_id": "diffusion_seed44_p000",
+      "conditions": [
+        {
+          "id": "clean",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "gaussian_noise_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "missing_burst_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mid",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_mild",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        },
+        {
+          "id": "sensor_failure_severe",
+          "samples": 1932,
+          "q_vs_c_changed_exits": 0,
+          "q_vs_c_changed_predictions": 0,
+          "q_vs_same_thresholds_ungated_changed_exits": 0,
+          "q_vs_same_thresholds_ungated_changed_predictions": 0,
+          "q_minus_c_macro_f1": 0.0
+        }
+      ],
+      "quality_same_thresholds_ungated_eligible": true,
+      "quality_same_thresholds_ungated_worst_f1_change": -0.005531330164512793,
+      "q_vs_c_changed_exits": 0,
+      "q_vs_c_changed_predictions": 0,
+      "q_vs_same_thresholds_ungated_changed_exits": 0,
+      "q_vs_same_thresholds_ungated_changed_predictions": 0
+    }
+  ]
+}

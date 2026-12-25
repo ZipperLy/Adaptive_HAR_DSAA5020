@@ -1,0 +1,5326 @@
+[
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2214,
+      "head2": 2214,
+      "stage3": 1345
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2719,
+      "low_confidence": 3559,
+      "final_exit": 1345
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2214,
+      "head2": 2214,
+      "stage3": 1345
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2719,
+      "low_confidence": 3559,
+      "final_exit": 1345
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2347,
+      "head2": 2347,
+      "stage3": 1449
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3796,
+      "confidence_pass": 2615,
+      "final_exit": 1449
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2347,
+      "head2": 2347,
+      "stage3": 1449
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3796,
+      "quality_and_confidence_pass": 2615,
+      "final_exit": 1449
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2223,
+      "head2": 2223,
+      "stage3": 1482
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2582,
+      "low_confidence": 3705,
+      "final_exit": 1482
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2223,
+      "head2": 2223,
+      "stage3": 1482
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2582,
+      "low_confidence": 3705,
+      "final_exit": 1482
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2756,
+      "head2": 2756,
+      "stage3": 2109
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4865,
+      "confidence_pass": 1955,
+      "final_exit": 2109
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2756,
+      "head2": 2756,
+      "stage3": 2109
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4865,
+      "quality_and_confidence_pass": 1955,
+      "final_exit": 2109
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2295,
+      "head2": 2295,
+      "stage3": 1441
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2623,
+      "low_confidence": 3736,
+      "final_exit": 1441
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2295,
+      "head2": 2295,
+      "stage3": 1441
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2623,
+      "low_confidence": 3736,
+      "final_exit": 1441
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2234,
+      "head2": 2234,
+      "stage3": 1372
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2692,
+      "low_confidence": 3606,
+      "final_exit": 1372
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2234,
+      "head2": 2234,
+      "stage3": 1372
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2692,
+      "low_confidence": 3606,
+      "final_exit": 1372
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2358,
+      "head2": 2358,
+      "stage3": 1565
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2499,
+      "low_confidence": 3923,
+      "final_exit": 1565
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2358,
+      "head2": 2358,
+      "stage3": 1565
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2499,
+      "low_confidence": 3923,
+      "final_exit": 1565
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2647,
+      "head2": 2647,
+      "stage3": 1732
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2332,
+      "low_confidence": 4379,
+      "final_exit": 1732
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2647,
+      "head2": 2647,
+      "stage3": 1732
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2332,
+      "low_confidence": 4379,
+      "final_exit": 1732
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2451,
+      "head2": 2451,
+      "stage3": 1569
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4020,
+      "confidence_pass": 2495,
+      "final_exit": 1569
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2451,
+      "head2": 2451,
+      "stage3": 1569
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4020,
+      "quality_and_confidence_pass": 2495,
+      "final_exit": 1569
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2903,
+      "head2": 2903,
+      "stage3": 1978
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4881,
+      "confidence_pass": 2086,
+      "final_exit": 1978
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2903,
+      "head2": 2903,
+      "stage3": 1978
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4881,
+      "quality_and_confidence_pass": 2086,
+      "final_exit": 1978
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2468,
+      "head2": 2468,
+      "stage3": 2359
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1705,
+      "low_confidence": 4827,
+      "final_exit": 2359
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2468,
+      "head2": 2468,
+      "stage3": 2359
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1705,
+      "low_confidence": 4827,
+      "final_exit": 2359
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2498,
+      "head2": 2498,
+      "stage3": 2340
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4838,
+      "confidence_pass": 1724,
+      "final_exit": 2340
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2498,
+      "head2": 2498,
+      "stage3": 2340
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4838,
+      "quality_and_confidence_pass": 1724,
+      "final_exit": 2340
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2471,
+      "head2": 2471,
+      "stage3": 2392
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1672,
+      "low_confidence": 4863,
+      "final_exit": 2392
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2471,
+      "head2": 2471,
+      "stage3": 2392
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1672,
+      "low_confidence": 4863,
+      "final_exit": 2392
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2121,
+      "head2": 2121,
+      "stage3": 1985
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4106,
+      "confidence_pass": 2079,
+      "final_exit": 1985
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2121,
+      "head2": 2121,
+      "stage3": 1985
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4106,
+      "quality_and_confidence_pass": 2079,
+      "final_exit": 1985
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2477,
+      "head2": 2477,
+      "stage3": 2350
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1714,
+      "low_confidence": 4827,
+      "final_exit": 2350
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2477,
+      "head2": 2477,
+      "stage3": 2350
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1714,
+      "low_confidence": 4827,
+      "final_exit": 2350
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2470,
+      "head2": 2470,
+      "stage3": 2364
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1700,
+      "low_confidence": 4834,
+      "final_exit": 2364
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2470,
+      "head2": 2470,
+      "stage3": 2364
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1700,
+      "low_confidence": 4834,
+      "final_exit": 2364
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2533,
+      "head2": 2533,
+      "stage3": 2367
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1697,
+      "low_confidence": 4900,
+      "final_exit": 2367
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2533,
+      "head2": 2533,
+      "stage3": 2367
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1697,
+      "low_confidence": 4900,
+      "final_exit": 2367
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2748,
+      "head2": 2748,
+      "stage3": 2591
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1473,
+      "low_confidence": 5339,
+      "final_exit": 2591
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2748,
+      "head2": 2748,
+      "stage3": 2591
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1473,
+      "low_confidence": 5339,
+      "final_exit": 2591
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2572,
+      "head2": 2572,
+      "stage3": 2440
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5012,
+      "confidence_pass": 1624,
+      "final_exit": 2440
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2572,
+      "head2": 2572,
+      "stage3": 2440
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5012,
+      "quality_and_confidence_pass": 1624,
+      "final_exit": 2440
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2856,
+      "head2": 2856,
+      "stage3": 2690
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5546,
+      "confidence_pass": 1374,
+      "final_exit": 2690
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2856,
+      "head2": 2856,
+      "stage3": 2690
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5546,
+      "quality_and_confidence_pass": 1374,
+      "final_exit": 2690
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1834,
+      "head2": 1834,
+      "stage3": 1391
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2673,
+      "low_confidence": 3225,
+      "final_exit": 1391
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1834,
+      "head2": 1834,
+      "stage3": 1391
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2673,
+      "low_confidence": 3225,
+      "final_exit": 1391
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1927,
+      "head2": 1927,
+      "stage3": 1341
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3268,
+      "confidence_pass": 2723,
+      "final_exit": 1341
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1927,
+      "head2": 1927,
+      "stage3": 1341
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3268,
+      "quality_and_confidence_pass": 2723,
+      "final_exit": 1341
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1874,
+      "head2": 1874,
+      "stage3": 1471
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2593,
+      "low_confidence": 3345,
+      "final_exit": 1471
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1874,
+      "head2": 1874,
+      "stage3": 1471
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2593,
+      "low_confidence": 3345,
+      "final_exit": 1471
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2398,
+      "head2": 2398,
+      "stage3": 1579
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3977,
+      "confidence_pass": 2485,
+      "final_exit": 1579
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2398,
+      "head2": 2398,
+      "stage3": 1579
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3977,
+      "quality_and_confidence_pass": 2485,
+      "final_exit": 1579
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1887,
+      "head2": 1887,
+      "stage3": 1468
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2596,
+      "low_confidence": 3355,
+      "final_exit": 1468
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1887,
+      "head2": 1887,
+      "stage3": 1468
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2596,
+      "low_confidence": 3355,
+      "final_exit": 1468
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1837,
+      "head2": 1837,
+      "stage3": 1400
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2664,
+      "low_confidence": 3237,
+      "final_exit": 1400
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1837,
+      "head2": 1837,
+      "stage3": 1400
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2664,
+      "low_confidence": 3237,
+      "final_exit": 1400
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2027,
+      "head2": 2027,
+      "stage3": 1561
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2503,
+      "low_confidence": 3588,
+      "final_exit": 1561
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2027,
+      "head2": 2027,
+      "stage3": 1561
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2503,
+      "low_confidence": 3588,
+      "final_exit": 1561
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2216,
+      "head2": 2216,
+      "stage3": 1826
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2238,
+      "low_confidence": 4042,
+      "final_exit": 1826
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2216,
+      "head2": 2216,
+      "stage3": 1826
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2238,
+      "low_confidence": 4042,
+      "final_exit": 1826
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1994,
+      "head2": 1994,
+      "stage3": 1564
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2500,
+      "low_confidence": 3558,
+      "final_exit": 1564
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1994,
+      "head2": 1994,
+      "stage3": 1564
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2500,
+      "low_confidence": 3558,
+      "final_exit": 1564
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2359,
+      "head2": 2359,
+      "stage3": 1994
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2070,
+      "low_confidence": 4353,
+      "final_exit": 1994
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2359,
+      "head2": 2359,
+      "stage3": 1994
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2070,
+      "low_confidence": 4353,
+      "final_exit": 1994
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2030,
+      "head2": 2030,
+      "stage3": 1651
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3681,
+      "confidence_pass": 2413,
+      "final_exit": 1651
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2030,
+      "head2": 2030,
+      "stage3": 1651
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3681,
+      "quality_and_confidence_pass": 2413,
+      "final_exit": 1651
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2232,
+      "head2": 2232,
+      "stage3": 1613
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3845,
+      "confidence_pass": 2451,
+      "final_exit": 1613
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2232,
+      "head2": 2232,
+      "stage3": 1613
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3845,
+      "quality_and_confidence_pass": 2451,
+      "final_exit": 1613
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2150,
+      "head2": 2150,
+      "stage3": 1681
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3831,
+      "confidence_pass": 2383,
+      "final_exit": 1681
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2150,
+      "head2": 2150,
+      "stage3": 1681
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3831,
+      "quality_and_confidence_pass": 2383,
+      "final_exit": 1681
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2260,
+      "head2": 2260,
+      "stage3": 1826
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4086,
+      "confidence_pass": 2238,
+      "final_exit": 1826
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2260,
+      "head2": 2260,
+      "stage3": 1826
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4086,
+      "quality_and_confidence_pass": 2238,
+      "final_exit": 1826
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2159,
+      "head2": 2159,
+      "stage3": 1711
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3870,
+      "confidence_pass": 2353,
+      "final_exit": 1711
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2159,
+      "head2": 2159,
+      "stage3": 1711
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3870,
+      "quality_and_confidence_pass": 2353,
+      "final_exit": 1711
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2047,
+      "head2": 2047,
+      "stage3": 1664
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3711,
+      "confidence_pass": 2400,
+      "final_exit": 1664
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2047,
+      "head2": 2047,
+      "stage3": 1664
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3711,
+      "quality_and_confidence_pass": 2400,
+      "final_exit": 1664
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2477,
+      "head2": 2477,
+      "stage3": 1974
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2090,
+      "low_confidence": 4451,
+      "final_exit": 1974
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2477,
+      "head2": 2477,
+      "stage3": 1974
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2090,
+      "low_confidence": 4451,
+      "final_exit": 1974
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2566,
+      "head2": 2566,
+      "stage3": 2152
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4718,
+      "confidence_pass": 1912,
+      "final_exit": 2152
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2566,
+      "head2": 2566,
+      "stage3": 2152
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4718,
+      "quality_and_confidence_pass": 1912,
+      "final_exit": 2152
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2254,
+      "head2": 2254,
+      "stage3": 1874
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4128,
+      "confidence_pass": 2190,
+      "final_exit": 1874
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2254,
+      "head2": 2254,
+      "stage3": 1874
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4128,
+      "quality_and_confidence_pass": 2190,
+      "final_exit": 1874
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2815,
+      "head2": 2815,
+      "stage3": 2390
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5205,
+      "confidence_pass": 1674,
+      "final_exit": 2390
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2815,
+      "head2": 2815,
+      "stage3": 2390
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5205,
+      "quality_and_confidence_pass": 1674,
+      "final_exit": 2390
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3069,
+      "head2": 3069,
+      "stage3": 2016
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5085,
+      "confidence_pass": 2048,
+      "final_exit": 2016
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2706,
+      "head2": 2706,
+      "stage3": 1424
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4130,
+      "quality_and_confidence_pass": 2640,
+      "final_exit": 1424
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3514,
+      "head2": 3514,
+      "stage3": 1886
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5400,
+      "confidence_pass": 2178,
+      "final_exit": 1886
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3250,
+      "head2": 3250,
+      "stage3": 1327
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4577,
+      "quality_and_confidence_pass": 2737,
+      "final_exit": 1327
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3211,
+      "head2": 3211,
+      "stage3": 2042
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5253,
+      "confidence_pass": 2022,
+      "final_exit": 2042
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2858,
+      "head2": 2858,
+      "stage3": 1393
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4251,
+      "quality_and_confidence_pass": 2671,
+      "final_exit": 1393
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3579,
+      "head2": 3579,
+      "stage3": 2566
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 6145,
+      "confidence_pass": 1498,
+      "final_exit": 2566
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3254,
+      "head2": 3254,
+      "stage3": 1898
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5152,
+      "quality_and_confidence_pass": 2166,
+      "final_exit": 1898
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3201,
+      "head2": 3201,
+      "stage3": 2079
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5280,
+      "confidence_pass": 1985,
+      "final_exit": 2079
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2782,
+      "head2": 2782,
+      "stage3": 1469
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4251,
+      "quality_and_confidence_pass": 2595,
+      "final_exit": 1469
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3080,
+      "head2": 3080,
+      "stage3": 2026
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5106,
+      "confidence_pass": 2038,
+      "final_exit": 2026
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2710,
+      "head2": 2710,
+      "stage3": 1418
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4128,
+      "quality_and_confidence_pass": 2646,
+      "final_exit": 1418
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3297,
+      "head2": 3297,
+      "stage3": 2282
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5579,
+      "confidence_pass": 1782,
+      "final_exit": 2282
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2945,
+      "head2": 2945,
+      "stage3": 1676
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4621,
+      "quality_and_confidence_pass": 2388,
+      "final_exit": 1676
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3415,
+      "head2": 3415,
+      "stage3": 2519
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5934,
+      "confidence_pass": 1545,
+      "final_exit": 2519
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3598,
+      "head2": 3598,
+      "stage3": 3186
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5114,
+      "too_many_low_variance_groups": 1670,
+      "quality_and_confidence_pass": 878,
+      "final_exit": 3186
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3212,
+      "head2": 3212,
+      "stage3": 2226
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5438,
+      "confidence_pass": 1838,
+      "final_exit": 2226
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3104,
+      "head2": 3104,
+      "stage3": 2197
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4524,
+      "too_many_low_variance_groups": 777,
+      "quality_and_confidence_pass": 1867,
+      "final_exit": 2197
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3574,
+      "head2": 3574,
+      "stage3": 2796
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 6370,
+      "confidence_pass": 1268,
+      "final_exit": 2796
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 4064,
+      "head2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5588,
+      "too_many_low_variance_groups": 2540,
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2229,
+      "head2": 2229,
+      "stage3": 1666
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3895,
+      "confidence_pass": 2398,
+      "final_exit": 1666
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2229,
+      "head2": 2229,
+      "stage3": 1666
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3895,
+      "quality_and_confidence_pass": 2398,
+      "final_exit": 1666
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2530,
+      "head2": 2530,
+      "stage3": 1683
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4213,
+      "confidence_pass": 2381,
+      "final_exit": 1683
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2530,
+      "head2": 2530,
+      "stage3": 1683
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4213,
+      "quality_and_confidence_pass": 2381,
+      "final_exit": 1683
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2306,
+      "head2": 2306,
+      "stage3": 1704
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4010,
+      "confidence_pass": 2360,
+      "final_exit": 1704
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2306,
+      "head2": 2306,
+      "stage3": 1704
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4010,
+      "quality_and_confidence_pass": 2360,
+      "final_exit": 1704
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3078,
+      "head2": 3078,
+      "stage3": 2171
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5249,
+      "confidence_pass": 1893,
+      "final_exit": 2171
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3078,
+      "head2": 3078,
+      "stage3": 2171
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5249,
+      "quality_and_confidence_pass": 1893,
+      "final_exit": 2171
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2337,
+      "head2": 2337,
+      "stage3": 1720
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4057,
+      "confidence_pass": 2344,
+      "final_exit": 1720
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2337,
+      "head2": 2337,
+      "stage3": 1720
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4057,
+      "quality_and_confidence_pass": 2344,
+      "final_exit": 1720
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2245,
+      "head2": 2245,
+      "stage3": 1691
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3936,
+      "confidence_pass": 2373,
+      "final_exit": 1691
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2245,
+      "head2": 2245,
+      "stage3": 1691
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3936,
+      "quality_and_confidence_pass": 2373,
+      "final_exit": 1691
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2528,
+      "head2": 2528,
+      "stage3": 1863
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4391,
+      "confidence_pass": 2201,
+      "final_exit": 1863
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2528,
+      "head2": 2528,
+      "stage3": 1863
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4391,
+      "quality_and_confidence_pass": 2201,
+      "final_exit": 1863
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2651,
+      "head2": 2651,
+      "stage3": 2083
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4734,
+      "confidence_pass": 1981,
+      "final_exit": 2083
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2651,
+      "head2": 2651,
+      "stage3": 2083
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4734,
+      "quality_and_confidence_pass": 1981,
+      "final_exit": 2083
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2396,
+      "head2": 2396,
+      "stage3": 1845
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4241,
+      "confidence_pass": 2219,
+      "final_exit": 1845
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2396,
+      "head2": 2396,
+      "stage3": 1845
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4241,
+      "quality_and_confidence_pass": 2219,
+      "final_exit": 1845
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2862,
+      "head2": 2862,
+      "stage3": 2274
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5136,
+      "confidence_pass": 1790,
+      "final_exit": 2274
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2862,
+      "head2": 2862,
+      "stage3": 2274
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5136,
+      "quality_and_confidence_pass": 1790,
+      "final_exit": 2274
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3738,
+      "head2": 3738,
+      "stage3": 1450
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5188,
+      "confidence_pass": 2614,
+      "final_exit": 1450
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2757,
+      "head2": 2757,
+      "stage3": 1344
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4101,
+      "quality_and_confidence_pass": 2720,
+      "final_exit": 1344
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3847,
+      "head2": 3847,
+      "stage3": 1393
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5240,
+      "confidence_pass": 2671,
+      "final_exit": 1393
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3107,
+      "head2": 3107,
+      "stage3": 1300
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4407,
+      "quality_and_confidence_pass": 2764,
+      "final_exit": 1300
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3768,
+      "head2": 3768,
+      "stage3": 1388
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5156,
+      "confidence_pass": 2676,
+      "final_exit": 1388
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2861,
+      "head2": 2861,
+      "stage3": 1251
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4112,
+      "quality_and_confidence_pass": 2813,
+      "final_exit": 1251
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3808,
+      "head2": 3808,
+      "stage3": 1830
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5638,
+      "confidence_pass": 2234,
+      "final_exit": 1830
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3056,
+      "head2": 3056,
+      "stage3": 1702
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4758,
+      "quality_and_confidence_pass": 2362,
+      "final_exit": 1702
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3761,
+      "head2": 3761,
+      "stage3": 1562
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5323,
+      "confidence_pass": 2502,
+      "final_exit": 1562
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2824,
+      "head2": 2824,
+      "stage3": 1482
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4306,
+      "quality_and_confidence_pass": 2582,
+      "final_exit": 1482
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3750,
+      "head2": 3750,
+      "stage3": 1464
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5214,
+      "confidence_pass": 2600,
+      "final_exit": 1464
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2781,
+      "head2": 2781,
+      "stage3": 1368
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4149,
+      "quality_and_confidence_pass": 2696,
+      "final_exit": 1368
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3784,
+      "head2": 3784,
+      "stage3": 1696
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5480,
+      "confidence_pass": 2368,
+      "final_exit": 1696
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2922,
+      "head2": 2922,
+      "stage3": 1609
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4531,
+      "quality_and_confidence_pass": 2455,
+      "final_exit": 1609
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3838,
+      "head2": 3838,
+      "stage3": 1808
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5646,
+      "confidence_pass": 2256,
+      "final_exit": 1808
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3626,
+      "head2": 3626,
+      "stage3": 3141
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4865,
+      "quality_and_confidence_pass": 923,
+      "too_many_low_variance_groups": 1902,
+      "final_exit": 3141
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3785,
+      "head2": 3785,
+      "stage3": 1604
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5389,
+      "confidence_pass": 2460,
+      "final_exit": 1604
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3145,
+      "head2": 3145,
+      "stage3": 2137
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4443,
+      "too_many_low_variance_groups": 839,
+      "quality_and_confidence_pass": 1927,
+      "final_exit": 2137
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 3902,
+      "head2": 3902,
+      "stage3": 1922
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5824,
+      "confidence_pass": 2142,
+      "final_exit": 1922
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 4064,
+      "head2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5171,
+      "too_many_low_variance_groups": 2957,
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2413,
+      "head2": 2413,
+      "stage3": 2169
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1895,
+      "low_confidence": 4582,
+      "final_exit": 2169
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2274,
+      "head2": 2274,
+      "stage3": 2075
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1989,
+      "low_confidence": 4026,
+      "high_entropy": 323,
+      "final_exit": 2075
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2417,
+      "head2": 2417,
+      "stage3": 1704
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4121,
+      "confidence_pass": 2360,
+      "final_exit": 1704
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2215,
+      "head2": 2215,
+      "stage3": 1591
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3400,
+      "quality_and_confidence_pass": 2473,
+      "final_exit": 1591,
+      "high_entropy": 406
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2416,
+      "head2": 2416,
+      "stage3": 2202
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1862,
+      "low_confidence": 4618,
+      "final_exit": 2202
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2258,
+      "head2": 2258,
+      "stage3": 2083
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1981,
+      "high_entropy": 372,
+      "low_confidence": 3969,
+      "final_exit": 2083
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1972,
+      "head2": 1972,
+      "stage3": 1453
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3425,
+      "confidence_pass": 2611,
+      "final_exit": 1453
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1700,
+      "head2": 1700,
+      "stage3": 1296
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 2631,
+      "high_entropy": 365,
+      "quality_and_confidence_pass": 2768,
+      "final_exit": 1296
+    },
+    "scalar_boundary_rechecks": 2,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2411,
+      "head2": 2411,
+      "stage3": 2139
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1925,
+      "low_confidence": 4550,
+      "final_exit": 2139
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2249,
+      "head2": 2249,
+      "stage3": 2048
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2016,
+      "high_entropy": 344,
+      "low_confidence": 3953,
+      "final_exit": 2048
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2435,
+      "head2": 2435,
+      "stage3": 2196
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1868,
+      "low_confidence": 4631,
+      "final_exit": 2196
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2269,
+      "head2": 2269,
+      "stage3": 2074
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1990,
+      "low_confidence": 4036,
+      "high_entropy": 307,
+      "final_exit": 2074
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2492,
+      "head2": 2492,
+      "stage3": 2153
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1911,
+      "low_confidence": 4645,
+      "final_exit": 2153
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2322,
+      "head2": 2322,
+      "stage3": 2047
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2017,
+      "low_confidence": 4051,
+      "final_exit": 2047,
+      "high_entropy": 318
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2675,
+      "head2": 2675,
+      "stage3": 2254
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 1810,
+      "low_confidence": 4929,
+      "final_exit": 2254
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2560,
+      "head2": 2560,
+      "stage3": 2197
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 1867,
+      "low_confidence": 4220,
+      "high_entropy": 537,
+      "final_exit": 2197
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2547,
+      "head2": 2547,
+      "stage3": 2211
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4758,
+      "confidence_pass": 1853,
+      "final_exit": 2211
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2403,
+      "head2": 2403,
+      "stage3": 2117
+    },
+    "bulk_decision_reasons": {
+      "high_entropy": 404,
+      "quality_and_confidence_pass": 1947,
+      "low_confidence": 4116,
+      "final_exit": 2117
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2836,
+      "head2": 2836,
+      "stage3": 2343
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 5179,
+      "confidence_pass": 1721,
+      "final_exit": 2343
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2686,
+      "head2": 2686,
+      "stage3": 2246
+    },
+    "bulk_decision_reasons": {
+      "high_entropy": 618,
+      "low_confidence": 4314,
+      "quality_and_confidence_pass": 1818,
+      "final_exit": 2246
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1847,
+      "head2": 1847,
+      "stage3": 1508
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2556,
+      "low_confidence": 3355,
+      "final_exit": 1508
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "clean",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1847,
+      "head2": 1847,
+      "stage3": 1508
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2556,
+      "low_confidence": 3355,
+      "final_exit": 1508
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1872,
+      "head2": 1872,
+      "stage3": 1392
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3264,
+      "confidence_pass": 2672,
+      "final_exit": 1392
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1872,
+      "head2": 1872,
+      "stage3": 1392
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 3264,
+      "quality_and_confidence_pass": 2672,
+      "final_exit": 1392
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1842,
+      "head2": 1842,
+      "stage3": 1545
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2519,
+      "low_confidence": 3387,
+      "final_exit": 1545
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1842,
+      "head2": 1842,
+      "stage3": 1545
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2519,
+      "low_confidence": 3387,
+      "final_exit": 1545
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2374,
+      "head2": 2374,
+      "stage3": 1936
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4310,
+      "confidence_pass": 2128,
+      "final_exit": 1936
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "gaussian_noise_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2374,
+      "head2": 2374,
+      "stage3": 1936
+    },
+    "bulk_decision_reasons": {
+      "low_confidence": 4310,
+      "quality_and_confidence_pass": 2128,
+      "final_exit": 1936
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1905,
+      "head2": 1905,
+      "stage3": 1562
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2502,
+      "low_confidence": 3467,
+      "final_exit": 1562
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1905,
+      "head2": 1905,
+      "stage3": 1562
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2502,
+      "low_confidence": 3467,
+      "final_exit": 1562
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1857,
+      "head2": 1857,
+      "stage3": 1517
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2547,
+      "low_confidence": 3374,
+      "final_exit": 1517
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 1857,
+      "head2": 1857,
+      "stage3": 1517
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2547,
+      "low_confidence": 3374,
+      "final_exit": 1517
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2046,
+      "head2": 2046,
+      "stage3": 1611
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2453,
+      "low_confidence": 3657,
+      "final_exit": 1611
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "missing_burst_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2046,
+      "head2": 2046,
+      "stage3": 1611
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2453,
+      "low_confidence": 3657,
+      "final_exit": 1611
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2266,
+      "head2": 2266,
+      "stage3": 1839
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2225,
+      "low_confidence": 4105,
+      "final_exit": 1839
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mid",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2266,
+      "head2": 2266,
+      "stage3": 1839
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2225,
+      "low_confidence": 4105,
+      "final_exit": 1839
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2030,
+      "head2": 2030,
+      "stage3": 1682
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2382,
+      "low_confidence": 3712,
+      "final_exit": 1682
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_mild",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2030,
+      "head2": 2030,
+      "stage3": 1682
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2382,
+      "low_confidence": 3712,
+      "final_exit": 1682
+    },
+    "scalar_boundary_rechecks": 1,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "full",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "stage2": 4064,
+      "stage3": 4064
+    },
+    "bulk_decision_reasons": {
+      "final_exit": 4064
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "confidence_only",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2419,
+      "head2": 2419,
+      "stage3": 2003
+    },
+    "bulk_decision_reasons": {
+      "confidence_pass": 2061,
+      "low_confidence": 4422,
+      "final_exit": 2003
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "condition_id": "sensor_failure_severe",
+    "strategy_role": "quality_aware",
+    "bulk_component_row_counts": {
+      "stage1": 4064,
+      "head1": 4064,
+      "stage2": 2419,
+      "head2": 2419,
+      "stage3": 2003
+    },
+    "bulk_decision_reasons": {
+      "quality_and_confidence_pass": 2061,
+      "low_confidence": 4422,
+      "final_exit": 2003
+    },
+    "scalar_boundary_rechecks": 0,
+    "scalar_route_or_prediction_corrections": 0,
+    "boundary_epsilon": 1e-05,
+    "diagnostic_recheck_cost_not_deployment_model_MACs": true
+  }
+]

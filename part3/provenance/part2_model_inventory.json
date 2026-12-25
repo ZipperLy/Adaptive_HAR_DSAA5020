@@ -1,0 +1,1242 @@
+{
+  "models": [
+    {
+      "id": "baseline_seed42_p000",
+      "variant": "baseline",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed42_p000.keras",
+        "sha256": "d8dcd7891ead0de5606a4fc639b66324bb33e91aa3176255d8ca94be573ce617"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed43_p000",
+      "variant": "baseline",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed43_p000.keras",
+        "sha256": "7cfbd88c377b6309528427c860041adf530644aa9631715053f5d9b35904763a"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed44_p000",
+      "variant": "baseline",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed44_p000.keras",
+        "sha256": "842aebbd6c25a3b1b5be467a2676e1f08cde40ecb2c2c0166880d0a599e8f9e6"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed42_p030",
+      "variant": "baseline",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed42_p030.keras",
+        "sha256": "cfab3bebb49253e6704cdc89ccde5534ec47700fa1f97df4aca096a0773aea98"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.3,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed43_p030",
+      "variant": "baseline",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed43_p030.keras",
+        "sha256": "472642aee6e185eb80160afb9464b30b28878cdf48c072b1661838db30831b63"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.3,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed44_p030",
+      "variant": "baseline",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed44_p030.keras",
+        "sha256": "aec09e0d13ca0e76935e9c4e17389504e9d2c801d2ac20533dc1e64091bbfe34"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.3,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "physics_seed42_p000",
+      "variant": "physics",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed42_p000.keras",
+        "sha256": "70348592547df64b61dedc7525a56fdd91800086ded66cf49b2b9110528f09d6"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed43_p000",
+      "variant": "physics",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed43_p000.keras",
+        "sha256": "9582d6caa1e2e3bbf4ace821f64181de0d16444c20039fd1045873780581b776"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed44_p000",
+      "variant": "physics",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed44_p000.keras",
+        "sha256": "d4e91d63c79d68d013b34c002d44bb798e2d650be187027151a38481e42cacc3"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed42_p065",
+      "variant": "physics",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed42_p065.keras",
+        "sha256": "4715853c9de6a2b9a6673e2e22f3b9da1b954873b4da8d885a3ae68fbfe70f69"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed43_p065",
+      "variant": "physics",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed43_p065.keras",
+        "sha256": "bfdb22293eeb690b16a63b4ff0cfc3027b2e8a42e801679335d1ff00c51a3e85"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed44_p065",
+      "variant": "physics",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed44_p065.keras",
+        "sha256": "7decb654b7ef063a4102e83b0323d492043fc4922f3d19548b35d9c7a6f62429"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "diffusion_seed42_p000",
+      "variant": "diffusion",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed42_p000.keras",
+        "sha256": "e162c87b06c6546f0e77d4b9e9ee0ada8917b2cbb3e68eabb59fa0873b02357f"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed43_p000",
+      "variant": "diffusion",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed43_p000.keras",
+        "sha256": "b5a1f676e231d67edd340ce85180505d9f13643c5c90287207b7a44c4979a168"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed44_p000",
+      "variant": "diffusion",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed44_p000.keras",
+        "sha256": "05371ea461bc563f200e95e4682ff08aa1cbb6218d73d635d362e5e4b31de854"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed42_p065",
+      "variant": "diffusion",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed42_p065.keras",
+        "sha256": "a2a58ee8673c3b93f86a80b3e4909048f653a303c80af61c486f5895f99c5309"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed43_p065",
+      "variant": "diffusion",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed43_p065.keras",
+        "sha256": "1f78e5f59e4269650114f4dbdb9c4f7915ba4b363f4e2e8526bed1cf0980fcb8"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed44_p065",
+      "variant": "diffusion",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed44_p065.keras",
+        "sha256": "a11233c16d1b05ec3d239feb81fffa6262961575d6aa89b198cabb067c852fc3"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "group_dropout_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "physics_compound_seed42_p065_j030",
+      "variant": "physics",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics_compound\\models\\seed42_p065_j030.keras",
+        "sha256": "4ec1580fcfa35bec8d636c644aad3fab47391cbd29047ed30f5fdaa2773cc1ba"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.3
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "compound_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "a96a677cf836a8e458a4299c2da4185b963ef36a4bb06758a89c8a8fc1a7a741",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_compound_seed43_p065_j030",
+      "variant": "physics",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics_compound\\models\\seed43_p065_j030.keras",
+        "sha256": "11d84bc32d5c6b753a76f522781f3f29f83579a5001c7f634f92da2e7a58024a"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.3
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "compound_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "a96a677cf836a8e458a4299c2da4185b963ef36a4bb06758a89c8a8fc1a7a741",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_compound_seed44_p065_j030",
+      "variant": "physics",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics_compound\\models\\seed44_p065_j030.keras",
+        "sha256": "ba35481fa67fe4091fc3dd021b73bd6bcdc4182370b3fad7a3becfb5bd696009"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": true,
+          "config": {
+            "probability": 0.65,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.3
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "compound_supplement",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "a96a677cf836a8e458a4299c2da4185b963ef36a4bb06758a89c8a8fc1a7a741",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    }
+  ],
+  "schema": {
+    "input_shape": [
+      128,
+      18
+    ],
+    "channels": [
+      "wrist_acc_x",
+      "wrist_acc_y",
+      "wrist_acc_z",
+      "wrist_gyro_x",
+      "wrist_gyro_y",
+      "wrist_gyro_z",
+      "chest_acc_x",
+      "chest_acc_y",
+      "chest_acc_z",
+      "chest_gyro_x",
+      "chest_gyro_y",
+      "chest_gyro_z",
+      "ankle_acc_x",
+      "ankle_acc_y",
+      "ankle_acc_z",
+      "ankle_gyro_x",
+      "ankle_gyro_y",
+      "ankle_gyro_z"
+    ],
+    "classes": [
+      "Lying",
+      "Sitting",
+      "Standing",
+      "Walking",
+      "Running",
+      "Cycling",
+      "Nordic walking",
+      "Ascending stairs",
+      "Descending stairs",
+      "Vacuum cleaning",
+      "Ironing",
+      "Rope jumping"
+    ]
+  },
+  "test_metrics_used": false
+}

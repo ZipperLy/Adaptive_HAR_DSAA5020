@@ -1,0 +1,18 @@
+# Preserve accepted artifact bytes across Windows/Linux checkouts. The parent
+# repository normalizes line endings; doing that here would break frozen hashes.
+* -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Generated research evidence is kept intact but hidden from default code diffs.
+outputs/** linguist-generated=true
+records/** linguist-generated=true
+provenance/** linguist-generated=true
+records/**/*.gz binary
+
+# These imported files are immutable evidence/source, not reformatting targets.
+outputs/** -whitespace
+configs/** -whitespace
+provenance/** -whitespace
+docs/archive/** -whitespace
+audit_reference/** -whitespace
+vendor/** -whitespace
