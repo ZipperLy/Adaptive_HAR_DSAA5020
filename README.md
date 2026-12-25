@@ -9,6 +9,7 @@ DSA5020 小组项目，研究可穿戴传感器缺失和噪声如何影响人体
 | 工作 | 入口 |
 |---|---|
 | 训练模型 | [数据接口](DATA_USAGE.md) · [Python API](src/data/data_api.py) · [数据配置](configs/data_config.yaml) |
+| Part 2 三出口模型 | [训练和复现](part2/README.md) · [结果表](part2/records/outputs_v2/summary_matrix.csv) · [Part 3 模型清单](part2/records/outputs_v2/part3_handoff_manifest.json) |
 | 质量监测、控制器 | [特征说明](reports/har_study/handoff/README.md) · [质量指标实验](reports/har_study/results/quality_loso.csv) |
 | 核对论文结果 | [57 份结果表](reports/har_study/results/) · [实验脚本](reports/har_study/) |
 | 编辑论文 | [合稿说明](reports/neurips_data/README.md) · [章节文件](reports/neurips_data/sections/) |

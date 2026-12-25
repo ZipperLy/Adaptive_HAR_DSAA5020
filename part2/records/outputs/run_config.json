@@ -1,0 +1,76 @@
+{
+  "mode": "formal",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.18",
+  "backend": "torch",
+  "packages": {
+    "keras": "3.15.1",
+    "torch": "2.12.1+cu130",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.8.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "cuda": "13.0",
+  "data_version": "v1_official",
+  "subjects": {
+    "train_subjects": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      109
+    ],
+    "val_subjects": [
+      101
+    ],
+    "test_subjects": [
+      102,
+      108
+    ]
+  },
+  "imu_groups": {
+    "wrist": [
+      0,
+      6
+    ],
+    "chest": [
+      6,
+      12
+    ],
+    "ankle": [
+      12,
+      18
+    ]
+  },
+  "label_names": {
+    "0": "Lying",
+    "1": "Sitting",
+    "2": "Standing",
+    "3": "Walking",
+    "4": "Running",
+    "5": "Cycling",
+    "6": "Nordic walking",
+    "7": "Ascending stairs",
+    "8": "Descending stairs",
+    "9": "Vacuum cleaning",
+    "10": "Ironing",
+    "11": "Rope jumping"
+  },
+  "input_layout": "NTC",
+  "epochs": 30,
+  "batch_size": 64,
+  "mixup_alpha": 0.2,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dropout_candidates": [
+    0.3,
+    0.65
+  ],
+  "dropout_fill_normalized": 0.0,
+  "checkpoint_monitor": "val_exit3_accuracy",
+  "upstream_revision": "7f1e0738b7f143608634b9b612196d7aab4d282a"
+}

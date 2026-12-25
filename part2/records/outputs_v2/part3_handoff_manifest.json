@@ -1,0 +1,513 @@
+{
+  "schema_version": "part2_v2_handoff",
+  "input_layout": "NTC",
+  "input_shape": [
+    128,
+    18
+  ],
+  "num_classes": 12,
+  "stage_cut_layers": {
+    "stage1_out": "block1_pool",
+    "stage2_out": "block2_pool",
+    "exits": [
+      "exit1",
+      "exit2",
+      "exit3"
+    ]
+  },
+  "checkpoint_monitor": "val_loss",
+  "start_from_epoch": 5,
+  "splits": {
+    "baseline": {
+      "train_dataset": "train_baseline_6subj",
+      "n_train_windows": 9027,
+      "experiment_matrix_slots": {
+        "full_depth": "E1",
+        "confidence_only": "E2",
+        "quality_aware": "E3"
+      },
+      "selected_dropout_probability": 0.3,
+      "baseline_checkpoints": [
+        "outputs_v2/baseline/models/seed42_p000.keras",
+        "outputs_v2/baseline/models/seed43_p000.keras",
+        "outputs_v2/baseline/models/seed44_p000.keras"
+      ],
+      "group_dropout_checkpoints": [
+        "outputs_v2/baseline/models/seed42_p030.keras",
+        "outputs_v2/baseline/models/seed43_p030.keras",
+        "outputs_v2/baseline/models/seed44_p030.keras"
+      ],
+      "metrics_csv": "outputs_v2/baseline/metrics.csv",
+      "val_all_metrics_csv": "outputs_v2/baseline/diagnostics/val_all_metrics.csv",
+      "validation_exit_macro_f1": {
+        "liteattcnn": {
+          "clean": {
+            "exit1": {
+              "mean": 0.7684,
+              "std": 0.0458
+            },
+            "exit2": {
+              "mean": 0.8074,
+              "std": 0.0189
+            },
+            "exit3": {
+              "mean": 0.8034,
+              "std": 0.0176
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.5075,
+              "std": 0.0341
+            },
+            "exit2": {
+              "mean": 0.5565,
+              "std": 0.0248
+            },
+            "exit3": {
+              "mean": 0.5694,
+              "std": 0.0054
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.6467,
+              "std": 0.0206
+            },
+            "exit2": {
+              "mean": 0.5863,
+              "std": 0.0374
+            },
+            "exit3": {
+              "mean": 0.587,
+              "std": 0.0335
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.6258,
+              "std": 0.0495
+            },
+            "exit2": {
+              "mean": 0.6673,
+              "std": 0.0361
+            },
+            "exit3": {
+              "mean": 0.6627,
+              "std": 0.0373
+            }
+          }
+        },
+        "liteattcnn_group_dropout": {
+          "clean": {
+            "exit1": {
+              "mean": 0.7864,
+              "std": 0.0202
+            },
+            "exit2": {
+              "mean": 0.7961,
+              "std": 0.0055
+            },
+            "exit3": {
+              "mean": 0.7974,
+              "std": 0.0013
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.7316,
+              "std": 0.0223
+            },
+            "exit2": {
+              "mean": 0.7639,
+              "std": 0.0129
+            },
+            "exit3": {
+              "mean": 0.7723,
+              "std": 0.0082
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.543,
+              "std": 0.0172
+            },
+            "exit2": {
+              "mean": 0.4989,
+              "std": 0.0507
+            },
+            "exit3": {
+              "mean": 0.5157,
+              "std": 0.0085
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.6683,
+              "std": 0.0168
+            },
+            "exit2": {
+              "mean": 0.6971,
+              "std": 0.0189
+            },
+            "exit3": {
+              "mean": 0.695,
+              "std": 0.0072
+            }
+          }
+        }
+      }
+    },
+    "physics": {
+      "train_dataset": "train_physics_30subj",
+      "n_train_windows": 44766,
+      "experiment_matrix_slots": {
+        "full_depth": "E4",
+        "confidence_only": "E5",
+        "quality_aware": "E6"
+      },
+      "selected_dropout_probability": 0.65,
+      "baseline_checkpoints": [
+        "outputs_v2/physics/models/seed42_p000.keras",
+        "outputs_v2/physics/models/seed43_p000.keras",
+        "outputs_v2/physics/models/seed44_p000.keras"
+      ],
+      "group_dropout_checkpoints": [
+        "outputs_v2/physics/models/seed42_p065.keras",
+        "outputs_v2/physics/models/seed43_p065.keras",
+        "outputs_v2/physics/models/seed44_p065.keras"
+      ],
+      "metrics_csv": "outputs_v2/physics/metrics.csv",
+      "val_all_metrics_csv": "outputs_v2/physics/diagnostics/val_all_metrics.csv",
+      "validation_exit_macro_f1": {
+        "liteattcnn": {
+          "clean": {
+            "exit1": {
+              "mean": 0.8339,
+              "std": 0.0047
+            },
+            "exit2": {
+              "mean": 0.8652,
+              "std": 0.0083
+            },
+            "exit3": {
+              "mean": 0.8662,
+              "std": 0.0074
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.5422,
+              "std": 0.0127
+            },
+            "exit2": {
+              "mean": 0.5702,
+              "std": 0.0089
+            },
+            "exit3": {
+              "mean": 0.6093,
+              "std": 0.0083
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.5285,
+              "std": 0.0582
+            },
+            "exit2": {
+              "mean": 0.5492,
+              "std": 0.0324
+            },
+            "exit3": {
+              "mean": 0.5218,
+              "std": 0.0219
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.7112,
+              "std": 0.0201
+            },
+            "exit2": {
+              "mean": 0.7777,
+              "std": 0.0086
+            },
+            "exit3": {
+              "mean": 0.7845,
+              "std": 0.0151
+            }
+          }
+        },
+        "liteattcnn_group_dropout": {
+          "clean": {
+            "exit1": {
+              "mean": 0.8468,
+              "std": 0.0099
+            },
+            "exit2": {
+              "mean": 0.8485,
+              "std": 0.0133
+            },
+            "exit3": {
+              "mean": 0.8482,
+              "std": 0.0126
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.7834,
+              "std": 0.0088
+            },
+            "exit2": {
+              "mean": 0.8032,
+              "std": 0.0059
+            },
+            "exit3": {
+              "mean": 0.802,
+              "std": 0.0044
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.4687,
+              "std": 0.0193
+            },
+            "exit2": {
+              "mean": 0.4846,
+              "std": 0.0324
+            },
+            "exit3": {
+              "mean": 0.4774,
+              "std": 0.0332
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.7737,
+              "std": 0.0281
+            },
+            "exit2": {
+              "mean": 0.7962,
+              "std": 0.0254
+            },
+            "exit3": {
+              "mean": 0.7995,
+              "std": 0.0203
+            }
+          }
+        }
+      }
+    },
+    "diffusion": {
+      "train_dataset": "train_diffusion_aug",
+      "n_train_windows": 45135,
+      "experiment_matrix_slots": {
+        "full_depth": "E7",
+        "confidence_only": "E8",
+        "quality_aware": "E9"
+      },
+      "selected_dropout_probability": 0.65,
+      "baseline_checkpoints": [
+        "outputs_v2/diffusion/models/seed42_p000.keras",
+        "outputs_v2/diffusion/models/seed43_p000.keras",
+        "outputs_v2/diffusion/models/seed44_p000.keras"
+      ],
+      "group_dropout_checkpoints": [
+        "outputs_v2/diffusion/models/seed42_p065.keras",
+        "outputs_v2/diffusion/models/seed43_p065.keras",
+        "outputs_v2/diffusion/models/seed44_p065.keras"
+      ],
+      "metrics_csv": "outputs_v2/diffusion/metrics.csv",
+      "val_all_metrics_csv": "outputs_v2/diffusion/diagnostics/val_all_metrics.csv",
+      "validation_exit_macro_f1": {
+        "liteattcnn": {
+          "clean": {
+            "exit1": {
+              "mean": 0.7729,
+              "std": 0.029
+            },
+            "exit2": {
+              "mean": 0.8058,
+              "std": 0.0185
+            },
+            "exit3": {
+              "mean": 0.8089,
+              "std": 0.0166
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.4919,
+              "std": 0.0714
+            },
+            "exit2": {
+              "mean": 0.5542,
+              "std": 0.0224
+            },
+            "exit3": {
+              "mean": 0.5695,
+              "std": 0.0075
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.574,
+              "std": 0.0608
+            },
+            "exit2": {
+              "mean": 0.5316,
+              "std": 0.0173
+            },
+            "exit3": {
+              "mean": 0.5228,
+              "std": 0.0087
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.6114,
+              "std": 0.0454
+            },
+            "exit2": {
+              "mean": 0.6552,
+              "std": 0.0503
+            },
+            "exit3": {
+              "mean": 0.664,
+              "std": 0.0467
+            }
+          }
+        },
+        "liteattcnn_group_dropout": {
+          "clean": {
+            "exit1": {
+              "mean": 0.7872,
+              "std": 0.0303
+            },
+            "exit2": {
+              "mean": 0.801,
+              "std": 0.0127
+            },
+            "exit3": {
+              "mean": 0.8014,
+              "std": 0.0111
+            }
+          },
+          "sensor_failure_severe": {
+            "exit1": {
+              "mean": 0.7665,
+              "std": 0.0332
+            },
+            "exit2": {
+              "mean": 0.7981,
+              "std": 0.0123
+            },
+            "exit3": {
+              "mean": 0.7952,
+              "std": 0.0143
+            }
+          },
+          "gaussian_noise_severe": {
+            "exit1": {
+              "mean": 0.4822,
+              "std": 0.031
+            },
+            "exit2": {
+              "mean": 0.473,
+              "std": 0.096
+            },
+            "exit3": {
+              "mean": 0.4773,
+              "std": 0.0445
+            }
+          },
+          "missing_burst_severe": {
+            "exit1": {
+              "mean": 0.6782,
+              "std": 0.0421
+            },
+            "exit2": {
+              "mean": 0.7196,
+              "std": 0.0252
+            },
+            "exit3": {
+              "mean": 0.7164,
+              "std": 0.0282
+            }
+          }
+        }
+      }
+    }
+  },
+  "compound_robust_ablation": {
+    "train_split": "physics",
+    "train_dataset": "train_physics_30subj",
+    "dropout_probability": 0.65,
+    "noise_jitter_std": 0.3,
+    "checkpoints": [
+      "outputs_v2/physics_compound/models/seed42_p065_j030.keras",
+      "outputs_v2/physics_compound/models/seed43_p065_j030.keras",
+      "outputs_v2/physics_compound/models/seed44_p065_j030.keras"
+    ],
+    "metrics_csv": "outputs_v2/physics_compound/metrics.csv",
+    "val_all_metrics_csv": "outputs_v2/physics_compound/diagnostics/val_all_metrics.csv",
+    "validation_exit_macro_f1": {
+      "clean": {
+        "exit1": {
+          "mean": 0.8391,
+          "std": 0.0091
+        },
+        "exit2": {
+          "mean": 0.8472,
+          "std": 0.0032
+        },
+        "exit3": {
+          "mean": 0.8486,
+          "std": 0.0086
+        }
+      },
+      "sensor_failure_severe": {
+        "exit1": {
+          "mean": 0.7869,
+          "std": 0.003
+        },
+        "exit2": {
+          "mean": 0.805,
+          "std": 0.0071
+        },
+        "exit3": {
+          "mean": 0.8043,
+          "std": 0.0052
+        }
+      },
+      "gaussian_noise_severe": {
+        "exit1": {
+          "mean": 0.6968,
+          "std": 0.0239
+        },
+        "exit2": {
+          "mean": 0.7197,
+          "std": 0.003
+        },
+        "exit3": {
+          "mean": 0.7105,
+          "std": 0.0053
+        }
+      },
+      "missing_burst_severe": {
+        "exit1": {
+          "mean": 0.7715,
+          "std": 0.0172
+        },
+        "exit2": {
+          "mean": 0.797,
+          "std": 0.0064
+        },
+        "exit3": {
+          "mean": 0.803,
+          "std": 0.0065
+        }
+      }
+    }
+  }
+}

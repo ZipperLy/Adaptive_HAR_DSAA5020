@@ -1,0 +1,11 @@
+{
+  "train_split": "physics",
+  "seed": 42,
+  "criterion": "highest mean Exit 3 Macro-F1 over the three validation sensor_failure severities",
+  "tie_break": "lower dropout probability",
+  "validation_scores": {
+    "0.65": 0.8196552806740959
+  },
+  "selected_dropout_probability": 0.65,
+  "noise_jitter_std": 0.3
+}
