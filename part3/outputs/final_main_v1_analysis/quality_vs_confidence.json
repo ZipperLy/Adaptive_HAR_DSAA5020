@@ -1,0 +1,281 @@
+[
+  {
+    "model_id": "baseline_seed42_p000",
+    "variant": "baseline",
+    "training_seed": 42,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 2.2050810624999997,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.6,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": 2,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "variant": "baseline",
+    "training_seed": 43,
+    "gate_category": "no_extra_gate",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 0.37892421874999993,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.6,
+        0.7
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "variant": "baseline",
+    "training_seed": 44,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 0.38320596874999957,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.5,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": 1,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "variant": "physics",
+    "training_seed": 42,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 0.38684806250000037,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.6,
+        0.6
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": 2,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "variant": "physics",
+    "training_seed": 43,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": -0.0017952533694922668,
+    "q_minus_conf_mean_macs": -138592.90551181138,
+    "q_minus_conf_latency_ms": 0.17440428125000107,
+    "different_predictions": 770,
+    "different_exits": 9629,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.7,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": 0,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "variant": "physics",
+    "training_seed": 44,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 0.3560554687499984,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.6,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": 2,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "variant": "diffusion",
+    "training_seed": 42,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.00013225327705507217,
+    "q_minus_conf_mean_macs": -10007.77952755941,
+    "q_minus_conf_latency_ms": 0.06443934375000016,
+    "different_predictions": 527,
+    "different_exits": 11275,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.7,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": 0,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "variant": "diffusion",
+    "training_seed": 43,
+    "gate_category": "entropy_only",
+    "q_minus_conf_macro_f1": -0.002040768862084763,
+    "q_minus_conf_mean_macs": -79086.09448818909,
+    "q_minus_conf_latency_ms": 0.3323410312499995,
+    "different_predictions": 674,
+    "different_exits": 2319,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.5,
+        0.6
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": 0.6,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "variant": "diffusion",
+    "training_seed": 44,
+    "gate_category": "sensor_proxy",
+    "q_minus_conf_macro_f1": 0.0,
+    "q_minus_conf_mean_macs": 0.0,
+    "q_minus_conf_latency_ms": 0.39302156249999953,
+    "different_predictions": 0,
+    "different_exits": 0,
+    "condition_window_instances": 40640,
+    "quality_config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.5,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": 1,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "attribution_caveat": "Includes confidence-threshold differences; not causal ablation; inactive proxy gates are not evidence of sensor contribution"
+  }
+]

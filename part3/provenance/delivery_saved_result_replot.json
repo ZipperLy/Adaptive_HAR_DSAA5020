@@ -1,0 +1,21 @@
+{
+  "scope": "saved-results-only aggregation and visualization; no model inference",
+  "byte_equal_outputs": {
+    "cross_seed_conditions.csv": true,
+    "cross_seed_overall.csv": true,
+    "cross_seed_overall.json": true,
+    "exit_distribution.png": true,
+    "FINAL_RESULTS.md": true,
+    "latency.png": true,
+    "performance_compute.png": true,
+    "per_model_condition.csv": true,
+    "per_model_condition.json": true,
+    "per_training_seed.csv": true,
+    "quality_vs_confidence.csv": true,
+    "quality_vs_confidence.json": true,
+    "robustness.png": true,
+    "test_f1_drop_over_001.csv": true,
+    "test_f1_drop_over_001.json": true
+  },
+  "numeric_csv_json_all_equal": true
+}

@@ -1,0 +1,41 @@
+# Local environments, interpreter/editor caches and installed metadata
+.venv*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.keras*/
+.matplotlib*/
+.local_paths*.json
+local_paths*.json
+
+# External sensor tensors, model weights and distribution archives
+/artifacts/
+*.npz
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.zip
+*.7z
+*.partial
+*.tmp
+
+# Search records are stored losslessly in records/calibration_search/*.json.gz
+/outputs/s101_calibration_v2/*/search.json
+/outputs/s101_calibration_v2/*_cache/
+
+# Bulky per-window predictions/timing remain in the original final delivery ZIP
+/outputs/final_main_v1/*/
+
+# New reproductions and generated plots must not replace the frozen evidence
+/reproduced/
+/verification/
+/delivery_checks/
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key

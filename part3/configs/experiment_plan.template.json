@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "status": "template_not_runnable_all_REPLACE_fields_required",
+  "schema": {
+    "input_shape": [
+      128,
+      18
+    ],
+    "channels": [
+      "hand_acc_x",
+      "hand_acc_y",
+      "hand_acc_z",
+      "hand_gyro_x",
+      "hand_gyro_y",
+      "hand_gyro_z",
+      "chest_acc_x",
+      "chest_acc_y",
+      "chest_acc_z",
+      "chest_gyro_x",
+      "chest_gyro_y",
+      "chest_gyro_z",
+      "ankle_acc_x",
+      "ankle_acc_y",
+      "ankle_acc_z",
+      "ankle_gyro_x",
+      "ankle_gyro_y",
+      "ankle_gyro_z"
+    ],
+    "classes": [
+      "REPLACE_CLASS_00",
+      "REPLACE_CLASS_01",
+      "REPLACE_CLASS_02",
+      "REPLACE_CLASS_03",
+      "REPLACE_CLASS_04",
+      "REPLACE_CLASS_05",
+      "REPLACE_CLASS_06",
+      "REPLACE_CLASS_07",
+      "REPLACE_CLASS_08",
+      "REPLACE_CLASS_09",
+      "REPLACE_CLASS_10",
+      "REPLACE_CLASS_11"
+    ]
+  },
+  "models": [
+    {
+      "id": "baseline_seed1",
+      "variant": "baseline",
+      "seed": 1,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "schema_sha256": "2ee0a99bb5d256ca89317f9592e3d8068c4f32abb0e976a455d65a23842d89be",
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "__REQUIRED__/baseline_seed1.keras",
+        "sha256": "REPLACE_WITH_FILE_SHA256"
+      },
+      "runtime_versions": {
+        "keras": "REPLACE_WITH_PART2_VERSION",
+        "torch": "REPLACE_WITH_PART2_CPU_VERSION"
+      },
+      "normalization": {
+        "mode": "zscore",
+        "fit_split": "train",
+        "statistics": {
+          "path": "__REQUIRED__/baseline_normalization.npz",
+          "sha256": "REPLACE_WITH_FILE_SHA256"
+        },
+        "epsilon": 1e-08
+      },
+      "registration_modules": [],
+      "custom_objects": {},
+      "adapter_factory": null,
+      "controlled_training_settings": {
+        "architecture": "REPLACE_WITH_PART2_ARCHITECTURE_ID",
+        "group_dropout": null
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": null,
+          "head1": null,
+          "stage2": null,
+          "head2": null,
+          "stage3": null
+        },
+        "source": "REPLACE_WITH_VERIFIED_PROFILE_SOURCE",
+        "excluded_operations": "REPLACE_WITH_EXPLICIT_EXCLUSIONS"
+      },
+      "frozen_policy": {
+        "path": "__REQUIRED__/baseline_seed1/frozen_policy.json",
+        "sha256": "REPLACE_AFTER_CALIBRATION"
+      }
+    },
+    {
+      "id": "physics_seed1",
+      "variant": "physics",
+      "seed": 1,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "schema_sha256": "2ee0a99bb5d256ca89317f9592e3d8068c4f32abb0e976a455d65a23842d89be",
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "__REQUIRED__/physics_seed1.keras",
+        "sha256": "REPLACE_WITH_FILE_SHA256"
+      },
+      "runtime_versions": {
+        "keras": "REPLACE_WITH_PART2_VERSION",
+        "torch": "REPLACE_WITH_PART2_CPU_VERSION"
+      },
+      "normalization": {
+        "mode": "zscore",
+        "fit_split": "train",
+        "statistics": {
+          "path": "__REQUIRED__/physics_normalization.npz",
+          "sha256": "REPLACE_WITH_FILE_SHA256"
+        },
+        "epsilon": 1e-08
+      },
+      "registration_modules": [],
+      "custom_objects": {},
+      "adapter_factory": null,
+      "controlled_training_settings": {
+        "architecture": "REPLACE_WITH_PART2_ARCHITECTURE_ID",
+        "group_dropout": null
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": null,
+          "head1": null,
+          "stage2": null,
+          "head2": null,
+          "stage3": null
+        },
+        "source": "REPLACE_WITH_VERIFIED_PROFILE_SOURCE",
+        "excluded_operations": "REPLACE_WITH_EXPLICIT_EXCLUSIONS"
+      },
+      "frozen_policy": {
+        "path": "__REQUIRED__/physics_seed1/frozen_policy.json",
+        "sha256": "REPLACE_AFTER_CALIBRATION"
+      }
+    },
+    {
+      "id": "diffusion_seed1",
+      "variant": "diffusion",
+      "seed": 1,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "schema_sha256": "2ee0a99bb5d256ca89317f9592e3d8068c4f32abb0e976a455d65a23842d89be",
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "__REQUIRED__/diffusion_seed1.keras",
+        "sha256": "REPLACE_WITH_FILE_SHA256"
+      },
+      "runtime_versions": {
+        "keras": "REPLACE_WITH_PART2_VERSION",
+        "torch": "REPLACE_WITH_PART2_CPU_VERSION"
+      },
+      "normalization": {
+        "mode": "zscore",
+        "fit_split": "train",
+        "statistics": {
+          "path": "__REQUIRED__/diffusion_normalization.npz",
+          "sha256": "REPLACE_WITH_FILE_SHA256"
+        },
+        "epsilon": 1e-08
+      },
+      "registration_modules": [],
+      "custom_objects": {},
+      "adapter_factory": null,
+      "controlled_training_settings": {
+        "architecture": "REPLACE_WITH_PART2_ARCHITECTURE_ID",
+        "group_dropout": null
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": null,
+          "head1": null,
+          "stage2": null,
+          "head2": null,
+          "stage3": null
+        },
+        "source": "REPLACE_WITH_VERIFIED_PROFILE_SOURCE",
+        "excluded_operations": "REPLACE_WITH_EXPLICIT_EXCLUSIONS"
+      },
+      "frozen_policy": {
+        "path": "__REQUIRED__/diffusion_seed1/frozen_policy.json",
+        "sha256": "REPLACE_AFTER_CALIBRATION"
+      }
+    }
+  ],
+  "data": {
+    "validation": [
+      {
+        "id": "clean",
+        "split": "validation",
+        "purpose": "research_data",
+        "schema_sha256": "2ee0a99bb5d256ca89317f9592e3d8068c4f32abb0e976a455d65a23842d89be",
+        "file": {
+          "path": "__REQUIRED__/validation_clean.npz",
+          "sha256": "REPLACE_WITH_FILE_SHA256"
+        },
+        "condition": "clean",
+        "severity": 0,
+        "corruption_instance": "REPLACE_WITH_FIXED_INSTANCE_ID",
+        "input_space": "physical_imputed",
+        "quality_observation": "processed_with_original_mask"
+      }
+    ],
+    "test": [
+      {
+        "id": "clean",
+        "split": "test",
+        "purpose": "research_data",
+        "schema_sha256": "2ee0a99bb5d256ca89317f9592e3d8068c4f32abb0e976a455d65a23842d89be",
+        "file": {
+          "path": "__REQUIRED__/test_clean.npz",
+          "sha256": "REPLACE_WITH_FILE_SHA256"
+        },
+        "condition": "clean",
+        "severity": 0,
+        "corruption_instance": "REPLACE_WITH_FIXED_INSTANCE_ID",
+        "input_space": "physical_imputed",
+        "quality_observation": "processed_with_original_mask"
+      }
+    ]
+  },
+  "quality": {
+    "groups": {
+      "hand": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ankle": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "suspected_failure_missing_ratio": 0.8,
+    "channel_scales": null
+  },
+  "search": {
+    "macro_f1_tolerance": null,
+    "confidence_grid": [
+      0.6,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "quality_candidates": [
+      {
+        "max_missing_ratio": 0.0,
+        "max_group_missing_ratio": 0.0
+      },
+      {
+        "max_missing_ratio": 0.1,
+        "max_group_missing_ratio": 0.2
+      }
+    ],
+    "condition_weights": {
+      "clean": 1.0
+    }
+  },
+  "measurement": {
+    "warmup_iterations": 50,
+    "repeats": 5,
+    "schedule_seed": 42,
+    "threads": 1
+  },
+  "note": "All numeric grids and quality thresholds are illustrative, not calibrated or approved research settings. Replace class/channel mapping and every required delivery before execution."
+}

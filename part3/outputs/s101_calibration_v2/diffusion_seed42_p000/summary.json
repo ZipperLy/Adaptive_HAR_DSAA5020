@@ -1,0 +1,104 @@
+[
+  {
+    "model_id": "diffusion_seed42_p000",
+    "variant": "diffusion",
+    "seed": 42,
+    "strategy_role": "full",
+    "deployed_policy": "full",
+    "config": {
+      "policy": "full"
+    },
+    "weighted_macro_f1": 0.7066823354279859,
+    "weighted_accuracy": 0.7220496894409938,
+    "weighted_mean_macs": 4113280.0,
+    "worst_f1_change_vs_full": 0.0,
+    "feasible_candidates": 0,
+    "feasible_compute_gain_candidates": 0,
+    "searched_candidates": 0,
+    "exit_distribution": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 1.0
+    },
+    "reason": "reference",
+    "model_mac_saving_fraction": 0.0
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "variant": "diffusion",
+    "seed": 42,
+    "strategy_role": "confidence_only",
+    "deployed_policy": "confidence_only",
+    "config": {
+      "policy": "confidence_only",
+      "confidence_thresholds": [
+        0.9,
+        0.5
+      ],
+      "max_missing_ratio": 0.0,
+      "max_group_missing_ratio": 0.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": true,
+      "signal_only": false,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": null,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "weighted_macro_f1": 0.7064904880589632,
+    "weighted_accuracy": 0.7215838509316771,
+    "weighted_mean_macs": 2885240.149068323,
+    "worst_f1_change_vs_full": -0.0039951608355717205,
+    "feasible_candidates": 32,
+    "feasible_compute_gain_candidates": 30,
+    "searched_candidates": 64,
+    "exit_distribution": {
+      "1": 0.13871635610766045,
+      "2": 0.5269668737060041,
+      "3": 0.33431677018633543
+    },
+    "reason": "min_mean_macs_then_max_f1_then_config_hash",
+    "model_mac_saving_fraction": 0.2985548882963661
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "variant": "diffusion",
+    "seed": 42,
+    "strategy_role": "quality_aware",
+    "deployed_policy": "quality_aware",
+    "config": {
+      "policy": "quality_aware",
+      "confidence_thresholds": [
+        0.7,
+        0.5
+      ],
+      "max_missing_ratio": 1.0,
+      "max_group_missing_ratio": 1.0,
+      "max_fluctuation_rms": null,
+      "max_noise_proxy_rms": null,
+      "max_normalized_entropy": null,
+      "block_suspected_failure": false,
+      "signal_only": true,
+      "max_zero_group_fraction": null,
+      "max_low_variance_groups": 0,
+      "max_stuck_groups": null,
+      "max_unchanged_group_fraction": null
+    },
+    "weighted_macro_f1": 0.7060348719953088,
+    "weighted_accuracy": 0.7212732919254659,
+    "weighted_mean_macs": 2826347.1469979296,
+    "worst_f1_change_vs_full": -0.00631424166450989,
+    "feasible_candidates": 793,
+    "feasible_compute_gain_candidates": 751,
+    "searched_candidates": 1344,
+    "exit_distribution": {
+      "1": 0.37727743271221537,
+      "2": 0.20056935817805385,
+      "3": 0.42215320910973086
+    },
+    "reason": "min_mean_macs_then_max_f1_then_config_hash",
+    "model_mac_saving_fraction": 0.3128726595325556
+  }
+]

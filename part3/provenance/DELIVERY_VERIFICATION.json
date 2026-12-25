@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-25T13:49:48.275880+00:00",
+  "delivery": "AdaptiveHAR_Part3_Final",
+  "fresh_functional_tests": {
+    "passed": 111,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "105 original fixture tests + 6 portability checks; no real checkpoint inference"
+  },
+  "original_149_acceptance_evidence": "preserved, not rerun or relabeled",
+  "read_only_artifact_registration": "21 delivered checkpoints, 20 original data cases, 20 accepted NTC exports and 9 frozen policies: 70 SHA256 matches",
+  "data_format_check": "S101 NCT->NTC export byte-identical; no recognition scoring; temporary export removed",
+  "saved_results_replot": "All 15 non-COMPLETE derived files byte-identical, including CSV/JSON and four PNGs; no model loaded",
+  "all_original_research_source_and_completed_result_hashes_unchanged": true,
+  "unmodified_copied_original_files": 490,
+  "portability_patched_delivery_files": [
+    "part3/handoff_tests/test_21_checkpoints.py",
+    "part3/scripts/final_main.py",
+    "part3/scripts/summarize_final.py",
+    "part3/src/adaptivehar_part3/data_io.py"
+  ],
+  "omitted_validation_cache_files": 99,
+  "omitted_cache_bytes_certified": false,
+  "raw_input_data_and_model_weights_bundled": false,
+  "upstream_and_team_tracked_changes": false,
+  "new_training_calibration_test_inference": false,
+  "github_push": false,
+  "historical_path_metadata": "Preserved verbatim for identity integrity; portable commands resolve by SHA256, never the historical locator."
+}

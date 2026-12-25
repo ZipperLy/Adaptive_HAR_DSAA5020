@@ -1,0 +1,1290 @@
+{
+  "schema_version": 1,
+  "status": "validation_only_signal_protocol_declared_before_scoring",
+  "schema": {
+    "input_shape": [
+      128,
+      18
+    ],
+    "channels": [
+      "wrist_acc_x",
+      "wrist_acc_y",
+      "wrist_acc_z",
+      "wrist_gyro_x",
+      "wrist_gyro_y",
+      "wrist_gyro_z",
+      "chest_acc_x",
+      "chest_acc_y",
+      "chest_acc_z",
+      "chest_gyro_x",
+      "chest_gyro_y",
+      "chest_gyro_z",
+      "ankle_acc_x",
+      "ankle_acc_y",
+      "ankle_acc_z",
+      "ankle_gyro_x",
+      "ankle_gyro_y",
+      "ankle_gyro_z"
+    ],
+    "classes": [
+      "Lying",
+      "Sitting",
+      "Standing",
+      "Walking",
+      "Running",
+      "Cycling",
+      "Nordic walking",
+      "Ascending stairs",
+      "Descending stairs",
+      "Vacuum cleaning",
+      "Ironing",
+      "Rope jumping"
+    ]
+  },
+  "models": [
+    {
+      "id": "baseline_seed42_p000",
+      "variant": "baseline",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed42_p000.keras",
+        "sha256": "d8dcd7891ead0de5606a4fc639b66324bb33e91aa3176255d8ca94be573ce617"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed43_p000",
+      "variant": "baseline",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed43_p000.keras",
+        "sha256": "7cfbd88c377b6309528427c860041adf530644aa9631715053f5d9b35904763a"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "baseline_seed44_p000",
+      "variant": "baseline",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\baseline\\models\\seed44_p000.keras",
+        "sha256": "842aebbd6c25a3b1b5be467a2676e1f08cde40ecb2c2c0166880d0a599e8f9e6"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "58d24f3d5b1c79ff5d8e98eff301aa73d2bcd3c4dc0dddb1b6fdc1ebba8aeedb",
+        "declared_train_file": "train_baseline_6subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "137ac5f1a056f1abc9fad6d63059f9ba6831f2ab80695f54c3122d73bc325e2b"
+      }
+    },
+    {
+      "id": "physics_seed42_p000",
+      "variant": "physics",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed42_p000.keras",
+        "sha256": "70348592547df64b61dedc7525a56fdd91800086ded66cf49b2b9110528f09d6"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed43_p000",
+      "variant": "physics",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed43_p000.keras",
+        "sha256": "9582d6caa1e2e3bbf4ace821f64181de0d16444c20039fd1045873780581b776"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "physics_seed44_p000",
+      "variant": "physics",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\physics\\models\\seed44_p000.keras",
+        "sha256": "d4e91d63c79d68d013b34c002d44bb798e2d650be187027151a38481e42cacc3"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8672328acebdd9fc6c3163c291fba8a45ddcaf1c982c82ee9d0aacac0de8f433",
+        "declared_train_file": "train_physics_30subj.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "f05d8cb76aa2c64d9beac2935cee63598dd529436b6f3662cdd9cbd083b5d284"
+      }
+    },
+    {
+      "id": "diffusion_seed42_p000",
+      "variant": "diffusion",
+      "seed": 42,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed42_p000.keras",
+        "sha256": "e162c87b06c6546f0e77d4b9e9ee0ada8917b2cbb3e68eabb59fa0873b02357f"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed43_p000",
+      "variant": "diffusion",
+      "seed": 43,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed43_p000.keras",
+        "sha256": "b5a1f676e231d67edd340ce85180505d9f13643c5c90287207b7a44c4979a168"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    },
+    {
+      "id": "diffusion_seed44_p000",
+      "variant": "diffusion",
+      "seed": 44,
+      "purpose": "research_checkpoint",
+      "observer_enabled": false,
+      "backend": "torch",
+      "format": "keras",
+      "checkpoint": {
+        "path": "D:\\Projects\\AdaptiveHAR\\part2_handoff\\outputs_v2\\diffusion\\models\\seed44_p000.keras",
+        "sha256": "05371ea461bc563f200e95e4682ff08aa1cbb6218d73d635d362e5e4b31de854"
+      },
+      "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+      "normalization": {
+        "mode": "identity",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f"
+      },
+      "runtime_versions": {
+        "keras": "3.15.1",
+        "torch": "2.14.1+cpu"
+      },
+      "controlled_training_settings": {
+        "architecture": "upstream_default_none_7f1e073",
+        "group_dropout": {
+          "enabled": false,
+          "config": {
+            "probability": 0.0,
+            "normalized_fill": 0.0
+          }
+        },
+        "noise_jitter_std": 0.0
+      },
+      "cost_profile": {
+        "macs": {
+          "stage1": 1576960,
+          "head1": 2080,
+          "stage2": 857600,
+          "head2": 7360,
+          "stage3": 1678720
+        },
+        "source": "analytic_Conv1D_SeparableConv1D_Dense_verified_runtime_shapes",
+        "excluded_operations": "BN/ReLU/pooling/bias/residual additions/softmax/quality/router"
+      },
+      "handoff": {
+        "kind": "p000_main",
+        "training_runtime": {
+          "keras": "3.15.1",
+          "torch": "2.12.1+cu130",
+          "numpy": "2.4.6",
+          "scikit-learn": "1.8.0"
+        },
+        "run_config_sha256": "8c9c14c742ee58aec429f8e83476fda5d95079e07498b41d9d69181d1ccbb9cd",
+        "declared_train_file": "train_diffusion_aug.npz",
+        "training_file_sha_not_provided_by_part2": true,
+        "accepted_local_train_file_sha256": "4afda2a6a805b1087a92e4ad30895493a08ad4acf35040dba8f91cd0244a83fd"
+      }
+    }
+  ],
+  "data": {
+    "validation": [
+      {
+        "id": "clean",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_clean.npz",
+          "sha256": "6c0f43b5a5c80ea0937e2a68f3932d21ecea19472c4144ffecff791627cb4fa0"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "clean",
+        "severity": 0,
+        "corruption_instance": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_clean.npz",
+          "sha256": "e902eaa304cefc298483a5eac17690384d931dcbc5f1c4789732c141095a49b6"
+        }
+      },
+      {
+        "id": "gaussian_noise_mid",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_gaussian_noise_mid.npz",
+          "sha256": "0d788af21fe5c5ba8c3d6d6aad5858f8aaed8367a9a03bd6771fe2395f029d97"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "mid",
+        "corruption_instance": "a3573494eadaa3bae88a84ee8c0bdd31b6ccc9eb8464d68830b561dabc85cf38",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_gaussian_noise_mid.npz",
+          "sha256": "a3573494eadaa3bae88a84ee8c0bdd31b6ccc9eb8464d68830b561dabc85cf38"
+        }
+      },
+      {
+        "id": "gaussian_noise_mild",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_gaussian_noise_mild.npz",
+          "sha256": "d1de0a946bc7c87e22f6dd11e0dfa21f5f413131d7e95812e398c2593b9e4b71"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "mild",
+        "corruption_instance": "4d65d1e077dca6a29fa0fd538db084899c5de3cf7f7c969e3266a30c14c9299a",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_gaussian_noise_mild.npz",
+          "sha256": "4d65d1e077dca6a29fa0fd538db084899c5de3cf7f7c969e3266a30c14c9299a"
+        }
+      },
+      {
+        "id": "gaussian_noise_severe",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_gaussian_noise_severe.npz",
+          "sha256": "615aa2231845cb8a7778f24089d2e8764a4847f8378bb9553a99adc38469ef29"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "severe",
+        "corruption_instance": "c26b442167e1a81c1888cc228f7d3e0a3819499290adfb1879ab19c88ac9f5f9",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_gaussian_noise_severe.npz",
+          "sha256": "c26b442167e1a81c1888cc228f7d3e0a3819499290adfb1879ab19c88ac9f5f9"
+        }
+      },
+      {
+        "id": "missing_burst_mid",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_missing_burst_mid.npz",
+          "sha256": "afec04db0d23ce0e72b792ecfccb364c216a1806518101d4de03cf287d110bfa"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "mid",
+        "corruption_instance": "548b7a0e934ad0cc57dcd139de67cf7b4b09cfee928d3441c0fe1fbe211cd3be",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_missing_burst_mid.npz",
+          "sha256": "548b7a0e934ad0cc57dcd139de67cf7b4b09cfee928d3441c0fe1fbe211cd3be"
+        }
+      },
+      {
+        "id": "missing_burst_mild",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_missing_burst_mild.npz",
+          "sha256": "16095ba1b63fdd1bdbfe153ad4b1efe70db00a26a36fe67bcff451051411772b"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "mild",
+        "corruption_instance": "28c6b76e5f488f68747bbd1adb2c181f7e02bf6caf702dc8ff4590df054a6ab4",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_missing_burst_mild.npz",
+          "sha256": "28c6b76e5f488f68747bbd1adb2c181f7e02bf6caf702dc8ff4590df054a6ab4"
+        }
+      },
+      {
+        "id": "missing_burst_severe",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_missing_burst_severe.npz",
+          "sha256": "1255349f68279b1674e40e6a68483eaadcb52f600bef2f31ffdc23cea96d4028"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "severe",
+        "corruption_instance": "f0b9684f57be6e725b5e66b2b16293079d65d6a2d35e504a01a54de990b89c79",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_missing_burst_severe.npz",
+          "sha256": "f0b9684f57be6e725b5e66b2b16293079d65d6a2d35e504a01a54de990b89c79"
+        }
+      },
+      {
+        "id": "sensor_failure_mid",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_sensor_failure_mid.npz",
+          "sha256": "68911041c346c879dd487ce5172f52fea10089e33be26abbbc713e0ecb49f13f"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "mid",
+        "corruption_instance": "486cac98b74693007f90e1253c5f2b15a6cefd9a366e8fb891aba6657f9dbf00",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_sensor_failure_mid.npz",
+          "sha256": "486cac98b74693007f90e1253c5f2b15a6cefd9a366e8fb891aba6657f9dbf00"
+        }
+      },
+      {
+        "id": "sensor_failure_mild",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_sensor_failure_mild.npz",
+          "sha256": "7a85e0c75715cba6242e88c204a5953c41eaf1b7b5537b22805efeba7ba57535"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "mild",
+        "corruption_instance": "b55d4c4878cf0592ab088280c40c2b5a6942e0b768638a1b1cba48bbe3e716e2",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_sensor_failure_mild.npz",
+          "sha256": "b55d4c4878cf0592ab088280c40c2b5a6942e0b768638a1b1cba48bbe3e716e2"
+        }
+      },
+      {
+        "id": "sensor_failure_severe",
+        "split": "validation",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\val_sensor_failure_severe.npz",
+          "sha256": "2f6d66d8a925a2c73e2019a4d1f882f6d804d30a99ff39281a88b86e96409a69"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "severe",
+        "corruption_instance": "a92a8c3ee28bb85443d23b6ea22449b971e3834edb72c4eeb351e17eb70d155d",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\val_sensor_failure_severe.npz",
+          "sha256": "a92a8c3ee28bb85443d23b6ea22449b971e3834edb72c4eeb351e17eb70d155d"
+        }
+      }
+    ],
+    "test": [
+      {
+        "id": "clean",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_clean.npz",
+          "sha256": "62066f2857f2c4e3984fa72cd3dc56a9d6fae6aff46c492c45e9b172bf84172e"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "clean",
+        "severity": 0,
+        "corruption_instance": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_clean.npz",
+          "sha256": "d71141a545a7c8377a10b36b952f00adfcdd060a43ad544f96e009c17d74830f"
+        }
+      },
+      {
+        "id": "gaussian_noise_mid",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_gaussian_noise_mid.npz",
+          "sha256": "99aed72778fc9024e155a924f07bb4c42b7609347a0cc8cc217004504b2bc1b0"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "mid",
+        "corruption_instance": "db6443f17f37ff9566e282ca731165d50d32a9e86ec8b082900b5356a8c629eb",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_gaussian_noise_mid.npz",
+          "sha256": "db6443f17f37ff9566e282ca731165d50d32a9e86ec8b082900b5356a8c629eb"
+        }
+      },
+      {
+        "id": "gaussian_noise_mild",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_gaussian_noise_mild.npz",
+          "sha256": "f5f94e67cb7dfc22ec10fca5e4749efd4e159027978bc0ea9deaa55f022c7db9"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "mild",
+        "corruption_instance": "b7cb06ce24764a8793375553125fdf6f4634ee6a801613993dba309180261ca4",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_gaussian_noise_mild.npz",
+          "sha256": "b7cb06ce24764a8793375553125fdf6f4634ee6a801613993dba309180261ca4"
+        }
+      },
+      {
+        "id": "gaussian_noise_severe",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_gaussian_noise_severe.npz",
+          "sha256": "af8b380a6135967769ff844225f851c815a8fba9db082f5ecbce7530516d85b5"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "gaussian_noise",
+        "severity": "severe",
+        "corruption_instance": "a4a1d009e23f65dd3866c9b1904e8619a87bbb3dc6ad849d9b573f2d4388b718",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_gaussian_noise_severe.npz",
+          "sha256": "a4a1d009e23f65dd3866c9b1904e8619a87bbb3dc6ad849d9b573f2d4388b718"
+        }
+      },
+      {
+        "id": "missing_burst_mid",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_missing_burst_mid.npz",
+          "sha256": "4b0016000f228d1a8cfa2dadfbbe0c7fdcb114c34f675a02ef6cf4f861ec14e6"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "mid",
+        "corruption_instance": "80d4cd8dc2f9973e43502b7f0ad9e3e6c92ea72f5d377a5a916d9e3b8407acd5",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_missing_burst_mid.npz",
+          "sha256": "80d4cd8dc2f9973e43502b7f0ad9e3e6c92ea72f5d377a5a916d9e3b8407acd5"
+        }
+      },
+      {
+        "id": "missing_burst_mild",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_missing_burst_mild.npz",
+          "sha256": "4de27ea342169977213e1cc722b7aabbf45637e0fe197795885238a969627794"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "mild",
+        "corruption_instance": "f72560b12d1299e8d7b070fbc84eb0de6d0573d8aae8c9ca42c0a88153428e47",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_missing_burst_mild.npz",
+          "sha256": "f72560b12d1299e8d7b070fbc84eb0de6d0573d8aae8c9ca42c0a88153428e47"
+        }
+      },
+      {
+        "id": "missing_burst_severe",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_missing_burst_severe.npz",
+          "sha256": "747769ceefce472232e42a32284829939bc86a5768bdcbc3d8475ce230b3ffcf"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "missing_burst",
+        "severity": "severe",
+        "corruption_instance": "3ce53950dcbb488f31f856345e0f00689370536497339d4ef829aeca3d9c7389",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_missing_burst_severe.npz",
+          "sha256": "3ce53950dcbb488f31f856345e0f00689370536497339d4ef829aeca3d9c7389"
+        }
+      },
+      {
+        "id": "sensor_failure_mid",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_sensor_failure_mid.npz",
+          "sha256": "014cdd5d303dc601cf4c0fe72a95f94e1b6fd3be80f0c64f511e59d51b8c9069"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "mid",
+        "corruption_instance": "c4ed5a1ee9c327d98a8b88e9151bac6aac5ed2e5f367d5e3911ad0d980d233a3",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_sensor_failure_mid.npz",
+          "sha256": "c4ed5a1ee9c327d98a8b88e9151bac6aac5ed2e5f367d5e3911ad0d980d233a3"
+        }
+      },
+      {
+        "id": "sensor_failure_mild",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_sensor_failure_mild.npz",
+          "sha256": "dd4e03669b97a6ded5e69235941c9abfc162f4518a1b84ca35b3a1c66eb1004e"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "mild",
+        "corruption_instance": "8a7104ee9a09b1ec4dcc9f6a61f0902e3581931f13047e62fe22df5173f48059",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_sensor_failure_mild.npz",
+          "sha256": "8a7104ee9a09b1ec4dcc9f6a61f0902e3581931f13047e62fe22df5173f48059"
+        }
+      },
+      {
+        "id": "sensor_failure_severe",
+        "split": "test",
+        "purpose": "research_data",
+        "file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\part3\\artifacts\\part2_ready_data\\test_sensor_failure_severe.npz",
+          "sha256": "99e0d0297bfd0bebb021c29b8a4c5a4665a5dd13cff082f83e8598c345392154"
+        },
+        "schema_sha256": "70c802f3148adf39aa21514364db2c577c20c42100a5be98fab46a5edb5649f4",
+        "condition": "sensor_failure",
+        "severity": "severe",
+        "corruption_instance": "3d51bbbf22f23a2ce9492b607229e70589ff164d4f23117fc47abaf2e484c8e8",
+        "input_space": "team_v1_standardized:88bdc8eefe52e2ed91d5005d882377701ca5b84f218d2da5a387f9adda83479f",
+        "quality_observation": "unavailable",
+        "mask_policy": "packaged_mask_audit_only",
+        "source_identity_kind": "canonical_clean_file_sha256_and_verified_row_index",
+        "session_id_kind": "conservative_subject_group_proxy_not_original_session",
+        "team_source_file": {
+          "path": "D:\\Projects\\AdaptiveHAR\\Adaptive_HAR_DSAA5020\\data\\processed\\v1_official\\test_sensor_failure_severe.npz",
+          "sha256": "3d51bbbf22f23a2ce9492b607229e70589ff164d4f23117fc47abaf2e484c8e8"
+        }
+      }
+    ]
+  },
+  "quality": {
+    "groups": {
+      "wrist": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ankle": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "suspected_failure_missing_ratio": 0.8,
+    "signal_only": true,
+    "zero_epsilon": 1e-06,
+    "low_variance_std": 0.001,
+    "stuck_epsilon": 1e-06
+  },
+  "search": {
+    "macro_f1_tolerance": 0.01,
+    "confidence_grid": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "quality_candidates": [
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_normalized_entropy": 0.3
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_normalized_entropy": 0.6
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_normalized_entropy": 0.9
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_zero_group_fraction": 0.0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_zero_group_fraction": 0.5
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_zero_group_fraction": 0.99
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_low_variance_groups": 0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_low_variance_groups": 1
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_low_variance_groups": 2
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_stuck_groups": 0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_stuck_groups": 1
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_stuck_groups": 2
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_unchanged_group_fraction": 0.9
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_unchanged_group_fraction": 0.99
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_fluctuation_rms": 1.0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_fluctuation_rms": 4.0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_noise_proxy_rms": 0.5
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_noise_proxy_rms": 2.0
+      },
+      {
+        "signal_only": true,
+        "block_suspected_failure": false,
+        "max_missing_ratio": 1.0,
+        "max_group_missing_ratio": 1.0,
+        "max_fluctuation_rms": 4.0,
+        "max_noise_proxy_rms": 2.0
+      }
+    ],
+    "condition_weights": {
+      "clean": 0.1,
+      "gaussian_noise_mid": 0.1,
+      "gaussian_noise_mild": 0.1,
+      "gaussian_noise_severe": 0.1,
+      "missing_burst_mid": 0.1,
+      "missing_burst_mild": 0.1,
+      "missing_burst_severe": 0.1,
+      "sensor_failure_mid": 0.1,
+      "sensor_failure_mild": 0.1,
+      "sensor_failure_severe": 0.1
+    },
+    "require_compute_gain": true,
+    "vectorized_search": true,
+    "prediction_batch_size": 128,
+    "online_recheck_per_condition": 3
+  },
+  "measurement": {
+    "warmup_iterations": 50,
+    "repeats": 5,
+    "schedule_seed": 42,
+    "threads": 1
+  },
+  "readiness": {
+    "model_loading": true,
+    "data_contract": true,
+    "frozen_policies_available": false,
+    "quality_main_study_released": true,
+    "reason": "Signal-only proxies from finite standardized model input; no telemetry/masks or injection metadata",
+    "constraint_scope": "each of ten validation conditions; stronger than earlier clean-only 1pp target",
+    "test_metrics_csv_not_used": true
+  },
+  "supplementary_model_ids": [
+    "baseline_seed42_p030",
+    "baseline_seed43_p030",
+    "baseline_seed44_p030",
+    "physics_seed42_p065",
+    "physics_seed43_p065",
+    "physics_seed44_p065",
+    "diffusion_seed42_p065",
+    "diffusion_seed43_p065",
+    "diffusion_seed44_p065",
+    "physics_compound_seed42_p065_j030",
+    "physics_compound_seed43_p065_j030",
+    "physics_compound_seed44_p065_j030"
+  ],
+  "final_test_authorized": false,
+  "protocol": {
+    "id": "s101_signal_only_v1",
+    "calibration_subjects": [
+      "S101"
+    ],
+    "test_subjects_not_evaluated": [
+      "S102",
+      "S108"
+    ],
+    "constraint": "Each condition Macro-F1 >= SAME model Full Macro-F1 - 0.01 (absolute); fixed 12-class mean, absent classes zero",
+    "objective": "Equal 0.1 weight per condition; minimum mean executed MODEL MACs, then maximum weighted Macro-F1, then canonical config SHA256",
+    "fallback": "Full unless a candidate satisfies every condition AND has strictly lower mean MACs than Full",
+    "quality_search": "20 explicit gates x 64 threshold pairs, plus 64 confidence-only degeneration candidates; no Cartesian product across quality caps",
+    "proxy_space": "Already standardized finite NTC model input, identity normalization; no repeated z-score",
+    "quality_definitions": {
+      "zero_fraction": "Per-group mean(abs(x)<=1e-6); cap applied to each of 3 IMU groups",
+      "low_variance": "Per-group max temporal channel std <= 1e-3 (ddof=0); cap on number of groups",
+      "stuck": "Per-group max temporal channel range <= 1e-6; cap on number of groups",
+      "unchanged_fraction": "Per-group mean(abs(x[t+1]-x[t])<=1e-6); cap applied to every group",
+      "fluctuation_rms": "sqrt(mean(first difference squared)) over all channels/time pairs",
+      "noise_proxy_rms": "sqrt(mean(second difference squared)/6)",
+      "entropy": "-sum(p log p)/log(12), evaluated independently at each candidate exit",
+      "missing_ratio": "Unavailable (null), never inferred from repaired values or injection masks"
+    },
+    "online_inputs": [
+      "normalized X window",
+      "exit prediction probabilities"
+    ],
+    "forbidden_online_inputs": [
+      "y",
+      "condition",
+      "severity",
+      "subject ID",
+      "packaged missing_mask",
+      "hidden injection mask",
+      "test results"
+    ],
+    "costs": {
+      "exit1": 1579040,
+      "exit2": 2444000,
+      "late_exit3": 4122720,
+      "full": 4113280,
+      "control": "Excluded from model MAC objective; actual quality/router time included only in future live measured latency"
+    },
+    "latency": "No deployment latency inferred from batched caching, search, or sampled correctness rechecks",
+    "selection_scope": "One policy per model per strategy shared by all ten conditions; no condition-dependent online routing",
+    "comparison_caveat": "Quality search includes confidence degeneration and more candidates; superiority is not assumed and validation search is not test generalization",
+    "online_recheck": "3 fixed evenly spaced S101 windows per condition per selected role, actual staged batch=1 routes vs cached batch=128; disagreement aborts",
+    "no_posthoc_grid_changes": true
+  },
+  "declared_at_utc": "2026-12-23T13:31:45.548872+00:00"
+}

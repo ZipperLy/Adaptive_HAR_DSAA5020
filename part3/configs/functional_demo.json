@@ -1,0 +1,17 @@
+{
+  "purpose": "synthetic_functional_test_only",
+  "seed": 42,
+  "input_shape": [16, 6],
+  "quality": {
+    "groups": {"hand": [0, 1], "chest": [2, 3], "ankle": [4, 5]},
+    "suspected_failure_missing_ratio": 0.8
+  },
+  "confidence_thresholds": [0.0, 0.0],
+  "quality_policy": {
+    "max_missing_ratio": 0.1,
+    "max_group_missing_ratio": 0.2,
+    "max_fluctuation_rms": 0.2,
+    "max_noise_proxy_rms": 0.1
+  },
+  "note": "Artificial thresholds to exercise branches only; not validation-calibrated. Mock uses two channels per toy IMU, not PAMAP2 channel layout."
+}

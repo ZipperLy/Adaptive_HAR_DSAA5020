@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1-draft",
+  "status": "template_not_runnable",
+  "dataset_manifest": null,
+  "validation_clean": null,
+  "test_clean": null,
+  "validation_corruptions": [],
+  "test_corruptions": [],
+  "channel_metadata": null,
+  "label_map": null,
+  "split_manifest": null,
+  "models": {
+    "baseline": {"model_manifest": null, "checkpoint": null, "normalization": null},
+    "physics": {"model_manifest": null, "checkpoint": null, "normalization": null},
+    "diffusion": {"model_manifest": null, "checkpoint": null, "normalization": null}
+  },
+  "calibration": {
+    "max_accuracy_drop_pp": null,
+    "max_macro_f1_drop_pp": null,
+    "threshold_grid": null,
+    "quality_gate_grid": null,
+    "condition_weights": null
+  },
+  "measurement": {
+    "device": null,
+    "batch_size": 1,
+    "warmup_iterations_proposed": 50,
+    "repeats_proposed": 5
+  }
+}

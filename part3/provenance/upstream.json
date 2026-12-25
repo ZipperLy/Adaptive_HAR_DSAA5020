@@ -1,0 +1,13 @@
+{
+  "repository_url": "https://github.com/oezeb/efficienthar-lite.git",
+  "local_path_from_workspace": "upstream/efficienthar-lite",
+  "commit": "7f1e0738b7f143608634b9b612196d7aab4d282a",
+  "commit_author_date": "2026-04-04T05:00:00Z",
+  "commit_subject": "Add exit distribution analysis script and update README",
+  "license": "MIT",
+  "review_date_local": "2026-12-23",
+  "review_scope": "static_source_review_only",
+  "tensorflow_runtime_tested": false,
+  "training_performed": false,
+  "formal_experiments_performed": false
+}

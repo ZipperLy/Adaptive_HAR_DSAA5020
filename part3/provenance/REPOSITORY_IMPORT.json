@@ -1,0 +1,656 @@
+{
+  "source_zip": "AdaptiveHAR_Part3_Final.zip",
+  "source_zip_sha256": "609cba96a306a4d50748c57ea36966ceecaba598c76866e5a9aac094008c7238",
+  "base_commit": "5167d19e0c5fa2b9b736df2f6157e64f7ceb20ce",
+  "original_file_records": {
+    "audit_reference/calibration_tests/test_frozen_s101.py": {
+      "kind": "unchanged",
+      "sha256": "40ce3a6f4873412383b460dc4dfda1a408ad97d5b92abd6097e8978a0afe5aad"
+    },
+    "audit_reference/final_acceptance_tests/test_completed_main.py": {
+      "kind": "unchanged",
+      "sha256": "1efabe832b6c4cee0bfcc180cec64c7531c52d46cd396d9a2da1a0cbaebdd7ad"
+    },
+    "configs/delivery_manifest.template.json": {
+      "kind": "unchanged",
+      "sha256": "c3343fac440da238409d113b375dff05ebb3c7633d6b6b52943e7d0f784e3874"
+    },
+    "configs/experiment_plan.template.json": {
+      "kind": "unchanged",
+      "sha256": "f85deef09254c83841adad1621a5f9ad48f1f40caf2c125623ed234b9277cf28"
+    },
+    "configs/final_measurement.json": {
+      "kind": "unchanged",
+      "sha256": "2bbccbe67c15ac4b14fa4c2d12053b5962e6470e10fcd4bc4a6b5c8da2623b6e"
+    },
+    "configs/final_test_authorized.json": {
+      "kind": "unchanged",
+      "sha256": "0df9ffb6664be19657279fdcf8966dc72a4ce8a826202800f5caafc4c47aaf99"
+    },
+    "configs/functional_demo.json": {
+      "kind": "unchanged",
+      "sha256": "5c54d575ab4dfc4a77239b94b1094b00378947ffb6894bd34b0f391804451548"
+    },
+    "configs/ready_plan.json": {
+      "kind": "unchanged",
+      "sha256": "492c59cb6f726f20df1d27a5380ffa65fe3b85ec55ddfb4691516164d91df583"
+    },
+    "configs/s101_calibration_plan.json": {
+      "kind": "unchanged",
+      "sha256": "aeaa72c4af023060a5e80c68ee3f53fc1b51aaf3ee5e6af6b5b4f3a5b3686094"
+    },
+    "data_acceptance_tests/conftest.py": {
+      "kind": "unchanged",
+      "sha256": "a7ad6fd9fdf38c62964bc446c6a5f2584514584f8eb637c89764a20d1b4dbc9f"
+    },
+    "data_acceptance_tests/test_real_team_data.py": {
+      "kind": "unchanged",
+      "sha256": "57f2fa1b30fb1bcedf535c0b9ddd5e5a004e0177167bf1697d1a5227a57c0100"
+    },
+    "docs/archive/API.md": {
+      "kind": "unchanged",
+      "sha256": "e587f3d3bdc29096fc18ecca56c38dbb817ba85dd72a46fcc1e62badfc7cf978"
+    },
+    "docs/archive/EXPERIMENT_PROTOCOL.md": {
+      "kind": "unchanged",
+      "sha256": "c3c64f63198f22083aa6903a7e8665bfcc863f110d8bb55b4433faa4b6d05008"
+    },
+    "docs/archive/FINAL_MAIN_PROTOCOL.md": {
+      "kind": "unchanged",
+      "sha256": "ebb99b1f9554cbfcb7369721ccab44bb96a8f3e2fc764ec82668c3c113972946"
+    },
+    "docs/archive/FINAL_MAIN_RESULTS_REVIEW.md": {
+      "kind": "unchanged",
+      "sha256": "8c1b605fa039a68e9af6d29a402ef5dc8d8993aa476336b66b7e8e294c619fe3"
+    },
+    "docs/archive/PART2_MODEL_ACCEPTANCE.md": {
+      "kind": "unchanged",
+      "sha256": "2ffc2555ba744e1d9803ffd4f9a1c32095b01746193ca3cb9b5af1c5ed749ad4"
+    },
+    "docs/archive/S101_CALIBRATION.md": {
+      "kind": "unchanged",
+      "sha256": "b86a47dea6fcd17a776a905c07bf7deea775cda25c8a345f7be3ae748103f050"
+    },
+    "docs/archive/TEAM_DATA_ACCEPTANCE.md": {
+      "kind": "unchanged",
+      "sha256": "aacc77abd763df402badf4b5fcb2d52ba6f68302b5e8cee8f47341a93014d9bf"
+    },
+    "docs/archive/TEAM_INTERFACES.md": {
+      "kind": "unchanged",
+      "sha256": "dbe2b63e4db3e29ed2c5ad90dbbfe3d1e945d174d56845c7e268513eba64715f"
+    },
+    "framework_tests/conftest.py": {
+      "kind": "unchanged",
+      "sha256": "cb22e96eaa049fbefc42117ba8b739bdd19fcbb514b3f2a874e6739f83d82733"
+    },
+    "framework_tests/support.py": {
+      "kind": "unchanged",
+      "sha256": "ef6314eae3f0d835650bd7dbe6142b855becdea10887f12f2fdfd018794e1d74"
+    },
+    "framework_tests/test_delivery_pipeline.py": {
+      "kind": "unchanged",
+      "sha256": "0ba388ab95d17c2cbb8c799d072c50d9b7b22b3c79f9237bd185626ddc82666c"
+    },
+    "framework_tests/test_final_bulk_real.py": {
+      "kind": "unchanged",
+      "sha256": "0fcecd99721cc63ccd10cdbb2ed93d32ddc7599e9e5fb541ae0841a72cf3d85f"
+    },
+    "framework_tests/test_real_liteattcnn.py": {
+      "kind": "unchanged",
+      "sha256": "5c3cccc4ece55eb8c09d861eadae7d25ca150e39f2969a2f748957448421c42a"
+    },
+    "handoff_tests/conftest.py": {
+      "kind": "unchanged",
+      "sha256": "297c07a428db3f9f64c0fc3d2ffd20ab7b42dd9fa27ec01db20daade4965388b"
+    },
+    "handoff_tests/test_21_checkpoints.py": {
+      "kind": "unchanged",
+      "sha256": "41b925c35950adec5e7a242a61d9d9cce39c8a7e5111a4856c8d4b77858061b8"
+    },
+    "handoff_tests/test_ready_plan.py": {
+      "kind": "unchanged",
+      "sha256": "a1af5b87d2447cc4f37762e5863a04335a234551d2226a334125373a114d186a"
+    },
+    "outputs/final_main_v1/authorized_plan.json": {
+      "kind": "unchanged",
+      "sha256": "0df9ffb6664be19657279fdcf8966dc72a4ce8a826202800f5caafc4c47aaf99"
+    },
+    "outputs/final_main_v1/COMPLETE.json": {
+      "kind": "unchanged",
+      "sha256": "6967263ed516fbe19cd5b53ed636f4dd7bb265968aa3ae1a95f857b65a5fc825"
+    },
+    "outputs/final_main_v1/execution_diagnostics.json": {
+      "kind": "unchanged",
+      "sha256": "db43f96de6b86d9ef1b0d21ed04359bb8fe727e4436be4257d159d4b32d2eb46"
+    },
+    "outputs/final_main_v1/measurement_protocol.json": {
+      "kind": "unchanged",
+      "sha256": "2bbccbe67c15ac4b14fa4c2d12053b5962e6470e10fcd4bc4a6b5c8da2623b6e"
+    },
+    "outputs/final_main_v1/metrics.csv": {
+      "kind": "unchanged",
+      "sha256": "4692d06fd611208b43c403731c4cfc71034f735c041c1e897781d75b6375b31b"
+    },
+    "outputs/final_main_v1/metrics.json": {
+      "kind": "unchanged",
+      "sha256": "a965ff40029d8ae73db723d54b9258418cce15e08b51e8073bd4ed9821e7d5b3"
+    },
+    "outputs/final_main_v1/prediction_exit_differences.json": {
+      "kind": "unchanged",
+      "sha256": "125931d62c7867e1287b427c43e3e1178e93921a9eb8e9a51c808e84b58831b9"
+    },
+    "outputs/final_main_v1/start_manifest.json": {
+      "kind": "unchanged",
+      "sha256": "074494fe20552797b361b6fc3201707dc5beec87044ae6438ceaf53f5be11c44"
+    },
+    "outputs/final_main_v1/timing_rounds.csv": {
+      "kind": "unchanged",
+      "sha256": "bfa7a43f5af8892042a31404d0d3f20e4b408f8ee70a5ecd293f8392a8edc9b1"
+    },
+    "outputs/final_main_v1/timing_rounds.json": {
+      "kind": "unchanged",
+      "sha256": "9626a9ca99e9c65bc9f7ab1b1a644a1c82bdb71cd81555d1923f4a0e43524a37"
+    },
+    "outputs/final_main_v1_analysis/COMPLETE.json": {
+      "kind": "unchanged",
+      "sha256": "52fe9857aea1efce1c256300cebab81ffd0e5f27bb8a08efaf5b8287776c6810"
+    },
+    "outputs/final_main_v1_analysis/cross_seed_conditions.csv": {
+      "kind": "unchanged",
+      "sha256": "d4b638f61ec75d3ef172a07f98329043ea6d0a907748c5cf218e71ad82109d21"
+    },
+    "outputs/final_main_v1_analysis/cross_seed_overall.csv": {
+      "kind": "unchanged",
+      "sha256": "af28c3350f259ee271e8257a5c68619fcde04278194293165462ecc12b7f7cab"
+    },
+    "outputs/final_main_v1_analysis/cross_seed_overall.json": {
+      "kind": "unchanged",
+      "sha256": "8f4d5c4e920b12b19607e2c055dbfe229418e284e85298565ee6e0e5a474f7a3"
+    },
+    "outputs/final_main_v1_analysis/exit_distribution.png": {
+      "kind": "unchanged",
+      "sha256": "bdd1b44406fb545d7445afaf2bf5ba310341b604e076a2d883aea763abeea40a"
+    },
+    "outputs/final_main_v1_analysis/FINAL_RESULTS.md": {
+      "kind": "unchanged",
+      "sha256": "bbe591e4c8116f99828f0fc14d748f63ec37d9cc96f6e34f0ffe42f4d9825d2b"
+    },
+    "outputs/final_main_v1_analysis/latency.png": {
+      "kind": "unchanged",
+      "sha256": "3017d15690fc87fa47dc0abd9b748d12cc0f95170c164d4efb2ee7aae3fd91cd"
+    },
+    "outputs/final_main_v1_analysis/per_model_condition.csv": {
+      "kind": "unchanged",
+      "sha256": "22df39119d3e61c2dbde349c073509435db32551278c55b935c9de6f21bd19e8"
+    },
+    "outputs/final_main_v1_analysis/per_model_condition.json": {
+      "kind": "unchanged",
+      "sha256": "4660286d2a17cfe452ffb8dacdba9589e3fd802ee91c7244827c6ea9860301c2"
+    },
+    "outputs/final_main_v1_analysis/per_training_seed.csv": {
+      "kind": "unchanged",
+      "sha256": "ce9ebefe7ef59ecf880e004c0bf448d735fde03679f312a7f6012f53fa63d380"
+    },
+    "outputs/final_main_v1_analysis/performance_compute.png": {
+      "kind": "unchanged",
+      "sha256": "f900f55e6b8f00f7f68631b90ff5602d3ac574496f1c73b9472a64b0e44e0b5d"
+    },
+    "outputs/final_main_v1_analysis/quality_vs_confidence.csv": {
+      "kind": "unchanged",
+      "sha256": "10baa74ca64f60f18d5002d0f0a2625766f5d9cfa3920091afe2ecf70b89cca2"
+    },
+    "outputs/final_main_v1_analysis/quality_vs_confidence.json": {
+      "kind": "unchanged",
+      "sha256": "91db6eff7edeb664a8bd0c4e6da89c9eaeafa78f6fdd66250b0bc20e3793f8f3"
+    },
+    "outputs/final_main_v1_analysis/robustness.png": {
+      "kind": "unchanged",
+      "sha256": "2556e48fec29e71e1024f7eb42d1a9a6ea5ae7cd93ac651b4d8791108b79b696"
+    },
+    "outputs/final_main_v1_analysis/test_f1_drop_over_001.csv": {
+      "kind": "unchanged",
+      "sha256": "5c1d843c81d5e16c8609a7920fef1329e77c157a15d2af8d7882b3d118e9b28f"
+    },
+    "outputs/final_main_v1_analysis/test_f1_drop_over_001.json": {
+      "kind": "unchanged",
+      "sha256": "450382e3c5a4c49046dd31a175a41c698a6e02962730a5533dc17d5a88ff4b0b"
+    },
+    "outputs/s101_calibration_v2/baseline_seed42_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "d1d08dadb2d195bdc66624d64f75a5f1dc344f2f692cfc24010aa95fdd1a5429"
+    },
+    "outputs/s101_calibration_v2/baseline_seed42_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/baseline_seed42_p000.json.gz",
+      "original_sha256": "cf4eb2b0f2aba3ba14aba4cf27c00b3cf91a0441977a9fc952f6c14f7cc12132",
+      "stored_sha256": "262574531f999855e6e1ddb3646117703ae2f52b397bba59f6bbd05d29d41f46"
+    },
+    "outputs/s101_calibration_v2/baseline_seed42_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "670554a3b7b533db474d2dc35acb46750be995cb7d5d7b03404318b5151bb974"
+    },
+    "outputs/s101_calibration_v2/baseline_seed43_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "c406c4a09f094f6f13ece026e16b6e473431e6e1a8df7f822cdcb3a9c8c49403"
+    },
+    "outputs/s101_calibration_v2/baseline_seed43_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/baseline_seed43_p000.json.gz",
+      "original_sha256": "8576e778b611a4604410d6e6acd2dfed049343634feff670dfe3e36049e7ca07",
+      "stored_sha256": "2803ee5f81e31964c923a0daed0aa8fe2791b320e5d658da58d4657c6d5ff43c"
+    },
+    "outputs/s101_calibration_v2/baseline_seed43_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "6dd1e704e96efbf62ffc6688131a692dfc8f633c4a7fc8ee7cef786199bb5e52"
+    },
+    "outputs/s101_calibration_v2/baseline_seed44_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "753622bec31d3641a4392b299cc70a5c245c3b709fc1afb3585c2a2a8a80607c"
+    },
+    "outputs/s101_calibration_v2/baseline_seed44_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/baseline_seed44_p000.json.gz",
+      "original_sha256": "5f56143f6aaeec096a5e6c9f30983df5bfb0a610a011b969d57c2c99a56f1ede",
+      "stored_sha256": "c0a4647b03ac52b9ebd5e432efae37ab34912547d388ab2ef1243217a87cb40b"
+    },
+    "outputs/s101_calibration_v2/baseline_seed44_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "4a49803af31f26d5c6b83069165d45f98be9183f569758eb0a1902317ad72df4"
+    },
+    "outputs/s101_calibration_v2/calibration_index.json": {
+      "kind": "unchanged",
+      "sha256": "e4956ce9ece2ac3b27e99baa9470a24a4b72e0409a915358253aedfdd0aa82e7"
+    },
+    "outputs/s101_calibration_v2/COMPLETE.json": {
+      "kind": "unchanged",
+      "sha256": "aad079e11db936ac9831628ff6ade11b50daee5f1e4865efe6eac47d391e610f"
+    },
+    "outputs/s101_calibration_v2/conditions.csv": {
+      "kind": "unchanged",
+      "sha256": "674347d3aa3cb050eb77a94c5388a11094dc2148349b11d2083ed524961cae7d"
+    },
+    "outputs/s101_calibration_v2/declared_protocol.json": {
+      "kind": "unchanged",
+      "sha256": "aeaa72c4af023060a5e80c68ee3f53fc1b51aaf3ee5e6af6b5b4f3a5b3686094"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed42_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "0f651b084a13fbca0cd52b905ce9ec2bf5b170eb64f0a1a57c83cc84a501413d"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed42_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/diffusion_seed42_p000.json.gz",
+      "original_sha256": "2c0301ed39f6d14d6fd54c35596d4c01458f07394eb606f835e1c35dba6649af",
+      "stored_sha256": "b2d859d4fae0af0a5d2a8d23473262d26bc92ede8ea64dc212a3dd5639a2d5bd"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed42_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "dc31128880e05eec7c2c7b745fc1ce4afb5749c83e4f56498e316778ef2aa0dc"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed43_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "388494b3fe80e2904b0c33534b3f68a3b22fa4f46298e4bc5fc712205b47171c"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed43_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/diffusion_seed43_p000.json.gz",
+      "original_sha256": "b99c610bfa83c747196e8e1f619b8ec397e1d793f8bae1174eaeaf918adaa202",
+      "stored_sha256": "19a6038b2a257ad489538346aa319a277ceec411937d6fbff8800f9d71016bd3"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed43_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "85b05f9b48f4971a8b3f323386a99d05ae67f0bf433142eb7e245b2dece79223"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed44_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "ef92df049b48e2afc422812243f5189e9f8c001fd882912b0a1334ec7aaea773"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed44_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/diffusion_seed44_p000.json.gz",
+      "original_sha256": "830903e61b1b9ec1c054e569c36d380489983ba4a52859214d3638b74d7824e7",
+      "stored_sha256": "46fe22f5640567eaa12e66bfb6747b7195111648043a11044c6e9bbf6b560d05"
+    },
+    "outputs/s101_calibration_v2/diffusion_seed44_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "44757bb15aae6d54292d1524df7ebe35872a14190d2f4751b0388b9857bc491a"
+    },
+    "outputs/s101_calibration_v2/frozen_plan.json": {
+      "kind": "unchanged",
+      "sha256": "126fa53c0bc242fe5ed9a9063cf1190798d6d219f409ce4492056c0d1ac9c178"
+    },
+    "outputs/s101_calibration_v2/physics_seed42_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "16c6fae0ebe22e0b736e3d9c874b660f7d5e1ac73c7ba49ad90937c25b590212"
+    },
+    "outputs/s101_calibration_v2/physics_seed42_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/physics_seed42_p000.json.gz",
+      "original_sha256": "ecd6b3ed60e063cea73e42108719c3d0b6ccc2ad14eb946de05dd0fe900afc66",
+      "stored_sha256": "a8ab8420d491b3a617635b6d94678dfd37a890882ed12a2f52550c201e1f280a"
+    },
+    "outputs/s101_calibration_v2/physics_seed42_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "7afc21c2591f697c2fa63d91b0ea17c74feee2d27c90c825505270a37ea6e426"
+    },
+    "outputs/s101_calibration_v2/physics_seed43_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "fa2b07e45c18b319d68a84d152f962a93ee8eda6321184786159a840759f5cb2"
+    },
+    "outputs/s101_calibration_v2/physics_seed43_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/physics_seed43_p000.json.gz",
+      "original_sha256": "4f7e7bf1ecad060874efb1a5699fe2951d6c56017f60da39c02af2a6da6a068d",
+      "stored_sha256": "4a71f4195d6f00d196d8d19c6ca20f9f74d1ee47156ea2789aa785ef05cea4f0"
+    },
+    "outputs/s101_calibration_v2/physics_seed43_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "8f13665f68f169545bf3eea9298f2256f4c48d99863d485cd104eecec4c21729"
+    },
+    "outputs/s101_calibration_v2/physics_seed44_p000/frozen_policy.json": {
+      "kind": "unchanged",
+      "sha256": "075a76f95be9ce30ffcde8e7acca301b7dea2330b8f8148384da3e0ffbe4d138"
+    },
+    "outputs/s101_calibration_v2/physics_seed44_p000/search.json": {
+      "kind": "lossless_gzip",
+      "stored": "records/calibration_search/physics_seed44_p000.json.gz",
+      "original_sha256": "ae38d2c294e8be3a6001f2425814fc12cbf9e2c505ecc976de0417a0e22da8da",
+      "stored_sha256": "5c4c6100f6c166a39b0197c17bb21475283f77705b4df66edb8e0941fd693cab"
+    },
+    "outputs/s101_calibration_v2/physics_seed44_p000/summary.json": {
+      "kind": "unchanged",
+      "sha256": "087bc355eef139b72c781c54cf1227a00daceac13b438fd70fbf1a4425b1684f"
+    },
+    "outputs/s101_calibration_v2/quality_vs_confidence.json": {
+      "kind": "unchanged",
+      "sha256": "f74e1dc165471dd7bb45897cc45974f1d42db6a121b742fca45d9c30068c81b9"
+    },
+    "outputs/s101_calibration_v2/start_manifest.json": {
+      "kind": "unchanged",
+      "sha256": "46255c34f77b169523b4b1146ce9bc09c8c4b8e6e41068dce46315a668168dc5"
+    },
+    "outputs/s101_calibration_v2/summary.csv": {
+      "kind": "unchanged",
+      "sha256": "72a9ab20701db58426e2679c701ed758323c1ce5ccf97bf953b608de2de1c926"
+    },
+    "outputs/s101_calibration_v2/summary.json": {
+      "kind": "unchanged",
+      "sha256": "94b47190bffa8581f929c70562fdb80cbf9d1e38981c4f037246f13915efe8a5"
+    },
+    "portability_tests/test_portability.py": {
+      "kind": "unchanged",
+      "sha256": "d5034d3bda4c8efef4fa7b24f7ecc699269103ff3390734dd5bde52266441d75"
+    },
+    "provenance/delivery_data_format_check.json": {
+      "kind": "unchanged",
+      "sha256": "9a24246dbadd07c1f62be8c43c02ca4dfcf45824a796681b33e5ad8155aee2ef"
+    },
+    "provenance/delivery_functional_tests.xml": {
+      "kind": "unchanged",
+      "sha256": "b018de3bb1219f6ee02b9566da88d9a3a2de99ca36e696c17811965db54d6fca"
+    },
+    "provenance/delivery_saved_result_replot.json": {
+      "kind": "unchanged",
+      "sha256": "743d9a5cf45de70aee8154d9ed92e34fd4ace608641820dca892f1d9c609450b"
+    },
+    "provenance/DELIVERY_VERIFICATION.json": {
+      "kind": "unchanged",
+      "sha256": "ee38d16ffae65bc033854e9f40817d0cc53fc4268697cecaa82af8774e591fad"
+    },
+    "provenance/final_data_freeze_tests.xml": {
+      "kind": "unchanged",
+      "sha256": "efa509616036fa7e35f45335a4e665a750520e5a169e3164784bb63363f0349d"
+    },
+    "provenance/final_execution_audit.json": {
+      "kind": "unchanged",
+      "sha256": "a4aa3f4d0a66b158e2cc87e7c12445569366d00e00a1b907d5c0f01cf80a3ce0"
+    },
+    "provenance/final_execution_audit_tests.xml": {
+      "kind": "unchanged",
+      "sha256": "1dc2103b45420f01aba16e9066da0123ee4c66f2f817362652d348dcb235f039"
+    },
+    "provenance/final_framework_tests_v2.xml": {
+      "kind": "unchanged",
+      "sha256": "0e79dff4eac632652fe83b370462bbcce69da741bd0dfe7a2287be8e3ae657ab"
+    },
+    "provenance/final_handoff_tests.xml": {
+      "kind": "unchanged",
+      "sha256": "bf047b25dcb5a3be4a0c20e285499966a24bbe930e6fe68c616b0e2e9441c2c8"
+    },
+    "provenance/final_main_acceptance.json": {
+      "kind": "unchanged",
+      "sha256": "a3e98f8bc79060af1bf9b0fe77de94e522ce77aa347b127dffdb815cce8038e8"
+    },
+    "provenance/final_unit_tests_v2.xml": {
+      "kind": "unchanged",
+      "sha256": "d5e00edf03bdb6905c72ad195520cdc543efe2a2ded8c5365408ee2f5307072d"
+    },
+    "provenance/OMITTED_VALIDATION_CACHE.json": {
+      "kind": "unchanged",
+      "sha256": "313b28e81735bfafc8937c6416d75e80ca74d73a20a8037485f26396a57b0914"
+    },
+    "provenance/ORIGINAL_FILE_HASHES.json": {
+      "kind": "unchanged",
+      "sha256": "094f63c6a658ed913cb136d6ca03422502625e75a523be5619dc842735d49573"
+    },
+    "provenance/part2_model_inventory.csv": {
+      "kind": "unchanged",
+      "sha256": "2be7937409d97c701fca6442fdd6dfd459ca5524cc3ea371ceb9c7a5acee0d6e"
+    },
+    "provenance/part2_model_inventory.json": {
+      "kind": "unchanged",
+      "sha256": "0910b0833aadfb810e2e82d7de221dd0f64e36c9a6cc1405d575f5c4c1c66946"
+    },
+    "provenance/PATCHED_FILES.json": {
+      "kind": "unchanged",
+      "sha256": "0163ee61f3a064982c95510fcf00bc9ca83df2cd84d6cc066e93f17edb82fab9"
+    },
+    "provenance/PORTABILITY_PATCH.diff": {
+      "kind": "unchanged",
+      "sha256": "fd8b0819477e13a496048b58750adad817728db452b575fbd2ec793730297cb9"
+    },
+    "provenance/s101_freeze_audit.json": {
+      "kind": "unchanged",
+      "sha256": "723ea664f23c96ca3aa5e8c232d18bdc0fb95ad704c62231f3d46fcf475665e4"
+    },
+    "provenance/s101_freeze_audit_tests_v2.xml": {
+      "kind": "unchanged",
+      "sha256": "8f07a633cc60575edc53eedb8c5b72a8cb4832863c65085d5028e272f8a73cfa"
+    },
+    "provenance/team_data_acceptance/accepted_meta.json": {
+      "kind": "unchanged",
+      "sha256": "fd8e1db8ad6b37ff83180dd39413e4499f815fea2431a00073e1a7ce609595a1"
+    },
+    "provenance/team_data_acceptance/archive_inventory.json": {
+      "kind": "unchanged",
+      "sha256": "199707b39b83d79cdf21b29b4fe2232cb8cd9b9813a84b707b14a5b5a7f31a69"
+    },
+    "provenance/team_data_acceptance/team_v1_inventory.json": {
+      "kind": "unchanged",
+      "sha256": "29d25e5c53db1e5a553c86585f3e13ac87c3e1802ae7ac521aa8e98a7f3dd321"
+    },
+    "provenance/upstream.json": {
+      "kind": "unchanged",
+      "sha256": "4ac99ae285e8290b3f2e51e9bb79f6048cd017fa62ef3910d1fe7befb5e61187"
+    },
+    "pyproject.toml": {
+      "kind": "unchanged",
+      "sha256": "75688528a87172c1a209eab9edd6c22e350682db9400f854947beca986b2e98d"
+    },
+    "requirements-cpu.lock.txt": {
+      "kind": "unchanged",
+      "sha256": "993056eb265b350934b4ae82396224314208758e0cdeae646becbdd37d98da99"
+    },
+    "requirements-cpu.txt": {
+      "kind": "unchanged",
+      "sha256": "4adb97d83ae3ec6e8e0670a6d050f6f937f7a30bdc5dd54d9d53c1c4ac23235b"
+    },
+    "requirements-experiment-cpu.lock.txt": {
+      "kind": "unchanged",
+      "sha256": "70fd64c4df9fbd0e073b392fce94a34f38e2b8827f9f9c66aecb9de98b16e6d2"
+    },
+    "requirements-keras-torch-cpu.lock.txt": {
+      "kind": "unchanged",
+      "sha256": "c22f07f9a6bb119e6aaa5fd89ca4d9df50e00fe7610866a3e5dad60e7faa1df7"
+    },
+    "scripts/.gitkeep": {
+      "kind": "unchanged",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "scripts/accept_team_data.py": {
+      "kind": "unchanged",
+      "sha256": "be364c6568b2afedd8969a7efc4cd3ba39bf79a22cb92a958d847ab7773a07c4"
+    },
+    "scripts/calibrate_s101.py": {
+      "kind": "unchanged",
+      "sha256": "e93628adaa6e212243af0f3791d852bcc21c107a7981ddac230a4df918c43bff"
+    },
+    "scripts/demo.py": {
+      "kind": "unchanged",
+      "sha256": "578edd23e2f34bb58c246f839e269ed9084279c1e6b39264c480a4f613ce97ad"
+    },
+    "scripts/experiment.py": {
+      "kind": "unchanged",
+      "sha256": "b59b4d37bef8f8f2129b2ee1d44075c4e2b16072f90c3c86be2424cb70a5a8ed"
+    },
+    "scripts/final_main.py": {
+      "kind": "unchanged",
+      "sha256": "961508efce3d41f1c58ac4d7d7b95ad8c5130da0852abe503d442191c02d93b2"
+    },
+    "scripts/portable.py": {
+      "kind": "unchanged",
+      "sha256": "246758416277477cfb6ce0206ae93967c22431a1bc45620fcf4a157d58b61654"
+    },
+    "scripts/summarize_final.py": {
+      "kind": "unchanged",
+      "sha256": "9097126a019d5466f3d17d886ac8f0e24759b2216ef12bb9391eba937e856ce2"
+    },
+    "src/adaptivehar_part3/.gitkeep": {
+      "kind": "unchanged",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "src/adaptivehar_part3/__init__.py": {
+      "kind": "unchanged",
+      "sha256": "0e13d93417682451fcddaafa797b16d3978b137e7bdd9a50951d10e3e03b310d"
+    },
+    "src/adaptivehar_part3/adapters.py": {
+      "kind": "unchanged",
+      "sha256": "648a21eb1293e390dd332ba6eaf958bb487aab63112da7be76576e353eb9d581"
+    },
+    "src/adaptivehar_part3/budget.py": {
+      "kind": "unchanged",
+      "sha256": "352f452a2e923a5f94d495c2677260a4e5dff25d84fd8d65d678d7b59fb9f239"
+    },
+    "src/adaptivehar_part3/calibration.py": {
+      "kind": "unchanged",
+      "sha256": "fe214a3b30ea7fed389a40f0d599fb86326c4035850612aefbb67b00f8dccb57"
+    },
+    "src/adaptivehar_part3/calibration_fast.py": {
+      "kind": "unchanged",
+      "sha256": "c8fdc761f5d457f7ce772f288b58708236285d3777b58263ae2f2afa6ea5c6b8"
+    },
+    "src/adaptivehar_part3/contracts.py": {
+      "kind": "unchanged",
+      "sha256": "230753461eb2553fe6756a2b29eb90691cfa87c4102d2802b16b4980c784b8da"
+    },
+    "src/adaptivehar_part3/data_io.py": {
+      "kind": "unchanged",
+      "sha256": "45645a5e5f3295f328dd2f6b34a3515ffbf2687b5c0844b2a45620f5ea8c5341"
+    },
+    "src/adaptivehar_part3/delivery_integrity.py": {
+      "kind": "unchanged",
+      "sha256": "a8154fd5544aab2d0f40c63a9594e08388a30a177373d10484455876025437bb"
+    },
+    "src/adaptivehar_part3/engine.py": {
+      "kind": "unchanged",
+      "sha256": "da21f99f4e236464bc56bc8a2fc5a14d52565c346216ba3142662efb9d7752dc"
+    },
+    "src/adaptivehar_part3/experiments.py": {
+      "kind": "unchanged",
+      "sha256": "2b0412afa4456468a9220a582979ffc67dbbd6c19c49072c41b34a8f820ff5df"
+    },
+    "src/adaptivehar_part3/final_bulk.py": {
+      "kind": "unchanged",
+      "sha256": "d6871ab5d10fa4558f82bfd6a76fd31cc9032f5fd560ae133e66ea3e84381b8a"
+    },
+    "src/adaptivehar_part3/logging.py": {
+      "kind": "unchanged",
+      "sha256": "f5a187e47fb75bdf78d015308cb875cba726807594dea9011d430d9be2820725"
+    },
+    "src/adaptivehar_part3/metrics.py": {
+      "kind": "unchanged",
+      "sha256": "ccb2ec1a9309085a6a89c76f99f140c57fe06a83860a9c3856186c923b60ef74"
+    },
+    "src/adaptivehar_part3/mock.py": {
+      "kind": "unchanged",
+      "sha256": "db2df24a8402c5757b88411e1018ecf61e899be5ae128b79b1d9a71b7585a6bb"
+    },
+    "src/adaptivehar_part3/model_io.py": {
+      "kind": "unchanged",
+      "sha256": "15780041a7b35d312b54bcd127384c90acdbf1331ac5760b7838ea8977ce1b3a"
+    },
+    "src/adaptivehar_part3/policies.py": {
+      "kind": "unchanged",
+      "sha256": "274e918f65aa1da97cee2c27033b1b0f2073d65fbea8fe676adeb8ba980d105d"
+    },
+    "src/adaptivehar_part3/quality.py": {
+      "kind": "unchanged",
+      "sha256": "e7f0bf3d83bf876fcdb06dff46f8d618f50b87df2f110d62176f85d08bbf25a1"
+    },
+    "src/adaptivehar_part3/reporting.py": {
+      "kind": "unchanged",
+      "sha256": "84b54841c4f4f841dd7e88fd9a5322fed39035a850ad97df34aeedc0ddca5dce"
+    },
+    "src/adaptivehar_part3/team_data.py": {
+      "kind": "unchanged",
+      "sha256": "b7eb665012d3a750a3cbaebd77b2b09caf0d765aa65c475484c925982e3cf3ff"
+    },
+    "src/adaptivehar_part3/validation_protocol.py": {
+      "kind": "unchanged",
+      "sha256": "dfa7fc8b60ea9d1a7b58b390bab284e0895ec2bbfa174a656d008f15b72938e8"
+    },
+    "tests/experiment_cases.py": {
+      "kind": "unchanged",
+      "sha256": "2bfac88da91b238d5f9e82d3942bb3fb1efbea7b10121fe89582f193daa36ce4"
+    },
+    "tests/test_adapters.py": {
+      "kind": "unchanged",
+      "sha256": "5971c16946fe548b53b92805523e718f5f45076e8285582e94e3ce5ddb5c3965"
+    },
+    "tests/test_experiment_pipeline.py": {
+      "kind": "unchanged",
+      "sha256": "948f85e1cce2330141c23340fdee2404d17e140b2998dada5d386f927882d98e"
+    },
+    "tests/test_final_bulk.py": {
+      "kind": "unchanged",
+      "sha256": "e7263c16b5a888ca3500b8a529742c0be58678f8c74f04b7558c4a74b404a8fc"
+    },
+    "tests/test_logging_demo.py": {
+      "kind": "unchanged",
+      "sha256": "d6a4a2931f26ccb87df9a2695d3494e1c6287e34762b8907a35de69c75d389dc"
+    },
+    "tests/test_preacceptance_audit.py": {
+      "kind": "unchanged",
+      "sha256": "4dbc6fb5f12bf19abdd216f10d6b7991b928d80e9903de3b3865e5a0d17d6f15"
+    },
+    "tests/test_quality_policy.py": {
+      "kind": "unchanged",
+      "sha256": "5260690489be9f8718b1dce9e913f4f972f94fcb78c1c3ee7cdbd5d6318476d0"
+    },
+    "tests/test_signal_calibration.py": {
+      "kind": "unchanged",
+      "sha256": "845d1027a5b84f7791c27d64c09fcb6bb04d4ff97957d8f2eec02ec364f084bc"
+    },
+    "tests/test_staged.py": {
+      "kind": "unchanged",
+      "sha256": "194c11cfcf7eb6d05edc1b816b87fbdc7d10dcb506be7cfa5031f8dcfcbbeea5"
+    },
+    "tests/test_team_adapter.py": {
+      "kind": "unchanged",
+      "sha256": "c1fd655e7b4d56053c2e680369f51219680aade5e7d50b7a347f99b24d27300c"
+    }
+  },
+  "omitted_final_record_count": 306,
+  "omitted_records_remain_in_original_zip": true,
+  "new_experiments": false
+}

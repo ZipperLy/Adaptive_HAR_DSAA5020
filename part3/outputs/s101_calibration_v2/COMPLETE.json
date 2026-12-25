@@ -1,0 +1,10 @@
+{
+  "models": 9,
+  "conditions": 10,
+  "windows_per_condition": 1932,
+  "search_rows_per_model": 1408,
+  "online_recheck_windows_per_model": 60,
+  "frozen_plan_file_sha256": "126fa53c0bc242fe5ed9a9063cf1190798d6d219f409ce4492056c0d1ac9c178",
+  "completed_at_utc": "2026-12-23T13:54:45.123064+00:00",
+  "final_test_executed": false
+}

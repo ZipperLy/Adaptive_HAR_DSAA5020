@@ -1,0 +1,65 @@
+[
+  {
+    "model_id": "baseline_seed42_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "baseline_seed43_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "baseline_seed44_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "physics_seed42_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "physics_seed43_p000",
+    "quality_minus_confidence_weighted_f1": 0.0010698363853471893,
+    "quality_minus_confidence_mean_macs": -6226.534161490388,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "physics_seed44_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "diffusion_seed42_p000",
+    "quality_minus_confidence_weighted_f1": -0.0004556160636544071,
+    "quality_minus_confidence_mean_macs": -58893.00207039341,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "diffusion_seed43_p000",
+    "quality_minus_confidence_weighted_f1": 0.00026681591414345895,
+    "quality_minus_confidence_mean_macs": -22196.091097308323,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  },
+  {
+    "model_id": "diffusion_seed44_p000",
+    "quality_minus_confidence_weighted_f1": 0.0,
+    "quality_minus_confidence_mean_macs": 0.0,
+    "quality_requested_but_deployed_policy": "quality_aware",
+    "interpretation": "Validation selection only; larger quality search includes confidence degeneration; no test or latency conclusion"
+  }
+]

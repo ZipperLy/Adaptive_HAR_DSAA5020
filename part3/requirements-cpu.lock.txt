@@ -1,0 +1,7 @@
+# CPU functional environment only; Python 3.12.7 on Windows.
+colorama==0.4.6
+iniconfig==2.3.1
+numpy==1.26.4
+packaging==26.4
+pluggy==1.7.0
+pytest==7.4.4

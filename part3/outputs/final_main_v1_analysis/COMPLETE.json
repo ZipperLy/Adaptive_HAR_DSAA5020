@@ -1,0 +1,22 @@
+{
+  "purpose": "derived_final_results_no_policy_selection",
+  "source_complete_sha256": "6967263ed516fbe19cd5b53ed636f4dd7bb265968aa3ae1a95f857b65a5fc825",
+  "summary_script_sha256": "ecbcbdbd666e6fd9b92a344934b73c971b90c54cd4f570d875b336f3ed293363",
+  "artifacts": {
+    "cross_seed_conditions.csv": "d4b638f61ec75d3ef172a07f98329043ea6d0a907748c5cf218e71ad82109d21",
+    "cross_seed_overall.csv": "af28c3350f259ee271e8257a5c68619fcde04278194293165462ecc12b7f7cab",
+    "cross_seed_overall.json": "8f4d5c4e920b12b19607e2c055dbfe229418e284e85298565ee6e0e5a474f7a3",
+    "exit_distribution.png": "bdd1b44406fb545d7445afaf2bf5ba310341b604e076a2d883aea763abeea40a",
+    "FINAL_RESULTS.md": "bbe591e4c8116f99828f0fc14d748f63ec37d9cc96f6e34f0ffe42f4d9825d2b",
+    "latency.png": "3017d15690fc87fa47dc0abd9b748d12cc0f95170c164d4efb2ee7aae3fd91cd",
+    "per_model_condition.csv": "22df39119d3e61c2dbde349c073509435db32551278c55b935c9de6f21bd19e8",
+    "per_model_condition.json": "4660286d2a17cfe452ffb8dacdba9589e3fd802ee91c7244827c6ea9860301c2",
+    "per_training_seed.csv": "ce9ebefe7ef59ecf880e004c0bf448d735fde03679f312a7f6012f53fa63d380",
+    "performance_compute.png": "f900f55e6b8f00f7f68631b90ff5602d3ac574496f1c73b9472a64b0e44e0b5d",
+    "quality_vs_confidence.csv": "10baa74ca64f60f18d5002d0f0a2625766f5d9cfa3920091afe2ecf70b89cca2",
+    "quality_vs_confidence.json": "91db6eff7edeb664a8bd0c4e6da89c9eaeafa78f6fdd66250b0bc20e3793f8f3",
+    "robustness.png": "2556e48fec29e71e1024f7eb42d1a9a6ea5ae7cd93ac651b4d8791108b79b696",
+    "test_f1_drop_over_001.csv": "5c1d843c81d5e16c8609a7920fef1329e77c157a15d2af8d7882b3d118e9b28f",
+    "test_f1_drop_over_001.json": "450382e3c5a4c49046dd31a175a41c698a6e02962730a5533dc17d5a88ff4b0b"
+  }
+}

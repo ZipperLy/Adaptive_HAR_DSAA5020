@@ -1,0 +1,10 @@
+{
+  "purpose": "completed_E1_E9_readonly_audit",
+  "full_predictions_verified": 1097280,
+  "timing_invocations_verified": 86400,
+  "calibration_files_unchanged": true,
+  "authorization_only_flag_changed": true,
+  "model_inference_during_audit": false,
+  "source_complete_sha256": "6967263ed516fbe19cd5b53ed636f4dd7bb265968aa3ae1a95f857b65a5fc825",
+  "audit_source_sha256": "1efabe832b6c4cee0bfcc180cec64c7531c52d46cd396d9a2da1a0cbaebdd7ad"
+}
