@@ -1,0 +1,37 @@
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{booktabs,amsmath}
+\usepackage[english]{babel}
+% Emergency line breaking only; type size and ACM page/column geometry are unchanged.
+\emergencystretch=1em
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\citestyle{acmnumeric}
+\newcommand{\Fone}{\ensuremath{\mathrm{F}_1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi: #1}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv: #1}}
+\title{AdaptiveHAR: Robust Sensor Data, Failure-Resilient Multi-Exit Training, and Conditional Early-Exit Inference}
+\author{Zhipeng Lai}
+\affiliation{\institution{Hong Kong University of Science and Technology (Guangzhou)}\city{Guangzhou}\country{China}}
+\author{Jianle Gan}
+\affiliation{\institution{Hong Kong University of Science and Technology (Guangzhou)}\city{Guangzhou}\country{China}}
+\author{Yufei Sun}
+\affiliation{\institution{Hong Kong University of Science and Technology (Guangzhou)}\city{Guangzhou}\country{China}}
+\renewcommand{\shortauthors}{Lai, Gan, and Sun}
+\makeatletter
+\newcommand{\ReportLayoutAudit}{\typeout{ACM-AUDIT font=\f@size; textwidth=\the\textwidth; columnwidth=\the\columnwidth; columnsep=\the\columnsep; textheight=\the\textheight}}
+\makeatother
+\begin{document}
+\begin{abstract}
+Wearable activity recognition must stay accurate under degraded signals while avoiding unnecessary inference work. AdaptiveHAR combines data-fidelity diagnostics, failure-resilient multi-exit training, and conditional early-exit inference on PAMAP2. Recorded-gap diagnostics show that matching sample loss misses window incidence, while robust features help spikes but hurt sustained noise. For three-exit \texttt{LiteAttCNN} models (93,836 parameters), post-warmup validation-loss checkpointing avoids warmup-spike collapse, and post-Mixup sensor-group dropout raises severe single-site failure macro-\Fone{} by 15.90--17.24\,pp across Baseline, Diffusion and Physics while raising clean macro-\Fone{}. On Physics, group dropout incurs a 6.72\,pp severe-noise drop reversed by 20.81\,pp via post-hoc active-channel jitter, reaching 66.61\% ten-condition macro-\Fone{} vs.\ 64.61\% for Physics's 300-tree forest. On the nine checkpoints trained without sensor dropout ($p{=}0$), shared-weight staged execution with validation-selected confidence-only and quality-aware policies cuts model MACs by 29.31\% and 29.93\% at stable mean macro-\Fone{}, without consistent net quality-routing gains, P95 improvement, or uniform test-bound transfer.
+\end{abstract}
+\maketitle
+\ReportLayoutAudit
+\input{sections/introduction}
+\input{sections/data}
+\input{sections/part2_author_content}
+\input{sections/inference}
+\input{sections/evaluation}
+\input{sections/discussion_contributions}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,28 @@
+{
+  "version": "v2_part2_integrated_final",
+  "pages_including_references": 6,
+  "page_size": "612 x 792 pts (letter)",
+  "appendix_in_pdf": false,
+  "class": "unmodified official acmart 2.22; sigconf,nonacm",
+  "font_pt": 9,
+  "textwidth_pt": 506.295,
+  "columnwidth_pt": 241.14749,
+  "columnsep_pt": 24.0,
+  "font_or_geometry_shrinking": false,
+  "part1_part3_byte_identical_to_v1": true,
+  "part2_manuscript_status": "completed, independently blind-reviewed, and Astra factual audit fixes applied",
+  "all_14_references_cited_in_text": true,
+  "overfull_or_unresolved_warnings": [],
+  "pdf_sha256": "8982cd429ffedb2f508d93e0b211dcf70548a88b69233e0ec14c5fc36d3dfaec",
+  "protected_files_sha256_verified": {
+    "sections/data.tex": "3d060b74cf143be2392be2e6d5ee7c6920a3a2316bacc147dd1616a9e14e6c2d",
+    "sections/inference.tex": "50f581aafd676b5d6f530879fb4426a09c232a386b13f553f9ae0743717ccfda",
+    "sections/evaluation.tex": "af4016daa1234b229fcad77382058469a4f2dcb81f712d6c2056d7cd16184abf",
+    "tables/main_results.tex": "714a8d982a4a3027479105c0320c7a00d59c4ecf8a7b1a93f1e5511381a540d1",
+    "figures/mask_fidelity.pdf": "c2d9b32f179c5eec6b76848b977c8fbcdd53f3a07f7ed77fa69be4232ea2b36a",
+    "figures/part3_robustness.pdf": "7bf818a2f5ac63e5c095d41bcbf1f0211a39e606442525d37c5138e5f26217cf",
+    "references.bib": "ce2a30e7bc9b33e16e82938441ce9866fbd945e10b40bfe4f63465b04080271d",
+    "acmart.cls": "240f8f02aeda394e2912b75751d0cbb671f59159001fc09d6bef682093df4f1b",
+    "ACM-Reference-Format.bst": "7a1307213cd4bb8661530587293578fe9b32fcd47040bebd2de0b423135b8765"
+  }
+}

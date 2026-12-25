@@ -1,0 +1,28 @@
+\section{Frozen Neural Evaluation}
+\subsection{Setup and measurement}
+Training uses S103--S107/S109, policy selection uses 1,932 S101 windows, and testing uses 2,037/2,027 S102/S108 windows. Official standardized NCT tensors are transposed to NTC without renormalization. Baseline, Physics and Diffusion each contribute seeds 42/43/44; every strategy receives the same checkpoint, source windows and corruption draws. Ten conditions comprise clean plus mild/mid/severe Gaussian noise, missing bursts and one-site failure. Noise SDs are 0.2/0.5/1.0; burst probabilities are 0.15/0.35/0.60 with lengths 10--20/25--45/50--80 followed by interpolation; failure probabilities are 0.30/0.65/1.00, replacing one site's channels with standardized zero. These window-level conditions differ from the development study's sixteen continuous scenarios.
+
+Neural macro-\Fone{} fixes all 12 labels and sets undefined class scores to zero. We average ten conditions within a seed, then three seeds, with equal training-version weights for overall summaries. SD denotes variation across seed means, not independent participants. Complete recognition/exit/MAC evaluation covers $4{,}064\times10\times9\times3=1{,}097{,}280$ instances. Batches up to 128 compact active rows after each exit, retaining features without executing later blocks for exited rows. All 21 handoff checkpoints passed probability-parity, shared-weight, feature-reuse and runtime-layer checks; the largest checked synthetic/S101 output difference was zero at relative/absolute tolerances $10^{-5}/10^{-6}$. These checks and 149 software/artifact tests establish covered implementation behavior, not recognition efficacy. A predefined $10^{-5}$ boundary check required no corrections in 74 scalar comparisons.
+
+Timing separately uses batch size one, disabled observers and one torch CPU thread on an Intel Core i9-14900HX/Windows 11 (Python 3.12.7, Keras 3.15.1, torch 2.14.1+cpu, NumPy 1.26.4). Validation inputs prewarm each stage/head and policy 50 times. Before test execution, seed 20261224 selects 32 source windows per participant (64 paired windows); five interleaved rounds use schedule seed 42, yielding 86,400 measured calls. Timing includes enabled quality extraction, prediction statistics, decisions, stages/heads and synchronization, but excludes loading, prior preprocessing and log construction. P50/P95 are interpolated within each round and then averaged; they are not pooled-population quantiles or full-cohort timing estimates.
+
+\input{tables/main_results}
+
+\subsection{Recognition and executed computation}
+Table~\ref{tab:main} reports all E1--E9 groups. Overall mean model-MAC savings are 29.31\% for Confidence-only and 29.93\% for Quality-aware, with macro-\Fone{} changes of $+0.154/+0.113$\,pp relative to Full. The observed path mixture explains the computational reduction: early exits avoid later backbone work, outweighing the extra head cost of adaptive late exits. Stable average recognition does not establish a condition-wise guarantee. Physics has the highest aggregate recognition (Full macro-\Fone{} 55.123\%, versus 47.104\% Baseline and 46.848\% Diffusion), but augmentation content and training-pool size are not independently isolated.
+
+For six checkpoints, both adaptive policies produce identical predictions and exits on all 40,640 condition--window instances: their thresholds coincide and added bounds are absent or nonbinding at stopping decisions. Quality extraction can nevertheless add host cost because calibration minimizes model MACs. Only Physics seed43 and Diffusion seeds42/43 change paired routes, with quality-minus-confidence macro-\Fone{} changes of $-0.1795$, $+0.0132$ and $-0.2041$\,pp. The first two use low-variance gates, while Diffusion seed43 adds entropy alone. Confidence thresholds also differ, so this is a whole-policy comparison, not a causal sensor-gate ablation. Quality-aware has no lower measured mean latency than Confidence-only for any of the nine checkpoints and offers no stable additional net benefit.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.70\textwidth]{figures/part3_robustness.pdf}
+\caption{All-window neural macro-\Fone{} on S102/S108. C is clean; N/B/F denote noise/burst/failure and 1/2/3 mild/mid/severe. Error bars are across-seed SD. Forest diagnostics use a different protocol.}
+\Description{Three panels compare Full, Confidence-only and Quality-aware across ten conditions for Baseline, Physics and Diffusion. Their curves mostly overlap.}
+\label{fig:robustness}
+\end{figure*}
+
+\subsection{Runtime and held-out constraints}
+For Baseline, Physics and Diffusion, paired mean-latency savings are 16.95\%, 7.90\% and 11.15\% under Confidence-only, versus 9.35\%, 2.49\% and 6.51\% under Quality-aware. These average paired seed/condition ratios differ from ratios of grand means. Fewer MACs need not imply proportionally less time: prediction statistics, decisions and quality extraction remain, with quality extraction about 0.35\,ms outside the nonstationary first model. All six adaptive aggregate groups have higher mean-round P95 than Full (Table~\ref{tab:main}). Late paths pay early heads and routing as well as the backbone, which is consistent with the mean--tail distinction but not independently isolated from runtime variation.
+
+The one-point validation bound fails in 15/90 Confidence-only and 17/90 Quality-aware pooled test cells, with worst losses of 2.7992/3.2816\,pp. Participant-level violations are 9/90 and 15/90 for S102, and 28/90 and 30/90 for S108; these overlap the pooled evaluation and are not additional independent trials. Figure~\ref{fig:robustness} retains every condition. No strategy was reselected after observing these violations.
+

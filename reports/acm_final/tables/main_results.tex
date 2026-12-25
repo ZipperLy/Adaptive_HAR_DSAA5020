@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\caption{E1--E9 results: equal means over ten conditions and three seeds. Accuracy and macro-$\mathrm{F}_1$ use all test windows; $\pm$ is sample SD across seed means. MACs are model-only. Mean latency and P95 use the paired 64-window subset; P95 is the average of round quantiles. Conf./Qual. denote Confidence-only/Quality-aware.}
+\label{tab:main}
+\centering
+\begin{tabular}{lllrrrrrr}
+\toprule
+ID & Training & Policy & Acc. (\%) & Macro-$\mathrm{F}_1$ (\%) & MACs ($10^6$) & Saving (\%) & Mean (ms) & P95 (ms) \\
+\midrule
+E1 & Baseline & Full & 48.853 & $47.104\pm3.928$ & 4.113280 & 0.00 & 11.418 & 12.8731 \\
+E2 & Baseline & Conf. & 49.158 & $47.178\pm4.503$ & 2.840006 & 30.96 & 9.264 & 14.9236 \\
+E3 & Baseline & Qual. & 49.158 & $47.178\pm4.503$ & 2.840006 & 30.96 & 10.253 & 15.9521 \\
+\midrule
+E4 & Physics & Full & 55.510 & $55.123\pm2.578$ & 4.113280 & 0.00 & 5.625 & 6.2889 \\
+E5 & Physics & Conf. & 55.494 & $55.073\pm3.494$ & 2.977503 & 27.61 & 5.180 & 7.4995 \\
+E6 & Physics & Qual. & 55.422 & $55.013\pm3.538$ & 2.931306 & 28.74 & 5.486 & 7.9008 \\
+\midrule
+E7 & Diffusion & Full & 48.729 & $46.848\pm2.027$ & 4.113280 & 0.00 & 5.667 & 6.3236 \\
+E8 & Diffusion & Conf. & 49.165 & $47.286\pm4.079$ & 2.905397 & 29.37 & 5.035 & 7.4671 \\
+E9 & Diffusion & Qual. & 49.232 & $47.223\pm4.175$ & 2.875699 & 30.09 & 5.299 & 7.8946 \\
+\bottomrule
+\end{tabular}
+\end{table*}

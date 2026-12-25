@@ -1,0 +1,12 @@
+{
+  "source_url": "https://mirrors.ctan.org/macros/latex/contrib/acmart.zip",
+  "version": "2.22, 2026-11-24",
+  "zip_sha256": "dca99bd254bb40a419dc9fe034d7db39b1a22e428604e241c0474c31463f9574",
+  "generated_class_sha256": "240f8f02aeda394e2912b75751d0cbb671f59159001fc09d6bef682093df4f1b",
+  "dtx_sha256": "a9356da563514a1d48c15fe47d0e5022be2ed538a198a7c6c15d047e234ada4d",
+  "ins_sha256": "fa7daaa9375775ce699f33f909667bdb83c0408fd8d67606926df86c346c4044",
+  "bst_sha256": "7a1307213cd4bb8661530587293578fe9b32fcd47040bebd2de0b423135b8765",
+  "class_modified": false,
+  "generation": "tectonic --only-cached --untrusted --pass tex --outfmt xdv --keep-intermediates acmart.ins",
+  "license": "LPPL 1.3; see the unmodified acmart source headers and README"
+}
