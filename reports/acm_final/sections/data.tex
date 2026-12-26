@@ -1,0 +1,29 @@
+\section{Data Fidelity and Robustness Study}
+\subsection{Preprocessing and augmentation}
+We retain 12 PAMAP2 activities (IDs 1--7, 12, 13, 16, 17 and 24), using three acceleration and three angular-velocity channels from each wrist, chest and ankle unit. Segments break at activity transitions, invalid or reversed timestamps, and gaps exceeding 50\,ms. Downsampling the 100\,Hz stream by two produces 18 channels at 50\,Hz; 128-sample windows span 2.56\,s, with stride 64 for recognition and 128 for incidence audits. Native missingness is saved before linear interpolation, and normalization uses training-side statistics. Physical vector magnitudes are computed before standardization.
+
+Independent Bernoulli loss and a fitted two-state Markov model are compared with uniform replay of training masks and motion-matched replay. Replay copies three-site mask blocks together, up to 1,024 samples long. Motion matching chooses the closest of 64 training candidates according to
+\begin{equation}
+ r(B)=\left[\frac{1}{3L}\sum_{t\in B}\sum_{g=1}^{3}(\|a_{tg}\|_2-9.81)^2\right]^{1/2}.
+\end{equation}
+The simulator uses no activity label, but sees reference motion within each block; it is an offline procedure. Recovery scores newly hidden observations, excluding native gaps, so a previous interpolated value is never treated as observed ground truth.
+
+Physics augmentation produces four virtual profiles per training participant by altering dynamic amplitude, orientation and sampling speed, with per-axis angles within $\pm15^\circ$ and amplitude/speed multipliers of 0.85--1.15. The diffusion pool uses a class-conditional 1D denoiser with a 500-step cosine schedule; generation perturbs training examples at steps 150--250 and uses a truncated 50-step DDIM grid with guidance 2~\cite{ddpm,ddim,sdedit}. Generated identifiers represent windows, not new participants.
+
+\subsection{Development findings}
+For each held training participant, generators, statistics and fixed 64-tree random forests~\cite{forest} are fitted on the other five. Seeds 42/43/44 share paired corruption draws. Feature comparisons average seeds and then S103--S107 equally; macro-\Fone{} uses classes present in each participant, while S109 supplies rope-jumping recall. S101 is a separate validation diagnostic. These are not final neural test results.
+
+Among 4,641 loss events observed across 583,749 training instants per site, 83.62\% lasted one frame. Although the independent model approximated sample loss, it affected 34.00\% of single-site windows versus 15.35\% recorded. Motion matching reduced activity-specific incidence error from 28.3 to 20.1 percentage points (pp) relative to uniform replay (Figure~\ref{fig:mask}). Uniform replay better preserved event spacing, so matching did not improve every fidelity criterion. Linear interpolation and PCHIP had similar normalized errors under uniform replay (0.510/0.506), supporting retention of the offline linear baseline rather than claiming a universal reconstruction advantage.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.8\textwidth]{figures/mask_fidelity.pdf}
+\caption{Recorded-gap incidence and simulator fidelity. Activity-error means for independent, Markov, uniform and matched replay are 47.7, 40.7, 28.3 and 20.1\,pp. Original development-study figure; participant-level variation is retained.}
+\Description{Two panels show recorded gap incidence by activity and activity-incidence error for four simulated mask methods.}
+\label{fig:mask}
+\end{figure*}
+
+Quantile magnitude summaries with median acceleration directions (Hybrid39) reduced impulse feature drift from 0.457 to 0.011 relative to ordinary magnitude summaries (Mag39). Adding Hybrid39 to axis statistics improved macro-\Fone{} by 4.55\,pp under isolated impulses but reduced it by 10.99\,pp under global white noise, with both directions observed in all five multi-activity participants. Robustness to a sparse spike therefore did not imply robustness to sustained noise. Quality scores were likewise ambiguous: a training-95th-percentile site-noise threshold detected 93.56\% of local white noise but only 11.22\% of local AR(1) noise, with a 62.73\% clean alarm rate for running versus 4.66\% overall.
+
+In an equal-budget S101 forest diagnostic, all augmentation arms used 9,027 original and 9,027 additional windows. Diffusion improved clean macro-\Fone{} from 85.60\% to 86.54\% and severe-noise performance from 34.73\% to 36.76\%; Physics had the best severe-gap score (82.99\%) but reached only 27.47\% under severe noise. This single-participant comparison neither establishes test generalization nor directly ranks the differently sized neural training pools.
+

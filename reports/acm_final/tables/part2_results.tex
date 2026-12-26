@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\caption{Part~2 S102/S108 macro-$\mathrm{F}_1$ (\%, 4,064 windows, 3-seed mean $\pm$ sample SD): Exit~3 vs.\ 300-tree RF. \texttt{Drop}: tuned $p$; \texttt{Comp.}: Physics $p{=}0.65$ + jitter ($\sigma_{\max}{=}0.30$); SF: site failure; \texttt{Flatline-Sev.} excluded from 10-Cond.; bold: best neural/pool.}
+\label{tab:part2}
+\centering
+\begin{tabular}{llrrrrrr}
+\toprule
+Pool & Model ($p$) & Clean & Noise-Sev. & Burst-Sev. & SF-Zero-Sev. & Flatline-Sev. & 10-Cond. \\
+\midrule
+Baseline & RF & $87.40\pm1.79$ & $26.27\pm1.05$ & $81.97\pm1.41$ & $39.91\pm1.38$ & $60.94\pm0.42$ & $68.11\pm1.42$ \\
+Baseline & \texttt{p000} (0.00) & $52.92\pm5.08$ & $\mathbf{38.71\pm4.23}$ & $44.26\pm4.28$ & $39.11\pm0.47$ & $39.54\pm3.03$ & $47.11\pm3.93$ \\
+Baseline & \texttt{Drop} (0.30) & $\mathbf{58.34\pm3.64}$ & $38.56\pm4.25$ & $\mathbf{50.12\pm2.74}$ & $\mathbf{55.01\pm1.91}$ & $\mathbf{45.83\pm3.00}$ & $\mathbf{53.40\pm2.91}$ \\
+\midrule
+Diffusion & RF & $87.61\pm0.67$ & $28.48\pm0.78$ & $81.57\pm0.37$ & $38.64\pm0.35$ & $59.10\pm0.64$ & $67.76\pm0.29$ \\
+Diffusion & \texttt{p000} (0.00) & $53.97\pm2.55$ & $33.45\pm2.99$ & $44.48\pm3.85$ & $39.99\pm2.81$ & $40.57\pm2.95$ & $46.85\pm2.03$ \\
+Diffusion & \texttt{Drop} (0.65) & $\mathbf{59.91\pm3.39}$ & $\mathbf{35.10\pm0.66}$ & $\mathbf{52.53\pm2.66}$ & $\mathbf{57.23\pm2.55}$ & $\mathbf{48.57\pm3.02}$ & $\mathbf{54.00\pm2.52}$ \\
+\midrule
+Physics & RF & $84.34\pm0.47$ & $20.98\pm0.94$ & $81.15\pm0.37$ & $33.30\pm0.60$ & $53.42\pm0.38$ & $64.61\pm0.20$ \\
+Physics & \texttt{p000} (0.00) & $62.28\pm4.96$ & $39.56\pm2.83$ & $54.97\pm4.15$ & $48.19\pm1.25$ & $47.76\pm4.25$ & $55.12\pm2.58$ \\
+Physics & \texttt{Drop} (0.65) & $68.74\pm4.83$ & $32.84\pm4.82$ & $62.67\pm5.40$ & $64.20\pm2.57$ & $58.64\pm5.05$ & $60.48\pm4.32$ \\
+Physics & \texttt{Comp.} (0.65+J) & $\mathbf{70.80\pm4.24}$ & $\mathbf{53.65\pm4.17}$ & $\mathbf{64.49\pm4.66}$ & $\mathbf{64.65\pm1.95}$ & $\mathbf{59.26\pm4.99}$ & $\mathbf{66.61\pm3.39}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

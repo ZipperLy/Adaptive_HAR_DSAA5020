@@ -2,7 +2,7 @@
 
 DSA5020 小组项目，研究可穿戴传感器缺失和噪声如何影响人体活动识别。数据来自 [UCI PAMAP2](https://doi.org/10.24432/C5NW2H)。仓库包含预处理程序、物理与扩散增强、连续退化模拟、鲁棒特征、实验结果和报告。
 
-[阅读项目报告](reports/neurips_data/main.pdf) · [LaTeX 入口](reports/neurips_data/main.tex) · [实验结果与复现](reports/har_study/README.md) · [数据下载](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases)
+[阅读最终 6 页 ACM 报告](reports/acm_final/main.pdf) · [ACM LaTeX 源码](reports/acm_final/main.tex) · [阶段报告 (NeurIPS)](reports/neurips_data/main.pdf) · [实验结果与复现](reports/har_study/README.md) · [数据下载](https://github.com/ZipperLy/Adaptive_HAR_DSAA5020/releases)
 
 ## 小组协作
 
@@ -12,6 +12,7 @@ DSA5020 小组项目，研究可穿戴传感器缺失和噪声如何影响人体
 | Part 2 三出口模型 | [训练和复现](part2/README.md) · [结果表](part2/records/outputs_v2/summary_matrix.csv) · [Part 3 模型清单](part2/records/outputs_v2/part3_handoff_manifest.json) |
 | 质量监测、控制器 | [特征说明](reports/har_study/handoff/README.md) · [质量指标实验](reports/har_study/results/quality_loso.csv) |
 | 核对论文结果 | [57 份结果表](reports/har_study/results/) · [实验脚本](reports/har_study/) |
+| 最终 ACM 课程报告 | [6 页成稿 PDF](reports/acm_final/main.pdf) · [LaTeX 入口](reports/acm_final/main.tex) · [复现与审校记录](reports/acm_final/REPRODUCIBILITY.md) |
 | 编辑论文 | [合稿说明](reports/neurips_data/README.md) · [章节文件](reports/neurips_data/sections/) |
 | 回顾第一阶段 | [技术手册](PROJECT_HANDBOOK.md) · [进展报告](reports/AdaptiveHAR_Progress_Report.md) |
 

@@ -1,0 +1,33 @@
+\section{Conditional Inference and Policy Calibration}
+\subsection{True staged execution}
+The audited Python \texttt{AdaptiveInference} path in EfficientHAR-Lite first computes all three outputs and then selects a prediction. Returning Exit 1 in that path does not avoid Blocks 2--3. We instead cut the loaded graph at \texttt{block1\_pool} and \texttt{block2\_pool}, producing shared views of the first two block/head pairs and the combined final block/head. Each view references the same checkpoint's layer objects and weights. After $f_1=B_1(x)$, the policy either returns $H_1(f_1)$ or passes the retained tensor to $B_2$; a further continuation similarly carries $f_2$ to the last block. An exit prevents later block calls, and neither prefix computation nor weights are duplicated. This execution change requires no retraining and preserves the corresponding computed exit prediction. Full executes all backbone blocks and only the final head.
+
+\subsection{Confidence and observable quality}
+At Exit $j\in\{1,2\}$, confidence-only stops when $s_j=\max_k p_{jk}\geq\tau_j$. Because confidence expresses a class preference rather than an independent assessment of signal validity, quality-aware routing additionally requires a configured gate $G_j(x,h_j)=1$, where
+\begin{equation}
+ h_j=-\frac{\sum_k p_{jk}\log p_{jk}}{\log12},\qquad 0\log0=0.
+\end{equation}
+Entropy summarizes the output distribution, whereas the signal proxies describe the observed standardized input. Computed once per window for three six-channel groups, they include zero fractions, low-variance and stuck-group counts, and fractions of unchanged adjacent samples. Zero/range/adjacent equality uses $10^{-6}$; low variance requires maximum channel temporal SD at most $10^{-3}$. Fluctuation and noise proxies are
+\begin{equation}
+ v=\sqrt{\frac{\sum_{t,c}(\Delta x_{tc})^2}{(T-1)C}},\quad
+ n=\sqrt{\frac{\sum_{t,c}(\Delta^2x_{tc})^2}{6(T-2)C}}.
+\end{equation}
+Selected upper bounds can veto an otherwise confident early exit. These proxies are not fault truth: static activity can be flat, standardized zero can denote a mean or a fill, and interpolation can remove missingness evidence. Routing excludes hidden/native masks, injected anomaly labels, severity, participant identity and true classes. More computation offers another prediction, not a guarantee that missing information becomes recoverable.
+
+\subsection{Executed-path budgets and validation search}
+Exit fractions do not reveal whether later blocks ran or how many heads were evaluated. Logs therefore bind sample/source identity and policy to prediction, confidence, quality summaries, actual stages/heads, latency and model MACs. Convolutional MACs use output length times kernel and input/output widths; separable layers count depthwise and pointwise terms, and dense layers count input--output products. Bias, normalization, activation, pooling, residual addition and softmax are excluded. Actual cumulative path costs are
+\begin{equation}
+\begin{aligned}
+ M_1&=1{,}579{,}040,&M_2&=2{,}444{,}000,\\
+ M_3^{\mathrm{adaptive}}&=4{,}122{,}720,&M_{\mathrm{Full}}&=4{,}113{,}280.
+\end{aligned}
+\end{equation}
+An adaptive final-exit path pays both early heads and can cost more than Full. Host quality/routing work is excluded from model MACs but included in measured engine latency; average work, control cost and tail latency must therefore be reported separately.
+
+Fixed thresholds need not suit different heads or checkpoints. Using only S101 and its nine corruptions, we minimize equally weighted condition-average model MACs subject to
+\begin{equation}
+ \min_{\theta\in\Theta}\frac1{10}\sum_{c\in\mathcal C}\overline M_c(\theta),\quad
+ F_{1,c}(\theta)\geq F_{1,c}(\mathrm{Full})-0.01\ \forall c.
+\end{equation}
+Both strategies use this per-condition absolute one-point tolerance. The two exit thresholds independently take one of eight values: 0.50, 0.60, 0.70, 0.80, 0.90, 0.95, 0.99 or 1.00 (64 pairs). Quality search crosses these with 20 declared gate settings and adds 64 exact confidence-only degeneration candidates, totaling 1,344. Ties favor larger equal-condition macro-\Fone{}, then a canonical hash. If no feasible candidate saves model computation, Full is retained; all nine models found feasible savings. Policies, search histories and model/data/code hashes were frozen before S102/S108 evaluation and were never revised using test outcomes. The larger quality search precludes equal-search-budget superiority claims.
+

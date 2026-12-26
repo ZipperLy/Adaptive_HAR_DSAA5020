@@ -1,0 +1,37 @@
+\section{Failure-Resilient Multi-Exit Training}
+\label{sec:part2}
+\subsection{Architecture, training, and stabilization}
+We train three-exit \texttt{LiteAttCNN} models~\cite{efficienthar_lite} on 128-frame$\times$18-channel windows (93,836 parameters; residual widths 40, 80, 160; kernel 5; 1$\times$1 shortcuts; no attention). Block~1 uses standard 1D convolutions, Blocks~2--3 use separable convolutions, and Blocks~1--2 pool by two; 12-class softmax heads (dropout 0.3, 0.3 and 0.4) follow \texttt{block1\_pool}, \texttt{block2\_pool} and Block~3 (Section~4 cut points).
+
+Training uses S103--S107 and S109 on Baseline (9,027 windows), Physics (44,766; 6 real, 24 virtual profiles) and Diffusion (45,135; 6 real, 24 synthetic IDs); keeping real windows confounds augmentation with fivefold size and optimizer updates. Validation uses S101 (1,932 windows) and testing pools S102 and S108 (4,064 windows; 12-class macro-\Fone{}, zero if undefined). Runs train 30 epochs (batch 64, seeds 42--44, Keras~3.15.1, PyTorch CUDA) with AdamW (weight decay $5{\times}10^{-4}$), 5-epoch warmup to $10^{-3}$ with cosine decay, label-smoothed cross-entropy (0.1) weighted 0.3, 0.3 and 0.4 on Exits~1--3, and paired Mixup ($\alpha{=}0.2$). A 300-tree forest~\cite{forest} on 90 channel stats (mean, SD, min, max, mean square) provides the baseline.
+
+On Baseline group dropout, restoring by Exit~3 validation accuracy from Epoch~1 selected $p{=}0.65$ and let seed~43 keep an Epoch~3 warmup spike, dropping severe-failure macro-\Fone{} to 44.10\% (52.46$\pm$7.61\%; noise 30.93$\pm$4.35\%). Monitoring validation loss after Epoch~5 chose $p{=}0.30$ (Baseline epochs 15--25), cutting failure SD fourfold to 1.91\,pp (mean 55.01\%; noise 38.56$\pm$4.25\%, confounded with $p$).
+
+\subsection{Post-Mixup group dropout and compound jitter}
+Following multimodal dropout~\cite{embrace} and wearable augmentation~\cite{um,orientation}, we mask one uniformly chosen 6-channel IMU per window with probability $p$. Given Mixup $x_i^{\mathrm{mix}}=\lambda_i x_i+(1{-}\lambda_i)x_{\pi(i)}$ with $\lambda_i=\max(u_i,1{-}u_i)$ and $u_i\sim\mathrm{Beta}(0.2,0.2)$,
+\begin{equation}
+ \tilde{x}_i = M_i \odot \left(x_i^{\mathrm{mix}} + \mathbf{1}_{\sigma_{\max}>0}\,\varepsilon_i\right),
+ \qquad \varepsilon_i \sim \mathcal{N}(0,\sigma_i^2 I),
+\end{equation}
+where $\pi$ permutes the batch, soft labels share $\lambda_i$ and stay unchanged thereafter, $M_i\in\{0,1\}^{128\times 18}$ zeroes one IMU at rate $p$ (otherwise ones), and $\sigma_i\sim\mathcal{U}(0,\sigma_{\max})$. Masking \emph{after} Mixup and jitter keeps dead channels zero without refilling or fault masks.
+
+Seed~42 screens $p\in\{0.30,0.65\}$ on S101 mean Exit~3 macro-\Fone{} across validation site-failure severities (tie-break: lower $p$), choosing $p{=}0.30$ on Baseline (77.86\% vs.\ 77.67\%) and $p{=}0.65$ on Diffusion (78.98\% vs.\ 78.46\%) and Physics (81.93\% vs.\ 81.18\%), frozen across seeds 42--44. As a post-hoc fix for Physics's severe-noise drop, \texttt{Physics Compound} sets $p{=}0.65$ and jitter $\sigma_{\max}{=}0.30$ (S101: 81.97\%). The 24 checkpoints comprise 21 handoff models (nine $p{=}0$ [\texttt{p000}], nine group-dropout, three Compound) plus three screening runs; lacking a $p{=}0$ jitter control, this isolates only jitter's marginal gain over Physics dropout.
+
+\input{tables/part2_results}
+
+\subsection{Robustness results, diagnostics, and handoff}
+Table~\ref{tab:part2} compares S102/S108 macro-\Fone{} over the ten standard conditions (Section~5) plus unseen severe flatline failure. First, group dropout lifts severe zero-filled site failure by $+15.90$, $+17.24$ and $+16.01$\,pp on Baseline, Diffusion and Physics (all nine pool--seed pairs positive), while lifting clean ($+5.43$ to $+6.45$\,pp), severe-burst ($+5.86$ to $+8.06$\,pp) and 10-condition macro-\Fone{} ($+5.36$ to $+7.15$\,pp). Second, RFs dominate clean and interpolated-burst windows where channel summaries survive smoothing, but collapse under severe noise and site zeroing; group-dropout \texttt{LiteAttCNN} exceeds matched RFs by 15.10--30.90\,pp on severe failure, and \texttt{Physics Compound} leads Physics RF on 10-condition mean (2/3 seeds).
+
+Third, noise sensitivity under group dropout is pool-specific (Figure~\ref{fig:part2}a). On Physics, \texttt{Drop} lowers severe noise by 6.72\,pp vs.\ \texttt{p000} (3/3 seeds negative; cf.\ Physics RF noise weakness in Section~2), unlike Baseline ($-0.15$\,pp) and Diffusion ($+1.65$\,pp). Active-channel jitter reverses it: \texttt{Physics Compound} gains $+20.81$\,pp over \texttt{Drop} on severe noise ($+17.05$, $+20.39$ and $+25.00$\,pp across seeds; $+14.09$\,pp over \texttt{p000}), lifting mild and mid noise to 70.12\% and 66.24\% and clean to 70.80\%, while keeping severe failure at 64.65\% (vs.\ \texttt{Drop}: $-1.94$, $+0.54$ and $+2.77$\,pp).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/part2_robustness.pdf}
+\caption{Physics S102/S108 diagnostics (Exit~3/RF, 3-seed mean $\pm$ SD): (a) corruption profile (N3: Compound vs.\ Drop; F3-Z: Drop vs.\ \texttt{p000}; F3-F: flatline); (b) site loss.}
+\Description{Two stacked panels on the Physics pool. Panel a shows macro-F1 across seven conditions with slightly offset Drop and Compound markers at F3-Z, where Drop gains 16.0 pp over p000 and dips on N3, and Compound gains 20.8 pp over Drop on N3. Panel b shows grouped bars for Clean, Wrist=0, Chest=0 and Ankle=0, where Ankle=0 collapses RF to 12.0 percent and p000 to 37.4 percent, while Drop and Compound reach 70.7 and 71.4 percent.}
+\label{fig:part2}
+\end{figure}
+
+Fourth, fixed single-site diagnostics reveal acute ankle reliance (Figure~\ref{fig:part2}b). Zeroing the ankle drops Physics RF to 12.04\% and \texttt{p000} to 37.41\% (class \Fone{}: Walking 0.31\%, Nordic walking 1.37\%, Descending stairs 12.28\%, Lying 51.26\%). Group dropout lifts \texttt{Ankle=0} by $+33.26$\,pp to 70.66\% (71.40\% Compound), restoring Walking (85.60\%), Nordic walking (71.30\%), Descending stairs (57.88\%) and Lying (97.01\%) via upper-body cues, plus gains on \texttt{Wrist=0} (60.11\%, $+14.15$\,pp) and \texttt{Chest=0} (60.93\%, $+7.60$\,pp); \texttt{Ankle=0} recovers on Baseline (31.65\% to 61.86\%) and Diffusion (30.67\% to 65.90\%). On unseen severe \emph{flatline} faults (holding a site at its first sample), dropout transfers partially ($+6.29$ to $+10.88$\,pp) yet trails zero-failure by 5.6--9.2\,pp under constant nonzero offsets.
+
+Gains extend across early heads: on Physics severe failure, group dropout lifts Exits~1, 2 and 3 from 41.01\%, 43.90\% and 48.19\% to 63.00\%, 64.95\% and 64.20\% (Compound: 61.63\%, 62.35\% and 64.65\%; severe noise 53.25\%, 52.47\% and 53.65\%). Part~3's frozen E1--E9 benchmark uses only the nine \texttt{p000} checkpoints without retraining, isolating routing from dropout. Part~2 GPU Exit~3 matches Part~3 CPU Full within 0.023\,pp over 30 seed-averaged pool--condition \texttt{p000} cells and under 0.005\,pp on 10-condition pool means; controller tests remain future work.
