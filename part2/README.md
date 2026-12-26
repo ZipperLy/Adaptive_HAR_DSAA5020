@@ -33,10 +33,10 @@ python -m pip install torch==2.12.1 --index-url https://download.pytorch.org/whl
 python -m pip install -r requirements.txt
 ```
 
-模型权重通过小组交接包 `AdaptiveHAR_Part2_to_Part3_Handoff.zip` 单独提供。将其解压到空目录，把 `HANDOFF` 指向包含 `outputs_v2/` 的目录。下面的检查使用模拟输入，无需 PAMAP2 数据。
+全部 31 个 Part 2 模型权重（v2 全部 24 个检查点，含 Part 3 交接清单中的 21 个模型与 3 个 seed 42 筛选检查点，另含 v1 对比基线 7 个检查点）现已直接归档在 `part2/records/` 下，无需单独解压外部交接包即可运行模型结构与分段验证（也可继续将 `HANDOFF` 指向解压后的外部交接目录）：
 
 ```bash
-HANDOFF="/path/to/extracted-handoff"
+HANDOFF="$PWD/records"
 python audit_results.py "$HANDOFF"
 SCRIPT="$PWD/verify_stages.py"
 (cd "$HANDOFF" && python "$SCRIPT")
